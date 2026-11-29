@@ -103,7 +103,7 @@ const BAI={
   fartlek:k=>({ten:'Chạy biến tốc nhẹ',chinh:`${6+Math.min(k,4)} × 1 phút nhanh vừa / 2 phút chạy chậm`,km:(6+Math.min(k,4))*3/7.5,hr:'tempo',pace:null,
     mo:'Phần nhanh ở cảm giác 7/10, nói được vài chữ. Phần chậm chạy rất nhẹ, không đi bộ nếu không cần.'}),
   doc:(k,x)=>({ten:'Chạy lên dốc ngắn',chinh:`${6+Math.min(k,4)} × 45–60 giây chạy lên dốc mạnh, chạy chậm xuống nghỉ`,km:(6+Math.min(k,4))*0.4,hr:'doc',pace:null,
-    mo:x.doc==='khong'?'Không có dốc: dùng máy chạy bộ độ dốc 6–8%, hoặc chạy lên cầu thang bộ.':'Dốc 5–8%. Lên dốc bước ngắn, đánh tay mạnh, thân hơi đổ về trước. Xuống dốc chạy thật chậm để nghỉ.'}),
+    mo:x.doc==='khong'?'Không có dốc, chọn theo thứ tự: (1) chạy lên cầu: cầu qua sông, cầu vượt có lối đi bộ, dốc hầm gửi xe, chạy hết đoạn lên rồi chạy chậm xuống; (2) máy chạy bộ độ dốc 6–8%; (3) cầu thang bộ 3–5 tầng, bước từng bậc, đi bộ xuống; (4) không có gì thì chạy đường bằng: cùng số lần, mỗi lần 30 giây nhanh ở cảm giác 8/10 (gần hết sức nhưng không nước rút), đi bộ 90 giây nghỉ. Cách (4) nhẹ cho bắp chân hơn nhưng thiếu phần sức mạnh của dốc; ngày tập sức mạnh làm thêm bài bước lên bục và nhón gót.':'Dốc 5–8%. Lên dốc bước ngắn, đánh tay mạnh, thân hơi đổ về trước. Xuống dốc chạy thật chậm để nghỉ.'}),
   tempo:k=>{const L=[['3 × 6 phút',18],['3 × 8 phút',24],['4 × 8 phút',32],['3 × 10 phút',30],['2 × 15 phút',30],['25 phút liên tục',25],['30 phút liên tục',30]][Math.min(k,6)];
     return {ten:'Chạy ngưỡng (tempo)',chinh:L[0]+' ở pace ngưỡng'+(L[0].includes('×')?', nghỉ 1–2 phút chạy chậm':''),phut:L[1],nghi:L[0].includes('×')?4:0,hr:'tempo',pace:'T',
       mo:'Nhanh nhưng kiểm soát được, cảm giác 7–8/10, nói được từng câu ngắn. Không chạy nhanh hơn pace ghi ở đây.'}},
