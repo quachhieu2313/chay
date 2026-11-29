@@ -61,8 +61,10 @@ nav.tabs a:focus-visible{outline:3px solid #fff;outline-offset:-3px}
 .msg.ok{background:var(--okb);color:var(--ok)}.msg.warn{background:var(--wnb);color:var(--wn)}.msg.bad{background:var(--bdb);color:var(--bd)}.msg.info{background:var(--pan);color:var(--ink)}
 .msg b{font-weight:700}
 /* tuần */
-.wkbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px}
-.wkbar .t{font-weight:600}
+.wkbar{display:flex;align-items:flex-start;gap:6px;margin:0 0 10px}
+.wkbar .t{flex:1;min-width:0;font-weight:600;text-align:center;padding-top:9px;font-variant-numeric:tabular-nums}
+.wkbar .nv{flex:none}
+.nv.an{visibility:hidden}
 .nv{min-width:44px;min-height:40px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 18px "Be Vietnam Pro",sans-serif;cursor:pointer}
 .nv:disabled{opacity:.35;cursor:default}
 .nv.td{font-size:14px;padding:0 12px}

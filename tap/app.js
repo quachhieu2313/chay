@@ -137,8 +137,8 @@ function strip(P,w,sel){
   const t=P.tuan[w];
   return `<div class="wkbar"><button class="nv" data-go="${w>0?P.tuan[w-1].start:''}" aria-label="Tuần trước"${w===0?' disabled':''}>‹</button>
     <span class="t">Tuần ${w+1}/${P.N} · ${dm(t.start)}–${dm(LC.addD(t.start,6))} · ${LC.fmtKm(t.km)} km${t.leo?' · '+t.leo+' m leo':''}</span>
-    <button class="nv" data-go="${w<P.N-1?P.tuan[w+1].start:''}" aria-label="Tuần sau"${w===P.N-1?' disabled':''}>›</button>
-    ${P.byId[TODAY]&&P.byId[TODAY].w!==w?'<button class="nv td" data-go="'+TODAY+'">Hôm nay</button>':''}</div>
+    ${P.byId[TODAY]&&P.byId[TODAY].w!==w?'<button class="nv td" data-go="'+TODAY+'">Hôm nay</button>':'<button class="nv td an" tabindex="-1" aria-hidden="true">Hôm nay</button>'}
+    <button class="nv" data-go="${w<P.N-1?P.tuan[w+1].start:''}" aria-label="Tuần sau"${w===P.N-1?' disabled':''}>›</button></div>
   <div class="strip">${t.days.map(d=>`<button class="day" data-go="${d.date}" aria-pressed="${d.date===sel}" style="--c:${CLR[d.loai]}" aria-label="${DOWF[d.thu]} ${dm(d.date)}: ${esc(d.ten)}">${d.date===TODAY?'<span class="tdot"></span>':''}${d.km&&daChay(d)?'<span class="ck">✓</span>':''}<b>${DOW[d.thu]}</b><span class="dn">${+d.date.slice(8)}</span><i>${tagOf(d)}${d.km?'<br>'+LC.fmtKm(d.km):''}</i></button>`).join('')}</div>`;
 }
 function vNgay(P,id){
@@ -928,7 +928,8 @@ function vPilates(){
   const dn=(d)=>{const k=pilKeys(d);if(!k.length)return false;return k.every(([kk,c])=>{const a=S.done['p'+d+':'+kk]||[];for(let i=0;i<c;i++)if(!a[i])return false;return true})};
   h+=`<div class="wkbar"><button class="nv" data-pd="${LC.addD(st,-7)}" aria-label="Tuần trước"${st<=x.bd?' disabled':''}>‹</button>
     <span class="t">Tuần ${w+1} · ${dm(st)}–${dm(LC.addD(st,6))} · ${PHA_PIL[N0.pha]}${N0.nhe?' · tuần nhẹ':''}</span>
-    <button class="nv" data-pd="${LC.addD(st,7)}" aria-label="Tuần sau">›</button>${PSEL!==TODAY&&TODAY>=x.bd?`<button class="nv td" data-pd="${TODAY}">Hôm nay</button>`:''}</div>
+    ${PSEL!==TODAY&&TODAY>=x.bd?`<button class="nv td" data-pd="${TODAY}">Hôm nay</button>`:'<button class="nv td an" tabindex="-1" aria-hidden="true">Hôm nay</button>'}
+    <button class="nv" data-pd="${LC.addD(st,7)}" aria-label="Tuần sau">›</button></div>
   <div class="strip">${da.map((d,i)=>{const n=pilNgay(x,d);return `<button class="day" data-pd="${d}" aria-pressed="${d===PSEL}" style="--c:${n.ds.length?PCLR[n.ds[0]]:'var(--line)'}" aria-label="${DOWF[i]} ${dm(d)}: ${pTag(n.ds)}">${d===TODAY?'<span class="tdot"></span>':''}${dn(d)?'<span class="ck">✓</span>':''}<b>${DOW[i]}</b><span class="dn">${+d.slice(8)}</span><i>${pTag(n.ds)}</i></button>`}).join('')}</div>`;
   const ss=N0.ds.map(id=>BT.SES.find(s=>s.id===id));
   h+=`<div class="dhead"><div><p class="kick">${DOWF[LC.thu(PSEL)]}, ${dmy(PSEL)}${PSEL===TODAY?' · hôm nay':''}</p><h2>${ss.length?ss.map(s=>s.id==='mohong'?'Mở khớp háng (tuỳ chọn)':s.name).join(' + '):'Nghỉ'}</h2><div class="chips">${ss.map(s=>`<span>${esc(s.time)}</span>`).join('')}<span>${PHA_PIL[N0.pha]}</span></div></div>
