@@ -374,6 +374,67 @@ const LV={1:'Dễ',2:'Vừa',3:'Nâng cao'};
 /* Khởi động và giãn cơ của ngày chạy, dùng chung cho buổi mẫu, trang tap/ và Lịch tập chạy lại. */
 const KD=['armc','ankle','swing','lswing','hipc','kneehug','march','wlunge','wgs','inch'],KDN=[...KD,'aski','butt'];
 const GC=['calfst','quad','hams','hipf','itb','fig4','butter','hug','catcow','child'];
+/* Nhóm cơ: mỗi bài có nhóm chính (n) và nhóm phụ (p). Dùng để xếp buổi không dồn một nhóm cơ:
+   không để 2 bài cùng nhóm chính đứng liền nhau, mỗi buổi tối đa 3 bài chính cho bụng trước (bụng sâu là cơ giữ, tập buổi nào cũng được),
+   buổi A (bụng, lưng) và buổi B (hông, mông, xoay) xen kẽ để mỗi nhóm có khoảng 48 giờ nghỉ. */
+const NHOM={
+  bung:['Bụng trước','Cơ thẳng bụng: gập thân, nâng đầu và vai.'],
+  sau:['Bụng sâu','Cơ ngang bụng: ôm quanh eo như đai lưng, giữ thân và xương chậu yên khi tay chân chuyển động. Quan trọng nhất với người chạy.'],
+  cheo:['Bụng chéo','Hai bên eo: xoay thân và giữ thân không nghiêng sang bên khi tiếp đất một chân.'],
+  lung:['Lưng','Cơ dựng sống dọc cột sống và lưng giữa: giữ dáng thẳng, cân bằng với các bài gập bụng.'],
+  mong:['Mông lớn','Đẩy hông ra sau, là động cơ chính khi đạp đất và lên dốc.'],
+  hong:['Hông ngoài','Mông nhỡ: giữ hông không xệ và gối không đổ vào trong khi đứng một chân.'],
+  duitrong:['Đùi trong','Cơ khép: giữ gối thẳng hàng, ổn định xương chậu.'],
+  duisau:['Đùi sau','Gập gối, cùng mông duỗi hông.'],
+  gaphong:['Gập hông','Kéo đùi lên trước, kiểm soát khớp háng khi chân vung.'],
+  vai:['Vai, bả vai','Giữ vai và bả vai vững khi chống tay và khi đánh tay.'],
+  sanchau:['Sàn chậu','Đỡ nội tạng, phối hợp với bụng sâu.'],
+  gian:['Giãn, dẻo','Không tính là tải cơ: thả lỏng và mở khớp sau các bài lực.']
+};
+const CT={
+  heelslide:{n:['sau'],p:['sanchau'],cam:'Bụng dưới, ngay dưới rốn, căng nhẹ. Lưng không mỏi.',loi:['Lưng dưới vồng lên khi chân duỗi ra','Hông lắc sang phía chân đang trượt','Nín thở'],de:'Chỉ trượt nửa đường.',kho:'Chân kia nhấc lên tư thế mặt bàn trong lúc trượt.'},
+  ptoe:{n:['sau'],p:['gaphong'],cam:'Bụng dưới. Đùi trước chỉ hơi mỏi.',loi:['Hạ chân bằng cách duỗi gối thay vì gập ở hông','Lưng dưới bật khỏi thảm khi mũi chân chạm sàn','Bụng phồng ra'],de:'Một bàn chân đặt trên sàn, chỉ chân kia ở tư thế mặt bàn.',kho:'Hạ cả hai mũi chân cùng lúc.'},
+  p100:{n:['bung','sau'],p:['vai'],cam:'Bụng trên và bụng dưới nóng lên; vai sau làm việc khi đập tay.',loi:['Cằm dí vào ngực, cổ gồng','Bụng phồng lên thay vì hóp xuống','Chân hạ thấp quá làm lưng vồng'],de:'Đầu đặt trên thảm, hai bàn chân trên sàn.',kho:'Duỗi thẳng hai chân chéo lên khoảng 45°.'},
+  pbridge:{n:['mong','duisau'],p:['lung'],cam:'Mông và đùi sau. Lưng dưới chỉ thấy cuộn, không đau.',loi:['Nâng hông bằng cách ưỡn lưng thay vì siết mông','Gối bè ra ngoài hoặc chụm vào','Hạ cả khối xuống thay vì từng đốt'],de:'Nâng thấp, chỉ đến khi lưng dưới rời thảm.',kho:'Ở trên cao, nhấc một bàn chân lên 3 nhịp rồi đổi chân.'},
+  pcircle:{n:['gaphong'],p:['sau','duitrong'],cam:'Khớp háng và đùi chân đang vẽ; bụng giữ hông yên.',loi:['Vòng quá to làm xương chậu lắc','Gồng cổ, nhấc vai','Chân dưới bị kéo lệch'],de:'Co gối chân đang vẽ, vòng nhỏ.',kho:'Chân dưới duỗi thẳng trên sàn, vòng to hơn mà hông vẫn yên.'},
+  pside:{n:['hong'],p:['duitrong','cheo'],cam:'Hông ngoài và mông bên chân trên; đùi trong chân dưới.',loi:['Hông trên ngả ra sau','Đá chân bằng đà','Eo bên dưới sụp xuống sàn'],de:'Co gối chân dưới, biên độ nhỏ.',kho:'Thêm kiểu 3: nhấc cả hai chân khỏi sàn, giữ 2 giây.'},
+  pswan:{n:['lung'],p:['vai','mong'],cam:'Lưng giữa, giữa hai bả vai.',loi:['Ngửa cổ ra sau','Đẩy người lên bằng tay, gập ở lưng dưới','Nhún vai lên tai'],de:'Chống cẳng tay, nâng ngực thấp.',kho:'Nhấc tay khỏi thảm ở điểm cao, giữ 2 giây.'},
+  pspine:{n:['gian'],p:['lung','duisau'],cam:'Giãn dọc lưng và đùi sau.',loi:['Cúi bằng hông thay vì cuộn lưng','Hông ngả ra sau khi ngồi','Ép tới đau'],de:'Ngồi trên khăn gấp, co gối nhẹ.',kho:'Thở 2 nhịp ở điểm cuộn sâu nhất.'},
+  prollup:{n:['bung'],p:['sau','gian'],cam:'Bụng trước run nhẹ khi ngả ra; lưng được cuộn từng đốt.',loi:['Bật người lên bằng đà, chân nhấc khỏi thảm','Kéo cổ bằng tay','Lưng thẳng cứng thay vì cuộn'],de:'Ngồi gối co, chỉ ngả nửa đường.',kho:'Nằm duỗi thẳng, cuộn lên chạm mũi chân.'},
+  pball:{n:['sau'],p:['bung','gian'],cam:'Bụng giữ thân cuộn tròn; lưng được xoa bóp.',loi:['Lăn lên tới cổ','Lưng duỗi ra, "rơi" xuống thảm','Dùng đà chân để lăn về'],de:'Lăn ít, tay đỡ sau đùi.',kho:'Giữ thăng bằng 3 giây mỗi lần lên.'},
+  psls:{n:['bung'],p:['sau','gaphong'],cam:'Bụng trên giữ đầu vai; bụng dưới giữ lưng.',loi:['Lưng dưới vồng khi chân duỗi','Đầu vai rơi xuống giữa chừng','Đổi chân quá nhanh, mất kiểm soát'],de:'Đầu đặt trên thảm, chân duỗi cao.',kho:'Chân duỗi thấp hơn, gần ngang mắt.'},
+  pdls:{n:['bung','sau'],p:['vai'],cam:'Toàn bộ bụng, mạnh nhất khi tay chân duỗi xa.',loi:['Lưng dưới bật lên khi duỗi','Đầu ngả về sau theo tay','Nín thở'],de:'Chân duỗi gần thẳng đứng, tay chỉ lên trần.',kho:'Chân thấp hơn, tay sát tai.'},
+  psaw:{n:['cheo'],p:['gian','lung'],cam:'Xoay ở lưng ngực; căng đùi sau chân phía trước.',loi:['Hông bên kia nhấc khỏi thảm','Xoay bằng vai thay vì cả lưng ngực','Gập cổ quá'],de:'Ngồi trên khăn gấp, co gối nhẹ.',kho:'3 nhịp "cưa" sâu dần mỗi lần.'},
+  pswim:{n:['lung'],p:['mong','vai','sau'],cam:'Lưng, mông và vai sau, chéo hai bên.',loi:['Ngửa cổ nhìn ra trước','Nâng chân quá cao làm gập lưng dưới','Bụng thả trên thảm'],de:'Đổi tay chân chậm, giữ 2 giây mỗi bên.',kho:'Nhịp nhanh hơn, 3 × 20.'},
+  pleg:{n:['sau','vai'],p:['mong','bung'],cam:'Bụng giữ thân, vai đẩy sàn, mông chân đang nâng.',loi:['Hông nghiêng sang bên','Võng lưng khi nâng chân','Vai đổ ra trước cổ tay'],de:'Plank chống gối, chỉ duỗi một chân ra sau.',kho:'Giữ chân trên cao 3 giây.'},
+  pmermaid:{n:['gian'],p:['cheo'],cam:'Căng bên sườn và giữa các xương sườn.',loi:['Nghiêng người ra trước thay vì sang bên','Nhún vai lên tai'],de:'Ngồi xếp bằng.',kho:'Cuối mỗi lần, xoay ngực xuống phía sàn.'},
+  child:{n:['gian'],p:['lung','mong']},
+  catcow:{n:['gian'],p:['lung']},
+  bug:{n:['sau'],p:['bung','gaphong'],cam:'Bụng sâu; lưng dưới ép nhẹ xuống sàn.',loi:['Duỗi tay chân quá nhanh','Lưng bật khỏi sàn'],de:'Chỉ duỗi chân, tay giữ yên.',kho:'Duỗi chân thấp sát sàn.'},
+  bird:{n:['lung'],p:['mong','sau','vai'],cam:'Lưng và mông bên chân duỗi; bụng giữ thân không xoay.',loi:['Nâng chân quá cao làm võng lưng','Hông xoay mở ra'],de:'Chỉ duỗi chân, hai tay chống.',kho:'Gập khuỷu tay chạm gối dưới bụng rồi duỗi ra.'},
+  donkey:{n:['mong'],p:['lung'],cam:'Mông lớn bên chân đang đẩy.',loi:['Võng lưng khi đẩy chân','Xoay hông mở ra'],de:'Biên độ nhỏ.',kho:'Giữ trên cao 2 giây.'},
+  clam:{n:['hong'],p:['mong']},
+  side:{n:['cheo','hong'],p:['vai'],cam:'Eo bên dưới và hông ngoài.',loi:['Hông xệ xuống','Người đổ ra trước'],de:'Gối dưới chạm sàn.',kho:'Nâng chân trên (bài Plank nghiêng nâng chân).'},
+  sideleg:{n:['cheo','hong'],p:['duitrong','vai']},
+  slbridge:{n:['mong','duisau'],p:['hong']},
+  plank:{n:['sau'],p:['vai','mong']},hollow:{n:['bung','sau']},sup:{n:['lung'],p:['mong']},
+  bear:{n:['sau','vai']},mclimb:{n:['sau','gaphong']},tap:{n:['sau','vai'],p:['cheo']},bmarch:{n:['mong','sau']}
+};
+for(const k in CT){const c=CT[k];if(E[k])Object.assign(E[k],{nhom:c.n,phu:c.p||[]},c.cam?{cam:c.cam,loi:c.loi,de:c.de,kho:c.kho}:{})}
+/* Nhãn nhóm cơ và phần chi tiết (cảm nhận, lỗi hay gặp, dễ hơn, khó hơn) để chèn vào thẻ bài tập. */
+function chiTiet(e){
+  if(!e.nhom)return '';
+  let h=`<p class="nh">${e.nhom.map(g=>`<b title="${NHOM[g][1]}">${NHOM[g][0]}</b>`).join('')}${e.phu.map(g=>`<span title="${NHOM[g][1]}">${NHOM[g][0]}</span>`).join('')}</p>`;
+  return h;
+}
+function chiTietThem(e){
+  let h='';
+  if(e.cam)h+=`<details class="ct"><summary>Cảm nhận, lỗi hay gặp, dễ hơn, khó hơn</summary><p><b>Cảm nhận ở:</b> ${e.cam}</p><p><b>Lỗi hay gặp:</b></p><ul>${e.loi.map(x=>`<li>${x}</li>`).join('')}</ul><p><b>Dễ hơn:</b> ${e.de}</p><p><b>Khó hơn:</b> ${e.kho}</p></details>`;
+  return h;
+}
+/* Đếm số bài theo nhóm chính (c) và nhóm phụ (p) của một danh sách bài. */
+function demNhom(ex){const r={};for(const k of ex){const e=E[k];if(!e||!e.nhom)continue;for(const g of e.nhom)(r[g]||(r[g]={c:0,p:0})).c++;for(const g of e.phu)(r[g]||(r[g]={c:0,p:0})).p++}return r}
+function nhomBuoi(ex){const r=demNhom(ex);return `<p class="nh nhb"><span class="lb">Nhóm cơ chính trong buổi:</span>${Object.keys(NHOM).filter(g=>g!=='gian'&&r[g]&&r[g].c).map(g=>`<b title="${NHOM[g][1]}">${NHOM[g][0]} × ${r[g].c}</b>`).join('')}${r.gian&&r.gian.c?`<span>Giãn × ${r.gian.c}</span>`:''}</p>`}
 const SES=[
   {id:'kd',name:'Khởi động trước chạy',time:'12–15 phút',when:'Trước mọi buổi chạy, làm theo thứ tự từ trên xuống: đi bộ nhanh, vai và cổ chân, đá lăng chân cạnh tường, các bài mở hông, cuối cùng A-skip và gót chạm mông. Động tác nhẹ, biên độ tăng dần. Ngày chạy nhẹ, chạy dài hoặc chân còn mỏi thì bỏ hai bài cuối.',mini:['warm'],ex:KDN},
   {id:'gc',name:'Giãn cơ sau chạy',time:'10–12 phút',when:'Sau mọi buổi chạy, khi cơ còn ấm: 5 bài đứng trước, rồi 5 bài trên thảm. Giữ mỗi tư thế 30 giây, thở đều, không ép tới đau.',mini:['foam'],ex:GC},
@@ -384,9 +445,12 @@ const SES=[
   {id:'ky',name:'Kỹ thuật chạy',time:'15 phút',when:'1 lần mỗi tuần, sau khởi động và trước buổi chạy nhẹ. Làm từ tuần 3, khi đã chạy lại không đau.',ex:['march','aski','butt','sll','carioca','bskip']},
   {id:'toi',name:'Giãn cơ buổi tối',time:'12–15 phút',when:'Buổi tối ngày nghỉ hoặc ngày tập chân, nhẹ nhàng trước khi ngủ.',ex:['catcow','child','lhams','fig4','butter','hug']},
   {id:'mohong',name:'Mở khớp háng',time:'12–15 phút',when:'3–4 lần mỗi tuần: buổi tối, ngày nghỉ, hoặc sau buổi chạy nhẹ khi người còn ấm. Làm chậm, thở đều. Căng là được, đau nhói thì dừng. Đặc biệt có ích khi hông ngoài hay căng.',ex:['hcar','h9090','adrock','wgs','frog','pigeon','dsquat']},
-  {id:'pil1',name:'Pilates cơ bản',time:'25–30 phút',when:'Những tuần đầu, 2–3 buổi mỗi tuần, cách nhau ít nhất 1 ngày. Làm chậm, thở ra khi gắng sức, bụng dưới hóp nhẹ suốt bài. Làm đúng 6 lần tốt hơn làm sai 15 lần.',mini:['pbreath','kegel'],ex:['p100','ptoe','pbridge','pcircle','pside','pswan','pspine','child']},
-  {id:'pil2',name:'Pilates trung cấp',time:'35–40 phút',when:'Khi bài cơ bản đã làm đúng mà không mỏi cổ hay đau lưng. Giữ đúng thứ tự: làm nóng bụng, cuộn cột sống, bài chân, bài lưng, rồi giãn.',mini:['pbreath'],ex:['p100','prollup','pcircle','pball','psls','pdls','pspine','pside','pswim','psaw','pbridge','pmermaid']},
-  {id:'pil3',name:'Pilates nâng cao',time:'40–45 phút',when:'Sau khoảng 8 tuần tập đều, thay 1 buổi trung cấp mỗi tuần. Thêm plank nâng chân và plank nghiêng. Mỏi mà động tác xấu đi thì quay về bản trung cấp.',mini:['pbreath'],ex:['p100','prollup','pball','psls','pdls','psaw','pswim','pleg','side','pside','pbridge','pmermaid']},
+  {id:'pil1a',name:'Pilates cơ bản A: bụng sâu và lưng',time:'25 phút',when:'Buổi A xen kẽ buổi B. Bụng sâu và lưng làm xen nhau, không 2 bài cùng nhóm liền nhau. Làm chậm, thở ra khi gắng sức, bụng dưới hóp nhẹ suốt bài. Làm đúng 6 lần tốt hơn làm sai 15 lần.',mini:['pbreath','kegel'],ex:['heelslide','pswan','ptoe','bird','bug','pspine','child']},
+  {id:'pil1b',name:'Pilates cơ bản B: hông, mông và xoay',time:'25–30 phút',when:'Buổi B: khớp háng, mông, hông ngoài và eo. Lưng và bụng trước được nghỉ sau buổi A. Mỗi bài chân làm đủ hai bên.',mini:['pbreath','kegel'],ex:['pcircle','pbridge','pside','heelslide','donkey','side','pmermaid','child']},
+  {id:'pil2a',name:'Pilates trung cấp A: bụng và lưng',time:'35 phút',when:'Khi bài cơ bản đã làm đúng mà không mỏi cổ hay đau lưng. Mỗi bài bụng xen một bài lưng để cơ bụng kịp nghỉ; tối đa 3 bài bụng trước mỗi buổi.',mini:['pbreath'],ex:['p100','pswan','prollup','pswim','psls','bird','pspine','child']},
+  {id:'pil2b',name:'Pilates trung cấp B: hông, mông và xoay',time:'35–40 phút',when:'Buổi B: hông, mông, eo và xoay thân. Không có bài nâng đầu vai nên cổ và bụng trước được nghỉ.',mini:['pbreath'],ex:['pcircle','pbridge','pside','psaw','donkey','pball','side','pmermaid','child']},
+  {id:'pil3a',name:'Pilates nâng cao A: bụng và lưng',time:'40 phút',when:'Sau khoảng 8 tuần tập đều, thay 1 buổi trung cấp mỗi tuần. Mỏi mà động tác xấu đi thì quay về bản trung cấp.',mini:['pbreath'],ex:['p100','pswan','pdls','pswim','prollup','pleg','pspine','child']},
+  {id:'pil3b',name:'Pilates nâng cao B: hông, mông và xoay',time:'40–45 phút',when:'Bản khó của buổi B: cầu một chân và plank nghiêng nâng chân. Hông xệ hay lắc thì quay về bản trung cấp.',mini:['pbreath'],ex:['pcircle','slbridge','pside','psaw','donkey','pball','sideleg','pmermaid','child']},
   {id:'boi1',name:'Bơi kỹ thuật',time:'30–40 phút',when:'Khởi động 100–200 m bơi chậm, kiểu nào cũng được. Làm lần lượt các bài bên dưới, nghỉ 20–30 giây giữa các đoạn. Thả lỏng 100 m. Tổng khoảng 700–900 m.',mini:['sbub'],ex:['sglide','skick','sside','scatch','sfinger']},
   {id:'boi2',name:'Bơi sức bền nhẹ',time:'35–45 phút',when:'Khởi động 200 m chậm, 2 bài kỹ thuật, rồi phần chính bơi sải liên tục ở mức 4–5/10. Thả lỏng 100 m. Tổng khoảng 1.000–1.200 m. Chân còn mỏi sau chạy dài thì dùng phao kẹp ở phần chính.',ex:['skick','scatch','sbreath3','sfree']},
   {id:'boi3',name:'Chạy dưới nước',time:'25–35 phút',when:'Thay buổi chạy khi chân đau hoặc đang hồi phục chấn thương: giữ sức bền mà không có lực tiếp đất.',ex:['saqua']},
@@ -421,5 +485,5 @@ function fig(k,name,rm){
   const nen=f.nuoc?`<rect class="wa" x="0" y="${f.nuoc}" width="240" height="${140-f.nuoc}"/><path class="ws" d="M0 ${f.nuoc}q15 -4 30 0${'t30 0'.repeat(7)}"/>`:(f.mat?'<rect class="mat" x="12" y="126" width="216" height="6" rx="3"/>':'')+'<line class="fl" x1="6" y1="132" x2="234" y2="132"/>';
   return `<svg viewBox="0 0 240 140" role="img" aria-label="Minh họa ${name}">${nen}<g transform="translate(0,${f.dy||0})">${f.pre||''}${l}<circle class="hd" cx="${st.hd[0]}" cy="${st.hd[1]}" r="${f.r||9}">${hk}</circle>${w}${f.post||''}</g></svg>`;
 }
-window.BaiTap={F,E,LV,SES,fig,KD,KDN,GC};
+window.BaiTap={F,E,LV,SES,fig,KD,KDN,GC,NHOM,chiTiet,chiTietThem,demNhom,nhomBuoi};
 })();

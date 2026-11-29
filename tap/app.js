@@ -294,7 +294,7 @@ function exCard(id,k){
   const e=BT.E[k],key=id+':'+k;
   const dots=Array.from({length:e.sets},(_,i)=>`<button class="dot" data-k="${key}" data-i="${i}" aria-pressed="${isDone(key,i)}" aria-label="Hiệp ${i+1}">${e.side?(i%2?'P':'T')+(Math.floor(i/2)+1):i+1}</button>`).join('');
   const tm=e.t?`<button class="btn tm" data-k="${key}" data-t="${e.t}">Bấm giờ ${e.t}s</button>`:'';
-  return `<article class="card"><div class="fg">${BT.fig(e.fig||k,e.name,S.anim===false)}</div><div class="cb"><h3>${e.name}</h3><div class="dose">${e.dose}</div><ul class="cues">${e.cues.map(c=>`<li>${c}</li>`).join('')}</ul>${e.yt?`<a class="vid" href="${e.yt}" target="_blank" rel="noopener">▶ Xem video mẫu</a>`:''}${e.side?'<p class="hint">T là bên trái, P là bên phải</p>':''}<div class="sets">${dots}${tm}</div></div></article>`;
+  return `<article class="card"><div class="fg">${BT.fig(e.fig||k,e.name,S.anim===false)}</div><div class="cb"><h3>${e.name}</h3><div class="dose">${e.dose}</div>${BT.chiTiet(e)}<ul class="cues">${e.cues.map(c=>`<li>${c}</li>`).join('')}</ul>${BT.chiTietThem(e)}${e.yt?`<a class="vid" href="${e.yt}" target="_blank" rel="noopener">▶ Xem video mẫu</a>`:''}${e.side?'<p class="hint">T là bên trái, P là bên phải</p>':''}<div class="sets">${dots}${tm}</div></div></article>`;
 }
 const isDone=(k,i)=>!!(S.done[k]||[])[i];
 function dayKeys(d){
@@ -893,11 +893,26 @@ const PX=()=>S.pil||PD||(PD=PMAU());
 const ngayGiua=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5);
 const PHA_PIL=['Nền tảng','Tăng dần','Nâng cao'];
 /* Buổi của một ngày: tuần 1–4 Pilates cơ bản, 5–8 xen kẽ trung cấp, từ tuần 9 trung cấp + 1 buổi nâng cao. Cứ tuần thứ 4 là tuần nhẹ. */
+/* Ngày trong lịch chạy (nếu có): có core, sức mạnh chân, chạy dài/nặng không. */
+function chayNgay(date){const P=S.hs?plan():null,d=P&&P.byId[date];return {core:!!(d&&d.bt&&d.bt.core),sm:!!(d&&d.bt&&d.bt.sm),chan:!!(d&&(d.loai==='dai'||d.loai==='dai2'||d.loai==='nang'))}}
+/* Chọn buổi A (bụng, lưng) hay B (hông, mông, xoay) cho một ngày Pilates, tránh dồn với lịch chạy:
+   cùng ngày tập sức mạnh chân → A; cùng ngày có core → B; cùng ngày chạy dài/nặng, hoặc hôm sau chạy dài/nặng/tập sức mạnh → A (chân đỡ bị tập dồn);
+   hôm trước/hôm sau có core → B; còn lại luân phiên A, B theo thứ tự buổi. Hôm trước cũng Pilates thì không lặp lại cùng buổi. */
+function bienThe(x,date,w,pi,sau){
+  const r=chayNgay(date),tr=chayNgay(LC.addD(date,-1)),ma=chayNgay(LC.addD(date,1)),co=(w*x.pil.length+pi)%2?'b':'a';
+  if(r.sm)return 'a';if(r.core)return 'b';
+  let v=co;const A=r.chan||ma.sm||ma.chan,B=tr.core||ma.core;
+  if(A&&!B)v='a';else if(B&&!A)v='b';
+  if(!sau){const hq=LC.addD(date,-1),t=LC.thu(hq),i=x.pil.indexOf(t);if(i>=0&&bienThe(x,hq,t===6?w-1:w,i,1)===v)v=v==='a'?'b':'a'}
+  return v;
+}
 function pilNgay(x,date){
   const w=Math.floor(ngayGiua(x.bd,date)/7);if(w<0)return {w,ds:[],nhe:false,pha:0};
   const t=LC.thu(date),ds=[],nhe=w%4===3,e=w+(x.muc==='vua'?4:x.muc==='cao'?8:0),pha=e<4?0:e<8?1:2;
   const pi=x.pil.indexOf(t);
-  if(pi>=0)ds.push(pha===0?'pil1':pha===1?(pi%2===0&&!nhe?'pil2':'pil1'):(pi===x.pil.length-1&&x.pil.length>1&&!nhe?'pil3':'pil2'));
+  /* Mức: tuần 1–4 cơ bản, 5–8 xen trung cấp, từ tuần 9 trung cấp + 1 buổi nâng cao. Buổi A (bụng, lưng) và B (hông, mông, xoay)
+     luân phiên theo thứ tự buổi, nên 2 buổi liền nhau (kể cả qua tuần) luôn khác nhóm cơ chính. */
+  if(pi>=0){const L=pha===0?1:pha===1?(pi%2===0&&!nhe?2:1):(pi===x.pil.length-1&&x.pil.length>1&&!nhe?3:2);ds.push('pil'+L+bienThe(x,date,w,pi))}
   const bi=x.boi.indexOf(t);
   if(bi>=0){let sid;
     if(nhe||(x.mucBoi==='moi'&&w<4))sid='boi1';
@@ -907,8 +922,26 @@ function pilNgay(x,date){
   if(!ds.length&&x.hong){const tu=[0,1,2,3,4,5,6].filter(i=>!x.pil.includes(i)&&!x.boi.includes(i));if(tu.indexOf(t)<tu.length-1)ds.push('mohong')}
   return {w,ds,nhe,pha};
 }
-const PTAG={pil1:'Pilates',pil2:'Pilates',pil3:'Pilates',boi1:'Bơi',boi2:'Bơi',boi3:'Bơi',mohong:'Mở háng'};
-const PCLR={pil1:'var(--z3)',pil2:'var(--z3)',pil3:'var(--z3)',boi1:'var(--z2)',boi2:'var(--z2)',boi3:'var(--z2)',mohong:'var(--z1)'};
+const PTAG={boi1:'Bơi',boi2:'Bơi',boi3:'Bơi',mohong:'Mở háng'},PCLR={boi1:'var(--z2)',boi2:'var(--z2)',boi3:'var(--z2)',mohong:'var(--z1)'};
+for(const v of ['1a','1b','2a','2b','3a','3b']){PTAG['pil'+v]='Pilates '+v[1].toUpperCase();PCLR['pil'+v]='var(--z3)'}
+/* Nhóm cơ chính theo ngày (Pilates + core của lịch chạy nếu có) để xem tuần có dồn nhóm nào không. */
+function nhomNgay(date){
+  const ex=[],c=chayNgay(date),P=S.hs?plan():null,d=P&&P.byId[date];
+  for(const sid of pilNgay(PX(),date).ds)if(sid.startsWith('pil'))ex.push(...BT.SES.find(s=>s.id===sid).ex);
+  if(c.core)ex.push(...BT.SES.find(s=>s.id==='core').ex);
+  return {r:BT.demNhom(ex),core:c.core,sm:c.sm,loai:d&&d.loai};
+}
+function bangNhomTuan(da){
+  const n=da.map(nhomNgay),gs=Object.keys(BT.NHOM).filter(g=>g!=='gian'&&n.some(x=>x.r[g]&&x.r[g].c));
+  if(!gs.length)return '';
+  const coChay=n.some(x=>x.core||x.sm);
+  return `<details class="blk"><summary><h3>Nhóm cơ trong tuần</h3><span class="mut">tránh tập dồn</span></summary><div class="blkin">
+    <p class="note">● là nhóm chính, số là số bài. Cùng một nhóm (trừ bụng sâu) không nên có ● ở 2 ngày liền nhau; ô tô màu là chỗ bị liền.${coChay?' Đã tính cả bài Core của lịch chạy; SM là buổi sức mạnh chân.':''}</p>
+    <div class="tw"><table class="zt nt"><thead><tr><th></th>${DOW.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>
+    ${gs.map(g=>`<tr><th title="${BT.NHOM[g][1]}">${BT.NHOM[g][0]}</th>${n.map((x,i)=>{const c=x.r[g]&&x.r[g].c,dc=c&&g!=='sau'&&i>0&&n[i-1].r[g]&&n[i-1].r[g].c;return `<td${dc?' class="dc" title="Ngày trước cũng tập nhóm này"':''}>${c?'●'+(c>1?c:''):''}</td>`}).join('')}</tr>`).join('')}
+    ${coChay?`<tr><th>Lịch chạy</th>${n.map(x=>`<td>${[x.core?'Core':'',x.sm?'SM':''].filter(Boolean).join(' ')}</td>`).join('')}</tr>`:''}
+    </tbody></table></div></div></details>`;
+}
 const pTag=ds=>!ds.length?'Nghỉ':ds.length>1?'Pilates + bơi':PTAG[ds[0]];
 function pilKeys(date){const ks=[];for(const sid of pilNgay(PX(),date).ds){const x=BT.SES.find(s=>s.id===sid);for(const k of [...(x.mini||[]),...x.ex]){const e=BT.E[k];ks.push([k,e.mini?1:e.sets])}}return ks}
 function pilForm(x,moi){
@@ -941,15 +974,21 @@ function vPilates(){
     ${ss.length?`<div class="row"><span class="prog num" id="pg" style="font-size:22px;font-weight:700"></span><button class="btn sm" id="rstp" type="button">Bỏ đánh dấu</button></div>`:''}</div>`;
   if(N0.nhe&&ss.some(s=>s.id!=='mohong'))h+=`<p class="msg info">Tuần nhẹ: mỗi bài làm khoảng 2/3 số lần, bơi ngắn hơn khoảng 1/3. Cơ thể cần tuần này để hấp thụ 3 tuần trước.</p>`;
   if(!ss.length)h+=`<p class="note">Ngày nghỉ hẳn. Đi bộ nhẹ thì tốt; không cần tập thêm.</p>`;
+  {const sp=ss.find(s=>s.id.startsWith('pil'));if(sp){const nh=nhomNgay(PSEL),tr=nhomNgay(LC.addD(PSEL,-1)),A=sp.id.endsWith('a');
+    if(nh.core)h+=`<p class="msg warn">Hôm nay lịch chạy cũng có Core 15 phút. Làm buổi Pilates này là đủ, bỏ Core của lịch chạy.</p>`;
+    else if(tr.core&&A)h+=`<p class="msg info">Hôm qua đã tập Core. Buổi này nhiều bài bụng: mỗi bài bụng trước làm bớt 1 hiệp.</p>`;
+    if(nh.sm&&!A)h+=`<p class="msg warn">Hôm nay lịch chạy có tập sức mạnh chân. Buổi B này cũng nhiều bài mông và hông: chỉ làm phần bụng sâu và giãn, hoặc dời Pilates sang hôm khác.</p>`;
+    if(nh.loai==='dai'||nh.loai==='dai2'||nh.loai==='nang')h+=`<p class="msg info">Hôm nay có buổi chạy ${nh.loai==='nang'?'nặng':'dài'}. Tập Pilates cách buổi chạy vài tiếng, mỗi bài làm khoảng 2/3 số lần.</p>`}}
   for(const s of ss){
-    h+=`<details class="blk" open><summary><h3>${s.id==='mohong'?'Mở khớp háng':s.name}</h3><span class="mut">${s.time}</span></summary><div class="blkin"><p class="note">${s.when}</p>${s.mini?`<div class="minis">${s.mini.map(k=>miniCard('p'+PSEL,k)).join('')}</div>`:''}<div class="grid">${s.ex.map(k=>exCard('p'+PSEL,k)).join('')}</div></div></details>`;
+    h+=`<details class="blk" open><summary><h3>${s.id==='mohong'?'Mở khớp háng':s.name}</h3><span class="mut">${s.time}</span></summary><div class="blkin"><p class="note">${s.when}</p>${s.id.startsWith('pil')?BT.nhomBuoi(s.ex):''}${s.mini?`<div class="minis">${s.mini.map(k=>miniCard('p'+PSEL,k)).join('')}</div>`:''}<div class="grid">${s.ex.map(k=>exCard('p'+PSEL,k)).join('')}</div></div></details>`;
   }
   h+=`<details class="blk"><summary><h3>An toàn</h3><span class="mut">đọc một lần trước khi tập</span></summary><div class="blkin"><ul class="steps">
     <li>Đang mang thai, sinh con dưới 6 tháng (nhất là khi bụng bị tách cơ), thoát vị đĩa đệm hoặc loãng xương: hỏi bác sĩ trước. Thường phải bỏ các bài cuộn người như Cuộn người lên xuống, Lăn như quả bóng, Duỗi hai chân, Cưa.</li>
     <li>Mỏi cổ khi nâng đầu là bình thường lúc đầu: hạ đầu xuống nghỉ rồi làm tiếp. Đau lưng dưới thì dừng bài đó, kiểm tra lại lưng có vồng lên không.</li>
     <li>Không ăn no 1–2 tiếng trước buổi tập. Bơi: không bơi một mình ở chỗ sâu, dừng ngay khi chuột rút hoặc chóng mặt.</li>
     <li>Tập đều 3 buổi mỗi tuần thì sau khoảng 4–6 tuần thấy bụng và lưng chắc hơn, sau 8–12 tuần thấy rõ dáng đứng và độ dẻo.</li></ul></div></details>`;
-  h+=`<details class="blk"><summary><h3>Cả 12 tuần</h3><span class="mut">buổi nào vào tuần nào</span></summary><div class="blkin"><table class="zt"><thead><tr><th>Tuần</th><th>Giai đoạn</th><th>Pilates</th><th>Bơi</th></tr></thead><tbody>${Array.from({length:12},(_,i)=>{const s0=LC.addD(x.bd,i*7),ns=[0,1,2,3,4,5,6].map(j=>pilNgay(x,LC.addD(s0,j))),f=p=>ns.flatMap(n=>n.ds.filter(d=>d.startsWith(p))).map(d=>BT.SES.find(s=>s.id===d).name.replace(/^Pilates |^Bơi /,'')).join(', ')||'–';return `<tr${s0===st?' style="font-weight:700"':''}><td>${i+1} · ${dm(s0)}</td><td>${PHA_PIL[ns[0].pha]}${ns[0].nhe?' (nhẹ)':''}</td><td>${f('pil')}</td><td>${f('boi')}</td></tr>`}).join('')}</tbody></table><p class="note" style="margin-top:10px">Xem từng động tác và hình minh họa trong <a href="../bai-tap-bo-tro.html#pil">Thư viện bài tập</a>.</p></div></details>`;
+  h+=bangNhomTuan(da);
+  h+=`<details class="blk"><summary><h3>Cả 12 tuần</h3><span class="mut">buổi nào vào tuần nào</span></summary><div class="blkin"><table class="zt"><thead><tr><th>Tuần</th><th>Giai đoạn</th><th>Pilates</th><th>Bơi</th></tr></thead><tbody>${Array.from({length:12},(_,i)=>{const s0=LC.addD(x.bd,i*7),ns=[0,1,2,3,4,5,6].map(j=>pilNgay(x,LC.addD(s0,j))),f=p=>ns.flatMap(n=>n.ds.filter(d=>d.startsWith(p))).map(d=>BT.SES.find(s=>s.id===d).name.replace(/^Pilates |^Bơi /,'').replace(/:.*/,'')).join(', ')||'–';return `<tr${s0===st?' style="font-weight:700"':''}><td>${i+1} · ${dm(s0)}</td><td>${PHA_PIL[ns[0].pha]}${ns[0].nhe?' (nhẹ)':''}</td><td>${f('pil')}</td><td>${f('boi')}</td></tr>`}).join('')}</tbody></table><p class="note" style="margin-top:10px">Xem từng động tác và hình minh họa trong <a href="../bai-tap-bo-tro.html#pil">Thư viện bài tập</a>.</p></div></details>`;
   h+=`<details class="blk"><summary><h3>Cài đặt</h3><span class="mut">ngày tập, trình độ, ngày bắt đầu</span></summary><div class="blkin">${pilForm(x,false)}<div class="row" style="margin-top:14px"><button class="btn" data-a="pilXoa">Xoá lịch Pilates và bơi</button></div></div></details>`;
   return h;
 }

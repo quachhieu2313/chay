@@ -55,6 +55,14 @@ h2{font-size:clamp(32px,5vw,44px);line-height:1.05;margin:0}
 .cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
 h3{font-size:26px;line-height:1.05;margin:0}
 .dose{font-size:21px;font-weight:700;color:var(--acc)}
+.nh{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0}
+.nh b,.nh span{font-size:12.5px;padding:2px 9px;border-radius:11px;border:1px solid var(--line)}
+.nh b{font-weight:700;background:var(--pan);color:var(--ink)}
+.nh span{font-weight:500;color:var(--mut)}
+.nh .lb{border:0;padding:2px 0;font-weight:600}
+.ct{margin:8px 0 0;font-size:14px;color:var(--mut)}
+.ct summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.ct p{margin:6px 0 0}.ct ul{margin:2px 0 0;padding-left:18px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;background:var(--pan);color:var(--mut)}
 .tags .l1{color:var(--acc)}
@@ -153,9 +161,9 @@ svg .ws{stroke:var(--z2);stroke-width:2;fill:none;opacity:.55}
 <script>
 {
 const K='bai-tap-bo-tro-v1';
-const {F,E,LV,SES}=window.BaiTap;
+const {F,E,LV,SES,chiTiet,chiTietThem,nhomBuoi}=window.BaiTap;
 const TABS=[['ses','Buổi mẫu'],['warm','Khởi động'],['drill','Kỹ thuật chạy'],['bw','Sức mạnh không tạ'],['wt','Tạ'],['core','Core'],['mob','Giãn cơ'],['hip','Mở khớp háng'],['pil','Pilates'],['swim','Bơi'],['van','Văn phòng'],['plyo','Bật nhảy']];
-const INTRO={warm:'Trước mọi buổi chạy, 12–15 phút. Động tác nhẹ, biên độ tăng dần, không giữ lâu như giãn cơ. Buổi mẫu "Khởi động trước chạy" xếp sẵn thứ tự.',drill:'Làm sau 5 phút đi bộ hoặc chạy chậm, trước buổi chạy nhẹ. Không làm trước buổi chạy dài khi chân đang mỏi.',bw:'Nền tảng cho những tuần đầu chạy lại. Khi làm đủ số lần mà vẫn dễ thì chuyển sang bản có tạ.',wt:'Chọn tạ sao cho hết hiệp vẫn còn làm được thêm 2–3 lần. Ghi mức tạ vào ô trên thẻ để lần sau nhớ.',core:'10–15 phút, 2–3 lần mỗi tuần. Giữ đúng tư thế quan trọng hơn giữ lâu.',mob:'Sau buổi chạy hoặc buổi tối. Giữ mỗi tư thế 30 giây, thở đều, không ép tới đau.',hip:'Giữ khớp háng linh hoạt theo mọi hướng: xoay trong, xoay ngoài, mở ngang. Người chạy chủ yếu dùng hông theo một hướng nên các hướng khác dễ cứng, kéo căng hông ngoài. Làm 3–4 lần mỗi tuần, chậm, không ép tới đau.',pil:'Pilates trên thảm: chậm, có kiểm soát, đi cùng nhịp thở. Bụng dưới hóp nhẹ suốt bài, cột sống giữ đường cong tự nhiên. Người mới bắt đầu từ buổi mẫu Pilates cơ bản. Đang mang thai, mới sinh, hoặc có thoát vị đĩa đệm, loãng xương thì hỏi bác sĩ trước và bỏ các bài cuộn người. Nữ nên tập thêm buổi mẫu Bổ trợ cho nữ (sàn chậu, bụng sâu, mông).',swim:'Bài kỹ thuật cho bơi sải, cùng bài chạy dưới nước. Với người chạy, bơi là buổi tập tim phổi mà chân được nghỉ. Hạn chế đạp chân ếch mạnh nếu gối hay đau, vì động tác xoắn gối.',van:'Bài đứng, nhẹ, làm ngay trong văn phòng mà không đổ mồ hôi; hợp nhất là sau bữa trưa. Đi bộ 10 phút sau ăn là phần có tác dụng nhất. Mỡ bụng không giảm tại chỗ bằng bài bụng: nó giảm nhờ tổng vận động cả tuần, ăn uống và ngủ đủ. Buổi sáng chọn buổi mẫu Sau bữa trưa ở văn phòng.',plyo:'Bài bật nhảy tập sức bật và phản ứng nhanh của gân, cơ. Tải lên gân và gối cao hơn bài thường: chỉ làm khi đã chạy đều ít nhất 4 tuần không đau, 1–2 lần mỗi tuần, ít lần mà chất lượng. Đau mặt ngoài gối, gân gót hay ống chân thì dừng nhóm này.'};
+const INTRO={warm:'Trước mọi buổi chạy, 12–15 phút. Động tác nhẹ, biên độ tăng dần, không giữ lâu như giãn cơ. Buổi mẫu "Khởi động trước chạy" xếp sẵn thứ tự.',drill:'Làm sau 5 phút đi bộ hoặc chạy chậm, trước buổi chạy nhẹ. Không làm trước buổi chạy dài khi chân đang mỏi.',bw:'Nền tảng cho những tuần đầu chạy lại. Khi làm đủ số lần mà vẫn dễ thì chuyển sang bản có tạ.',wt:'Chọn tạ sao cho hết hiệp vẫn còn làm được thêm 2–3 lần. Ghi mức tạ vào ô trên thẻ để lần sau nhớ.',core:'10–15 phút, 2–3 lần mỗi tuần. Giữ đúng tư thế quan trọng hơn giữ lâu.',mob:'Sau buổi chạy hoặc buổi tối. Giữ mỗi tư thế 30 giây, thở đều, không ép tới đau.',hip:'Giữ khớp háng linh hoạt theo mọi hướng: xoay trong, xoay ngoài, mở ngang. Người chạy chủ yếu dùng hông theo một hướng nên các hướng khác dễ cứng, kéo căng hông ngoài. Làm 3–4 lần mỗi tuần, chậm, không ép tới đau.',pil:'Pilates trên thảm: chậm, có kiểm soát, đi cùng nhịp thở. Bụng dưới hóp nhẹ suốt bài, cột sống giữ đường cong tự nhiên. Mỗi bài ghi nhóm cơ chính (ô đậm) và nhóm phụ. Mỗi mức có 2 buổi xen kẽ: A cho bụng và lưng, B cho hông, mông và xoay thân, để cùng một nhóm cơ không bị tập 2 ngày liền. Người mới bắt đầu từ Pilates cơ bản A và B. Đang mang thai, mới sinh, hoặc có thoát vị đĩa đệm, loãng xương thì hỏi bác sĩ trước và bỏ các bài cuộn người. Nữ nên tập thêm buổi mẫu Bổ trợ cho nữ (sàn chậu, bụng sâu, mông).',swim:'Bài kỹ thuật cho bơi sải, cùng bài chạy dưới nước. Với người chạy, bơi là buổi tập tim phổi mà chân được nghỉ. Hạn chế đạp chân ếch mạnh nếu gối hay đau, vì động tác xoắn gối.',van:'Bài đứng, nhẹ, làm ngay trong văn phòng mà không đổ mồ hôi; hợp nhất là sau bữa trưa. Đi bộ 10 phút sau ăn là phần có tác dụng nhất. Mỡ bụng không giảm tại chỗ bằng bài bụng: nó giảm nhờ tổng vận động cả tuần, ăn uống và ngủ đủ. Buổi sáng chọn buổi mẫu Sau bữa trưa ở văn phòng.',plyo:'Bài bật nhảy tập sức bật và phản ứng nhanh của gân, cơ. Tải lên gân và gối cao hơn bài thường: chỉ làm khi đã chạy đều ít nhất 4 tuần không đau, 1–2 lần mỗi tuần, ít lần mà chất lượng. Đau mặt ngoài gối, gân gót hay ống chân thì dừng nhóm này.'};
 
 const now=new Date();
 const TODAY=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
@@ -188,7 +196,7 @@ function exCard(k,sid){
   const dots=sid?Array.from({length:e.sets},(_,i)=>`<button class="dot" data-k="${key}" data-i="${i}" aria-pressed="${isDone(key,i)}" aria-label="Hiệp ${i+1}">${e.side?(i%2?'P':'T')+(Math.floor(i/2)+1):i+1}</button>`).join(''):'';
   const tm=sid&&e.t?`<button class="btn tm" data-k="${key}" data-t="${e.t}">Bấm giờ ${e.t}s</button>`:'';
   const kg=e.kg?`<label class="kg">Tạ đang dùng <input type="number" inputmode="decimal" min="0" max="200" step="0.5" data-kg="${k}" value="${esc(S.kg[k]??'')}" aria-label="Mức tạ ${e.name}"> kg</label>`:'';
-  return `<article class="card"><div class="fg">${fig(e.fig||k,e.name)}</div><div class="cb"><h3>${e.name}</h3><div class="dose">${e.dose}</div><div class="tags"><span class="l${e.lv}">${LV[e.lv]}</span><span>${e.eq}</span></div><p class="why">${e.why}</p><ul class="cues">${e.cues.map(c=>`<li>${c}</li>`).join('')}</ul>${e.yt?`<a class="vid" href="${e.yt}" target="_blank" rel="noopener">▶ Xem video mẫu</a>`:''}${e.side?'<p class="hint">T là bên trái, P là bên phải</p>':''}${kg}${sid?`<div class="sets">${dots}${tm}</div>`:''}</div></article>`;
+  return `<article class="card"><div class="fg">${fig(e.fig||k,e.name)}</div><div class="cb"><h3>${e.name}</h3><div class="dose">${e.dose}</div><div class="tags"><span class="l${e.lv}">${LV[e.lv]}</span><span>${e.eq}</span></div>${chiTiet(e)}<p class="why">${e.why}</p><ul class="cues">${e.cues.map(c=>`<li>${c}</li>`).join('')}</ul>${chiTietThem(e)}${e.yt?`<a class="vid" href="${e.yt}" target="_blank" rel="noopener">▶ Xem video mẫu</a>`:''}${e.side?'<p class="hint">T là bên trái, P là bên phải</p>':''}${kg}${sid?`<div class="sets">${dots}${tm}</div>`:''}</div></article>`;
 }
 function counts(x){let t=0,n=0;for(const k of [...(x.mini||[]),...x.ex]){const e=E[k],c=e.mini?1:e.sets,a=DN()[x.id+':'+k]||[];t+=c;for(let i=0;i<c;i++)if(a[i])n++;}return[n,t]}
 function prog(){const x=SES.find(s=>s.id===ses),el=document.getElementById('pg');if(el&&x){const[n,t]=counts(x);el.textContent=`${n}/${t} xong`;}}
@@ -199,7 +207,7 @@ function render(){
   if(view==='ses'){
     const x=SES.find(s=>s.id===ses);
     h=`<div class="chips" role="group" aria-label="Chọn buổi mẫu">${SES.map(s=>`<button data-s="${s.id}" aria-pressed="${s.id===ses}">${s.name}</button>`).join('')}</div>`
-      +`<div class="ph"><div><p class="kick">Buổi mẫu · ${x.time}</p><h2>${x.name}</h2><p class="sub">${x.when}</p></div><div class="pr"><span class="prog" id="pg"></span><button class="btn" id="rst">Bỏ đánh dấu</button></div></div>`
+      +`<div class="ph"><div><p class="kick">Buổi mẫu · ${x.time}</p><h2>${x.name}</h2><p class="sub">${x.when}</p>${/^pil\d/.test(x.id)?nhomBuoi(x.ex):''}</div><div class="pr"><span class="prog" id="pg"></span><button class="btn" id="rst">Bỏ đánh dấu</button></div></div>`
       +(x.mini?`<div class="minis">${x.mini.map(k=>miniCard(k,x.id)).join('')}</div>`:'')
       +`<div class="grid">${x.ex.map(k=>exCard(k,x.id)).join('')}</div>`;
   }else{
