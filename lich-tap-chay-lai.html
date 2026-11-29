@@ -209,6 +209,7 @@ details.blk>summary:focus-visible{outline:3px solid var(--trk);outline-offset:4p
 
 <script src="firebase-config.js"></script>
 <script src="dong-bo.js"></script>
+<script src="bai-tap-data.js"></script>
 <script>
 {
 const K='lich-tap-chay-lai-v1';
@@ -275,7 +276,7 @@ const E={
   hipf:{name:'Giãn cơ gập hông',dose:'30 giây mỗi bên',sets:2,side:1,t:30,cues:['Một chân trước một chân sau như bước dài','Siết mông, đẩy hông ra trước, thân giữ thẳng','Thấy căng ở phía trước hông của chân sau là đúng']}
 };
 Object.assign(E,{
-  wwalk:{mini:1,name:'Đi bộ nhanh rồi chạy thật chậm',dose:'5 phút',note:'Làm ấm người, rồi làm 4 bài dưới. Mỗi bài nhẹ nhàng, biên độ tăng dần.'},
+  wwalk:{mini:1,name:'Đi bộ nhanh rồi chạy thật chậm',dose:'5 phút',note:'Làm ấm người, rồi làm 10 bài dưới theo thứ tự. Mỗi bài nhẹ nhàng, biên độ tăng dần.'},
   swing:{name:'Đá lăng chân trước sau',dose:'10 lần mỗi chân',sets:2,side:1,cues:['Đứng nghiêng cạnh tường hoặc cột, một tay vịn','Thả lỏng cho chân đung đưa, biên độ tăng dần','Chân ra sau thì không ưỡn lưng']},
   lswing:{name:'Đá lăng chân sang ngang',dose:'10 lần mỗi chân',sets:2,side:1,cues:['Một tay vịn tường hoặc cột','Chân đung đưa ngang qua trước người rồi ra ngoài','Thân giữ yên, không lắc theo chân']},
   hipc:{name:'Mở cổng hông',dose:'8 lần mỗi chân',sets:2,side:1,cues:['Nâng gối lên trước ngang hông, hai tay chống hông','Xoay gối ra ngoài rồi hạ xuống, như mở cánh cổng','Lượt sau làm ngược lại, từ ngoài vào trong']},
@@ -285,7 +286,9 @@ Object.assign(E,{
   fig4:{name:'Giãn mông số 4',dose:'30 giây mỗi bên',sets:2,side:1,t:30,cues:['Nằm ngửa, đặt cổ chân lên gối chân kia','Ôm sau đùi chân dưới, kéo về phía ngực','Không có thảm thì làm khi ngồi ghế: gác cổ chân lên gối, đổ người về trước']}
 });
 /* Ngày chạy: khởi động trước (WU), giãn cơ sau (CD). */
-const WU=['swing','lswing','hipc','march'],CD=['calfst','quad','hams','hipf','fig4'];
+/* Danh sách lấy từ bai-tap-data.js (dùng chung với trang tap/); bài nào trang này chưa có thì mượn nội dung và hình bên đó. */
+const BT=window.BaiTap,WU=BT.KD,CD=BT.GC;
+for(const k of [...WU,...CD])if(!E[k])E[k]=BT.E[k];
 const OFF_EX=['dcalf','kick','abd','sit','obal','dpush'],OFF_ST=['quad','hipf'];
 
 const LEG=['bridge','squat','calf','clam','bal'],CORE=['plank','side','bug','bird','push'],CORE2=['plank','side','bug','bird'];
@@ -379,6 +382,7 @@ let cur=hashDay()||(byId(TODAY)?TODAY:(TODAY<FIRST?FIRST:LAST));
 const KT='0;.4;.55;.95;1',KS='.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1';
 const am=(at,a,b,d)=>a===b?'':`<animate attributeName="${at}" values="${a};${b};${b};${a};${a}" keyTimes="${KT}" calcMode="spline" keySplines="${KS}" dur="${d}s" repeatCount="indefinite"/>`;
 function fig(k,name){
+  if(!F[k])return BT.fig(k,name,RM());
   const f=F[k],A=f.j,B={...A,...(f.b||{})},mv=!!f.b&&!RM(),P=RM()?B:A,d=f.dur||3.2;
   const segs=[...f.s].sort((p,q)=>(p[2]||0)-(q[2]||0));
   const l=segs.map(([p,q,x])=>{
@@ -504,9 +508,9 @@ function render(){
       +(L.st.length?`<h3 class="subh">Giãn cơ cuối buổi</h3><div class="grid">${L.st.map(k=>exCard(d.id,k)).join('')}</div><p class="note" style="margin-top:16px">Ngoài giờ trưa, cứ 45–60 phút bạn đứng dậy đi lại khoảng 2 phút.</p>`:'');
   }
   else if(d.kind==='run'){
-    const wu=`<details class="blk" id="wu"${wuOpen?' open':''}><summary><h3 class="subh">Trước khi chạy: khởi động</h3><span class="hc">8–10 phút</span></summary><div class="minis">${d.wm.map(k=>miniCard(d.id,k)).join('')}</div><div class="grid">${d.wu.map(k=>exCard(d.id,k)).join('')}</div><p class="note" style="margin-top:16px">Muốn kỹ hơn thì làm buổi <a href="bai-tap-bo-tro.html#kd">Khởi động trước chạy</a> trên trang Bài tập bổ trợ.</p></details>`;
+    const wu=`<details class="blk" id="wu"${wuOpen?' open':''}><summary><h3 class="subh">Trước khi chạy: khởi động</h3><span class="hc">12–15 phút</span></summary><div class="minis">${d.wm.map(k=>miniCard(d.id,k)).join('')}</div><div class="grid">${d.wu.map(k=>exCard(d.id,k)).join('')}</div><p class="note" style="margin-top:16px">Muốn kỹ hơn thì làm buổi <a href="bai-tap-bo-tro.html#kd">Khởi động trước chạy</a> trên trang Bài tập bổ trợ.</p></details>`;
     const core=d.ex?`<h3 class="subh">Sau khi chạy: core</h3><div class="grid">${d.ex.map(k=>exCard(d.id,k)).join('')}</div>`:'';
-    const cd=`<h3 class="subh">Sau khi chạy: giãn cơ</h3><p class="note">Làm ngay khi về, lúc cơ còn ấm, khoảng 8 phút. Giữ mỗi tư thế 30 giây, thở đều, không ép tới đau. Thêm bài: buổi <a href="bai-tap-bo-tro.html#gc">Giãn cơ sau chạy</a> và <a href="bai-tap-bo-tro.html#toi">Giãn cơ buổi tối</a>.</p><div class="grid">${d.cd.map(k=>exCard(d.id,k)).join('')}</div>`;
+    const cd=`<h3 class="subh">Sau khi chạy: giãn cơ</h3><p class="note">Làm ngay khi về, lúc cơ còn ấm, khoảng 10–12 phút: 5 bài đứng trước, rồi 5 bài trên thảm. Giữ mỗi tư thế 30 giây, thở đều, không ép tới đau. Thêm bài: buổi <a href="bai-tap-bo-tro.html#gc">Giãn cơ sau chạy</a> và <a href="bai-tap-bo-tro.html#toi">Giãn cơ buổi tối</a>.</p><div class="grid">${d.cd.map(k=>exCard(d.id,k)).join('')}</div>`;
     body=check(d.id)+wu+`<h3 class="subh">Chạy</h3>`+runCard(d)+core+cd;
   }
   else body=`<div class="rest"><p>Không có bài tập. Đây là ngày để cơ thể hấp thụ cả tuần tập.</p></div>`;

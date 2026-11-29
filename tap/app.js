@@ -179,7 +179,7 @@ function vNgay(P,id){
 
   /* Bài tập kèm theo */
   const blk=(id2,title,sub,keys,mini,open,note)=>`<details class="blk"${open?' open':''}><summary><h3>${title}</h3><span class="mut">${sub}</span></summary><div class="blkin">${note?`<p class="note">${note}</p>`:''}${mini?`<div class="minis">${mini.map(k=>miniCard(d.date,k)).join('')}</div>`:''}<div class="grid">${keys.map(k=>exCard(d.date,k)).join('')}</div></div></details>`;
-  if(d.bt.kd){const ks=d.loai==='nang'?['swing','lswing','hipc','march','aski','butt']:['swing','lswing','hipc','march'];h+=blk('kd','Trước khi chạy: khởi động','8–10 phút',ks,['warm'],d.date===TODAY&&!daChay(d))}
+  if(d.bt.kd){const ks=d.loai==='nang'?BT.KDN:BT.KD;h+=blk('kd','Trước khi chạy: khởi động',(d.loai==='nang'?'15–18 phút':'12–15 phút')+', '+ks.length+' động tác',ks,['warm'],d.date===TODAY&&!daChay(d),'Làm theo thứ tự từ trên xuống. Động tác nhẹ, biên độ tăng dần, không giữ lâu như giãn cơ.'+(d.loai==='nang'?' A-skip và gót chạm mông làm sau cùng, ngay trước phần chính.':''))}
   if(d.km&&d.loai!=='suc')h+=logForm(P,d);
   else if(d.date<=TODAY)h+=`<details class="blk"${S.log[id]?' open':''}><summary><h3>Hôm nay vẫn chạy?</h3><span class="mut">ghi buổi chạy thêm, được tính vào nhật ký và tiến bộ</span></summary><div class="blkin">${logForm(P,dayOf(P,id))}</div></details>`;
   if(d.bt.core)h+=blk('core','Core','15 phút, sau buổi chạy hoặc buổi tối',BT.SES.find(s=>s.id==='core').ex,null,false);
@@ -188,7 +188,7 @@ function vNgay(P,id){
   if(d.boi){const x=BT.SES.find(s=>s.id===boiSid(P,d));h+=blk('boi',x.name,x.time,x.ex,x.mini,d.loai==='nghi',x.when+' Không bơi được thì làm bài Chạy dưới nước trong Thư viện, hoặc đạp xe 40–60 phút nhẹ.')}
   if(d.thu<=4&&d.loai!=='thi'&&d.loai!=='kiem'&&d.loai!=='giai'){const x=BT.SES.find(s=>s.id==='trua');h+=blk('trua','Sau bữa trưa ở văn phòng (tuỳ chọn)','12–15 phút, trước giấc ngủ trưa',x.ex,x.mini,false,x.when)}
   if(d.loai==='nghi'){const x=BT.SES.find(s=>s.id==='mohong');h+=blk('hong','Mở khớp háng (tuỳ chọn)','12–15 phút, buổi tối',x.ex,null,false,x.when)}
-  if(d.bt.gc)h+=blk('gc','Sau khi chạy: giãn cơ','8–10 phút, khi cơ còn ấm',['calfst','quad','hams','hipf','fig4'],null,daChay(d));
+  if(d.bt.gc)h+=blk('gc','Sau khi chạy: giãn cơ','10–12 phút, '+BT.GC.length+' động tác',BT.GC,null,daChay(d),'Làm ngay khi về, lúc cơ còn ấm: 5 bài đứng trước, rồi 5 bài trên thảm. Giữ mỗi tư thế 30 giây, thở đều, không ép tới đau.');
   if(d.loai==='suc'||d.bt.sm||d.bt.core||d.boi||d.loai==='nghi')h+=`<p class="note" style="margin-top:12px">Thêm bài và bài thay thế: <a href="../bai-tap-bo-tro.html">Thư viện bài tập</a> (có cả bơi, Pilates, mở khớp háng).</p>`;
   if(d.loai!=='thi'&&d.loai!=='kiem'&&!d.truocThi&&!d.sauThi)h+=giaiBox(P,d);
   h+=`<div id="ttw">${tuanTomTat(P,t)}</div>`;
@@ -293,10 +293,10 @@ function exCard(id,k){
 const isDone=(k,i)=>!!(S.done[k]||[])[i];
 function dayKeys(d){
   const ks=[];const add=(arr)=>arr.forEach(k=>{const e=BT.E[k];ks.push([k,e.mini?1:e.sets])});
-  if(d.bt.kd){add(['warm']);add(d.loai==='nang'?['swing','lswing','hipc','march','aski','butt']:['swing','lswing','hipc','march'])}
+  if(d.bt.kd){add(['warm']);add(d.loai==='nang'?BT.KDN:BT.KD)}
   if(d.bt.core)add(BT.SES.find(s=>s.id==='core').ex);
   if(d.bt.sm)add(d.bt.sm==='trail'?['stepdown','llunge','slrdl','calf1','hike','bal']:BT.SES.find(s=>s.id===d.bt.sm).ex);
-  if(d.bt.gc)add(['calfst','quad','hams','hipf','fig4']);
+  if(d.bt.gc)add(BT.GC);
   if(d.boi){const x=BT.SES.find(s=>s.id===boiSid(PLAN,d));add([...(x.mini||[]),...x.ex])}
   return ks;
 }
