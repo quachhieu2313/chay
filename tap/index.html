@@ -61,10 +61,12 @@ nav.tabs a:focus-visible{outline:3px solid #fff;outline-offset:-3px}
 .msg.ok{background:var(--okb);color:var(--ok)}.msg.warn{background:var(--wnb);color:var(--wn)}.msg.bad{background:var(--bdb);color:var(--bd)}.msg.info{background:var(--pan);color:var(--ink)}
 .msg b{font-weight:700}
 /* tuần */
-.wkbar{display:flex;align-items:flex-start;gap:6px;margin:0 0 10px}
-.wkbar .t{flex:1;min-width:0;font-weight:600;text-align:center;padding-top:9px;font-variant-numeric:tabular-nums}
+.wkbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.wkbar .t{display:inline-grid;max-width:calc(100% - 100px);font-weight:600;font-size:15px;line-height:1.25;text-align:center;font-variant-numeric:tabular-nums}
+.wkbar .t>span{grid-area:1/1}
+.wkbar .t>small{grid-area:2/1;font-size:12.5px;font-weight:500;color:var(--mut,#666)}
+.wkbar .gh{visibility:hidden}
 .wkbar .nv{flex:none}
-.nv.an{visibility:hidden}
 .nv{min-width:44px;min-height:40px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 18px "Be Vietnam Pro",sans-serif;cursor:pointer}
 .nv:disabled{opacity:.35;cursor:default}
 .nv.td{font-size:14px;padding:0 12px}
