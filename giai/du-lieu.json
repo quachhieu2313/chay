@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-11-30T21:48+07:00",
+ "capNhat": "2026-11-30T22:10+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 21,
-   "luc": "2026-11-30T21:45+07:00"
+   "luc": "2026-11-30T22:07+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 7,
-   "luc": "2026-11-30T21:45+07:00"
+   "luc": "2026-11-30T22:08+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 4,
-   "luc": "2026-11-30T21:45+07:00"
+   "luc": "2026-11-30T22:08+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 26,
-   "luc": "2026-11-30T21:47+07:00"
+   "luc": "2026-11-30T22:09+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 39,
-   "luc": "2026-11-30T21:47+07:00"
+   "luc": "2026-11-30T22:10+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 4,
-   "luc": "2026-11-30T21:47+07:00"
+   "luc": "2026-11-30T22:10+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-11-30T21:47+07:00"
+   "luc": "2026-11-30T22:10+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 26,
-   "luc": "2026-11-30T21:48+07:00"
+   "luc": "2026-11-30T22:10+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-11-30T21:48+07:00"
+   "luc": "2026-11-30T22:10+07:00"
   }
  ],
  "giai": [
@@ -2203,5 +2203,3206 @@
   "https://vrace.com.vn/race/scrg-on-the-move-2026": "",
   "https://vrace.com.vn/race/shopeefood-megafest-2026": "",
   "https://vrace.com.vn/race/siberien-wellness-run": ""
+ },
+ "boNho": {
+  "irace": {
+   "https://irace.vn/su-kien/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong/": {
+    "m": "2026-11-29T07:09:03+00:00",
+    "g": {
+     "ten": "Giải VĐQG Marathon và Cự ly dài báo Tiền Phong",
+     "ngay": "2027-03-21",
+     "den": "2027-03-21",
+     "noi": "",
+     "vung": "",
+     "loai": "road",
+     "km": [],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/11/Banner-tien-phong-29.11-2000x1046-1.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/combo-irace/": {
+    "m": "2026-11-29T06:42:33+00:00",
+    "g": null
+   },
+   "https://irace.vn/su-kien/hanh-trinh-tiep-suc/": {
+    "m": "2026-11-17T03:10:25+00:00",
+    "g": {
+     "ten": "Hành Trình Tiếp Sức 2026",
+     "ngay": "2026-12-06",
+     "den": "2026-12-06",
+     "noi": "Vườn hoa phố đi bộ Trịnh Công Sơn, Tây Hồ, Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      3.0,
+      5.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/08/hanh-trinh-tiep-suc.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/hanh-trinh-tiep-suc/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/nha-trang-night-run-sanest-sanvinest-bkh/": {
+    "m": "2026-11-17T03:02:57+00:00",
+    "g": {
+     "ten": "Nha Trang Night Run Sanest, Sanvinest – BKH 2026",
+     "ngay": "2026-12-12",
+     "den": "2026-12-12",
+     "noi": "",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/10/iRace-1.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/nha-trang-night-run-sanest-sanvinest-bkh/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/samsung-galaxy-run-2026/": {
+    "m": "2026-11-17T03:01:26+00:00",
+    "g": {
+     "ten": "Samsung Galaxy Run 2026",
+     "ngay": "2026-11-22",
+     "den": "2026-11-22",
+     "noi": "Thành phố Hồ Chí Minh Chi tiết sự kiện",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/10/Banner-26.10-2000x1046-Galaxy-Run.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/samsung-galaxy-run-2026/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/run-for-the-heart/": {
+    "m": "2026-11-09T02:28:28+00:00",
+    "g": {
+     "ten": "Run For The Heart – Chạy Vì Trái Tim 2026",
+     "ngay": "2026-12-06",
+     "den": "2026-12-06",
+     "noi": "Công viên Yên Sở, Km 1.5 đường Pháp Vân, phường Yên Sở, Tp.Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      2.0,
+      5.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/06/Banner-iRace-1.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/run-for-the-heart/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/trang-an-marathon/": {
+    "m": "2026-11-06T04:17:33+00:00",
+    "g": {
+     "ten": "Tràng An Marathon 2026",
+     "ngay": "2026-11-15",
+     "den": "2026-11-15",
+     "noi": "Cố đô Hoa Lư, xã Trường Yên, huyện Hoa Lư, tỉnh Ninh Bình",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/12/trang-an-.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/trang-an-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/quoc-te-vi-da-lat-xanh/": {
+    "m": "2026-11-05T03:34:57+00:00",
+    "g": {
+     "ten": "Quốc Tế vì Đà Lạt Xanh 2026",
+     "ngay": "2026-11-22",
+     "den": "2026-11-22",
+     "noi": "",
+     "vung": "tay-nguyen",
+     "loai": "road",
+     "km": [
+      1.5,
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/09/Banner-1140x596px-02.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/quoc-te-vi-da-lat-xanh/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/rise-again/": {
+    "m": "2026-11-04T09:52:06+00:00",
+    "g": null
+   },
+   "https://irace.vn/su-kien/hanoi-marathon-heritage-race/": {
+    "m": "2026-10-31T04:26:07+00:00",
+    "g": {
+     "ten": "Standard Chartered Marathon Di sản Hà Nội 2026",
+     "ngay": "2026-11-08",
+     "den": "2026-11-08",
+     "noi": "Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2023/02/Standard-Chartered-Hanoi-Marathon-Heritage-Race-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/hanoi-marathon-heritage-race/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/lam-dong-trail/": {
+    "m": "2026-10-31T04:24:44+00:00",
+    "g": {
+     "ten": "Lâm Đồng Trail 2026",
+     "ngay": "2026-11-06",
+     "den": "2026-11-08",
+     "noi": "",
+     "vung": "tay-nguyen",
+     "loai": "trail",
+     "km": [
+      5.0,
+      15.0,
+      25.0,
+      55.0,
+      85.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/KV-Banner_iRace-1.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/lam-dong-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/deep-c-run-royale/": {
+    "m": "2026-10-28T10:13:22+00:00",
+    "g": null
+   },
+   "https://irace.vn/su-kien/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc/": {
+    "m": "2026-10-28T08:36:33+00:00",
+    "g": {
+     "ten": "TRÀ CỔ Half Marathon - Sải Bước Nơi Địa Đầu Tổ Quốc",
+     "ngay": "2026-12-19",
+     "den": "2026-12-19",
+     "noi": "Sa Vĩ – Trà Cổ – Phường Móng Cái 1, Quảng Ninh",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/10/Tra-Co.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/angkor-trail-2027/": {
+    "m": "2026-10-28T08:36:01+00:00",
+    "g": {
+     "ten": "ANGKOR TRAIL 2027",
+     "ngay": "2027-01-23",
+     "den": "2027-01-23",
+     "noi": "",
+     "vung": "",
+     "loai": "trail",
+     "km": [
+      4.0,
+      10.0,
+      21.1,
+      32.0,
+      64.0,
+      100.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/10/1140x596-Banner-Cong-Ve.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/angkor-trail-2027/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/dalat-ultra-trail/": {
+    "m": "2026-10-28T03:18:52+00:00",
+    "g": {
+     "ten": "Dalat Ultra Trail 2027",
+     "ngay": "2027-03-19",
+     "den": "2027-03-21",
+     "noi": "TTC World – Dalat Valley of Love",
+     "vung": "tay-nguyen",
+     "loai": "trail",
+     "km": [
+      5.0,
+      15.0,
+      50.0,
+      75.0,
+      110.0,
+      160.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/10/Banner-23.10-2000x1046-Dalat-Ultra-Trail-02.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/dalat-ultra-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/dat-thep-city-trail/": {
+    "m": "2026-10-24T02:43:45+00:00",
+    "g": {
+     "ten": "Đất Thép City Trail 2027",
+     "ngay": "2027-01-24",
+     "den": "2027-01-24",
+     "noi": "Trung tâm cung ứng dịch vụ công xã Tân An Hội",
+     "vung": "nam",
+     "loai": "trail",
+     "km": [
+      7.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/09/3000x1250-scaled.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/dat-thep-city-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/gia-lai-city-trail/": {
+    "m": "2026-10-21T09:25:38+00:00",
+    "g": {
+     "ten": "Gia Lai City Trail / Gia Lai Mountain Trail 2026",
+     "ngay": "2026-10-31",
+     "den": "2026-11-01",
+     "noi": "Khu di tích Thắng cảnh Biển Hồ, Đường Tôn Đức Thắng, xã Biển Hồ, tỉnh Gia Lai",
+     "vung": "tay-nguyen",
+     "loai": "trail",
+     "km": [
+      6.0,
+      12.0,
+      30.0,
+      50.0,
+      70.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2023/08/gia-lai.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/gia-lai-city-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai/": {
+    "m": "2026-10-13T04:22:53+00:00",
+    "g": {
+     "ten": "Đồng Nai Marathon - Trường Tươi Group Cúp Báo và Phát thanh Truyền hình Đồng Nai",
+     "ngay": "2026-11-29",
+     "den": "2026-11-29",
+     "noi": "Trị An, Đồng Nai",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      2.0,
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/10/iRace-2.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/ultra-trail-cao-bang/": {
+    "m": "2026-10-13T04:22:30+00:00",
+    "g": {
+     "ten": "Ultra Trail Cao Bang 2026",
+     "ngay": "2026-11-27",
+     "den": "2026-11-27",
+     "noi": "Bản Giốc – Cao Bằng",
+     "vung": "bac",
+     "loai": "trail",
+     "km": [
+      10.0,
+      25.0,
+      42.2,
+      70.0,
+      100.0,
+      160.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2022/08/ultra-trial-cao-bang.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/ultra-trail-cao-bang/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/pink-run/": {
+    "m": "2026-10-13T03:13:54+00:00",
+    "g": {
+     "ten": "Pink Run 2026 (Giải chạy Hồng)",
+     "ngay": "2026-11-01",
+     "den": "2026-11-01",
+     "noi": "Celadon Sports & Resort Club, Phường Tân Sơn Nhì, TP. Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      3.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/08/pink-run-.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/pink-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/dat-sen-hong-marathon/": {
+    "m": "2026-09-28T08:58:47+00:00",
+    "g": {
+     "ten": "VPBank Đất Sen Hồng Music Marathon 2026",
+     "ngay": "2026-10-11",
+     "den": "2026-10-11",
+     "noi": "Đồng Tháp",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/05/VPBank-Dat-Sen-Hong-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/dat-sen-hong-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/mang-den-lala-trail/": {
+    "m": "2026-09-25T03:18:31+00:00",
+    "g": {
+     "ten": "Măng Đen La La Trail 2027",
+     "ngay": "2027-03-06",
+     "den": "2027-03-07",
+     "noi": "Măng Đen, Quảng Ngãi",
+     "vung": "tay-nguyen",
+     "loai": "trail",
+     "km": [
+      5.0,
+      10.0,
+      25.0,
+      50.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/07/IRACE_BANNER_1140X596.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/mang-den-lala-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/yen-tu-heritage-marathon/": {
+    "m": "2026-09-25T02:11:52+00:00",
+    "g": {
+     "ten": "Yên Tử Heritage Marathon 2026",
+     "ngay": "2026-11-28",
+     "den": "2026-11-29",
+     "noi": "Yên Tử, Quảng Ninh",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/02/Yen-Tu-Heritage-Marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/yen-tu-heritage-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/buoc-chay-song-khoe/": {
+    "m": "2026-09-24T08:45:51+00:00",
+    "g": null
+   },
+   "https://irace.vn/su-kien/vung-tau-city-trail/": {
+    "m": "2026-09-18T02:59:49+00:00",
+    "g": {
+     "ten": "Vung Tau City Trail 2026",
+     "ngay": "2026-11-29",
+     "den": "2026-11-29",
+     "noi": "Thành phố Vũng Tàu",
+     "vung": "nam",
+     "loai": "trail",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/10/vung-tau-city-trail.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vung-tau-city-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/cu-chi-city-trail/": {
+    "m": "2026-09-12T04:48:06+00:00",
+    "g": {
+     "ten": "Cu Chi City Trail 2027",
+     "ngay": "2027-01-24",
+     "den": "2027-01-24",
+     "noi": "Trung tâm văn hóa huyện Củ Chi",
+     "vung": "nam",
+     "loai": "trail",
+     "km": [
+      7.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/Cu-Chi-City-Trail-2027.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/cu-chi-city-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vietnam-festrival/": {
+    "m": "2026-09-10T10:18:45+00:00",
+    "g": {
+     "ten": "Vietnam FesTRIval 2027",
+     "ngay": "2027-03-21",
+     "den": "2027-03-21",
+     "noi": "Bàu Trắng, Lâm Đồng",
+     "vung": "tay-nguyen",
+     "loai": "tri",
+     "km": [],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2022/08/event-vietnam-festrival-2026-banner.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vietnam-festrival/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/quang-truc-half-marathon/": {
+    "m": "2026-09-08T17:00:01+00:00",
+    "g": {
+     "ten": "Quảng Trực Half Marathon 2026 - Nối nhịp biên cương",
+     "ngay": "2026-11-15",
+     "den": "2026-11-15",
+     "noi": "Xã Quảng Trực, tỉnh Lâm Đồng",
+     "vung": "tay-nguyen",
+     "loai": "road",
+     "km": [
+      1.5,
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/09/Quang-Truc-Half-Marathon-2026-1-1.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/quang-truc-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vnexpress-marathon-hanoi-midnight/": {
+    "m": "2026-09-04T02:29:33+00:00",
+    "g": {
+     "ten": "VnExpress Marathon Hanoi Midnight 2026",
+     "ngay": "2026-11-29",
+     "den": "2026-11-29",
+     "noi": "Thành phố Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/11/banner-VnExpress-Marathon-Hanoi-Midnight-Powered-by-PUMA.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vnexpress-marathon-hanoi-midnight/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/run-for-children/": {
+    "m": "2026-08-28T03:58:44+00:00",
+    "g": {
+     "ten": "Run For Children 2026",
+     "ngay": "2026-09-06",
+     "den": "2026-09-06",
+     "noi": "xã Tam Giang, tỉnh Bắc Ninh",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      4.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/run-for-children.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/run-for-children/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vnexpress-marathon-hai-phong/": {
+    "m": "2026-08-28T03:32:53+00:00",
+    "g": {
+     "ten": "VnExpress Marathon Hải Phòng 2026",
+     "ngay": "2026-12-27",
+     "den": "2026-12-27",
+     "noi": "Thành phố Hải Phòng",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2022/12/vne-hai-phong-1.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vnexpress-marathon-hai-phong/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vne-nghe-an/": {
+    "m": "2026-08-28T02:33:11+00:00",
+    "g": {
+     "ten": "VnExpress Marathon Grand Tour Nghe An 2026",
+     "ngay": "2026-09-27",
+     "den": "2026-09-27",
+     "noi": "Nghệ An",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/vne-nghe-an-1.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vne-nghe-an/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/son-tra-city-trail/": {
+    "m": "2026-08-27T02:54:32+00:00",
+    "g": {
+     "ten": "Sơn Trà City Trail 2026",
+     "ngay": "2026-12-27",
+     "den": "2026-12-27",
+     "noi": "Sơn Trà, Đà Nẵng",
+     "vung": "trung",
+     "loai": "trail",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/son-tra-city-trail.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/son-tra-city-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/run4real/": {
+    "m": "2026-08-26T09:01:41+00:00",
+    "g": null
+   },
+   "https://irace.vn/su-kien/khat-vong-ba-vi/": {
+    "m": "2026-08-26T08:52:35+00:00",
+    "g": {
+     "ten": "Khát Vong Ba Vì - Chinh phục đỉnh mây Violak 2026",
+     "ngay": "2026-09-20",
+     "den": "2026-09-20",
+     "noi": "Khu vực nhà văn hóa xã, Khu vực chân Đèo Violak, Xã Ba Vì, Tỉnh Quảng Ngãi.",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      8.0,
+      15.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/khat-vong-ba-vi.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/khat-vong-ba-vi/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/tt-group-marathon/": {
+    "m": "2026-08-26T08:40:07+00:00",
+    "g": {
+     "ten": "T&T GROUP MARATHON VĨNH LONG 2026",
+     "ngay": "2026-09-12",
+     "den": "2026-09-12",
+     "noi": "Mậu Thân 2, Phước Hậu, Vĩnh Long",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/banner-facebook.avif",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tt-group-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/bac-ninh-legacy-marathon/": {
+    "m": "2026-08-26T03:53:11+00:00",
+    "g": {
+     "ten": "Bắc Ninh Legacy Marathon 2027",
+     "ngay": "2027-01-10",
+     "den": "2027-01-10",
+     "noi": "Quảng trường TT Văn hóa Kinh Bắc, Thành phố Bắc Ninh",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/12/bac-ninh-2027.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/bac-ninh-legacy-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/cung-viet-nam-tien-buoc/": {
+    "m": "2026-08-24T05:56:23+00:00",
+    "g": {
+     "ten": "Cùng Việt Nam tiến bước 2026",
+     "ngay": "2026-08-30",
+     "den": "2026-08-30",
+     "noi": "",
+     "vung": "",
+     "loai": "road",
+     "km": [],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/Top-Banner_NTT.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/cung-viet-nam-tien-buoc/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/nha-trang-night-run/": {
+    "m": "2026-08-22T07:40:51+00:00",
+    "g": {
+     "ten": "Nha Trang Night Run Sanest, Sanvinest - BKH 2026",
+     "ngay": "2026-12-12",
+     "den": "2026-12-12",
+     "noi": "Quảng trường 2 Tháng 4, P. Nha Trang",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/NHA-TRANG-NIGHT-RUN-SANVINEST.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/nha-trang-night-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/thanh-hoa-marathon/": {
+    "m": "2026-08-22T07:31:17+00:00",
+    "g": {
+     "ten": "Thanh Hóa Marathon 2026",
+     "ngay": "2026-12-06",
+     "den": "2026-12-06",
+     "noi": "Cung Văn hóa Thiếu nhi & Trung tâm TDTT Hạc Thành, phường Hạc Thành, Thanh Hóa",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/11/thanh-hoa-marathon.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/thanh-hoa-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/sam-son-marathon/": {
+    "m": "2026-08-22T07:25:33+00:00",
+    "g": {
+     "ten": "Sầm Sơn Marathon 2026",
+     "ngay": "2026-09-27",
+     "den": "2026-09-27",
+     "noi": "Sầm Sơn, tỉnh Thanh Hóa",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      3.0,
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/sam-son-marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/sam-son-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/yen-tu-ultra-trail/": {
+    "m": "2026-08-21T08:10:36+00:00",
+    "g": {
+     "ten": "Yên Tử Ultra Trail 2026",
+     "ngay": "2026-09-05",
+     "den": "2026-09-05",
+     "noi": "Yên Tử, Quảng Ninh",
+     "vung": "bac",
+     "loai": "trail",
+     "km": [
+      5.0,
+      15.0,
+      25.0,
+      50.0,
+      70.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/image-1.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/yen-tu-ultra-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/giai-chay-pocari-sweat-run/": {
+    "m": "2026-08-21T06:14:36+00:00",
+    "g": {
+     "ten": "Pocari Sweat Run 2026",
+     "ngay": "2026-09-13",
+     "den": "2026-09-13",
+     "noi": "Công viên Hòa Bình, Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      3.0,
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2019/08/pocari-sweet-run.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/giai-chay-pocari-sweat-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/can-tho-heritage-marathon/": {
+    "m": "2026-08-20T08:06:01+00:00",
+    "g": {
+     "ten": "Can Tho Heritage Marathon 2026",
+     "ngay": "2026-12-20",
+     "den": "2026-12-20",
+     "noi": "Cần Thơ",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      4.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/02/gia-chay-can-tho.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/can-tho-heritage-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/viet-nam-toi-do/": {
+    "m": "2026-08-20T08:05:13+00:00",
+    "g": {
+     "ten": "Việt Nam Tôi đó 2026",
+     "ngay": "2026-08-23",
+     "den": "2026-08-23",
+     "noi": "Trung tâm triển lãm Quốc gia, Vinhomes Global Gate, Đông Anh, Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      2.9,
+      9.2,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/07/vietnam-toi-do.jpeg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/viet-nam-toi-do/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/marathon-ca-mau/": {
+    "m": "2026-08-07T10:13:58+00:00",
+    "g": {
+     "ten": "Cà Mau 2026 cúp PETROVIETNAM",
+     "ngay": "2026-11-15",
+     "den": "2026-11-15",
+     "noi": "Trung tâm hội nghị tỉnh Cà Mau, Phường An Xuyên, Tỉnh Cà Mau",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      2.0,
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/07/GIA-CHAY-CA-MAU.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/marathon-ca-mau/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/gemadept-run-the-way-forward/": {
+    "m": "2026-08-07T07:37:18+00:00",
+    "g": {
+     "ten": "GEMADEPT RUN HCMC 2026",
+     "ngay": "2026-10-25",
+     "den": "2026-10-25",
+     "noi": "Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/08/GEMADEPT-RUN.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/gemadept-run-the-way-forward/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/spin-run-together-challenge-your-limits/": {
+    "m": "2026-08-07T07:32:11+00:00",
+    "g": null
+   },
+   "https://irace.vn/su-kien/gemadept-run/": {
+    "m": "2026-07-30T09:38:15+00:00",
+    "g": {
+     "ten": "Gemadept Run Hải Phòng 2026",
+     "ngay": "2026-10-10",
+     "den": "2026-10-10",
+     "noi": "TP Hải Phòng, Việt Nam",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/GEMADEPT-RUN.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/gemadept-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/fv-run/": {
+    "m": "2026-07-29T03:27:47+00:00",
+    "g": {
+     "ten": "FV RUN - Run with Heart, Run for Hope 2026",
+     "ngay": "2026-11-01",
+     "den": "2026-11-01",
+     "noi": "KĐT Phú Mỹ Hưng, Phường Tân Hưng, TP. Hồ Chí Minh.",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/fv-run.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/fv-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vnexpress-marathon-quy-nhon/": {
+    "m": "2026-07-27T02:43:49+00:00",
+    "g": {
+     "ten": "VnExpress Marathon Quy Nhơn 2026",
+     "ngay": "2026-09-13",
+     "den": "2026-09-13",
+     "noi": "Quy Nhơn",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2022/08/vne-quy-nhon-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vnexpress-marathon-quy-nhon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/tri-ton-cross-country/": {
+    "m": "2026-07-24T05:18:01+00:00",
+    "g": {
+     "ten": "Tri Ton Cross Country 2026",
+     "ngay": "2026-11-15",
+     "den": "2026-11-15",
+     "noi": "Quảng trường đi bộ Tri Tôn, Tri Tôn, An Giang",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      12.0,
+      21.1,
+      35.0,
+      45.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/Tri-Ton-Cross-Country.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tri-ton-cross-country/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/acer-fun-run/": {
+    "m": "2026-07-18T03:01:48+00:00",
+    "g": {
+     "ten": "Acer Fun Run 2026",
+     "ngay": "2026-08-16",
+     "den": "2026-08-16",
+     "noi": "Thiso Mall – Sala – Số 10 Mai Chí Thọ, An Khánh, Hồ Chí Minh, Việt Nam",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/Acer-Fun-Run-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/acer-fun-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/global-gate-ha-long-esg-marathon/": {
+    "m": "2026-07-16T04:11:29+00:00",
+    "g": {
+     "ten": "Global Gate Halong ESG++ Marathon 2026",
+     "ngay": "2026-10-11",
+     "den": "2026-10-11",
+     "noi": "Global Gate Hạ Long",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      3.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/Global-Gate-Halong-ESG-Marathon-2026.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/global-gate-ha-long-esg-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/nghe-an-legacy-marathon/": {
+    "m": "2026-07-09T10:14:42+00:00",
+    "g": {
+     "ten": "Nghệ An Legacy Marathon – Dấu chân quê Bác năm 2026",
+     "ngay": "2026-12-06",
+     "den": "2026-12-06",
+     "noi": "Quảng trường Bình Minh, Cửa Lò, Nghệ An",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/nghe-an.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/nghe-an-legacy-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vnexpress-marathon-marvelous-nha-trang/": {
+    "m": "2026-07-06T06:53:38+00:00",
+    "g": {
+     "ten": "VnExpress Marathon Nha Trang 2025",
+     "ngay": "2026-08-09",
+     "den": "2026-08-09",
+     "noi": "Thành phố Nha Trang",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/03/vm-nha-trang.jpeg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vnexpress-marathon-marvelous-nha-trang/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/thuan-hoa-night-jogging/": {
+    "m": "2026-07-06T04:29:15+00:00",
+    "g": {
+     "ten": "THUẬN HÓA NIGHT JOGGING 2026",
+     "ngay": "2026-08-01",
+     "den": "2026-08-01",
+     "noi": "Sân vận động Tự Do – Khán đài B, đường Nguyễn Thái Học, thành phố Huế",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/thuan-hoa.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/thuan-hoa-night-jogging/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vi-an-ninh-to-quoc/": {
+    "m": "2026-07-03T13:21:40+00:00",
+    "g": {
+     "ten": "Hành Trình 81 Năm - Vì An Ninh Tổ Quốc",
+     "ngay": "2026-08-02",
+     "den": "2026-08-02",
+     "noi": "Novaworld Phan Thiet",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/07/vi-an-ninh-to-quoc.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vi-an-ninh-to-quoc/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/danang-mountain-trail/": {
+    "m": "2026-07-03T13:21:28+00:00",
+    "g": {
+     "ten": "Danang Mountain Trail 2026",
+     "ngay": "2026-07-26",
+     "den": "2026-07-26",
+     "noi": "Hoà Bắc, phường Hải Vân, thành phố Đà Nẵng",
+     "vung": "trung",
+     "loai": "trail",
+     "km": [
+      5.0,
+      15.0,
+      35.0,
+      55.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/danang-moutain-trail.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/danang-mountain-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/dai-son-green-run/": {
+    "m": "2026-07-03T08:43:59+00:00",
+    "g": {
+     "ten": "Đại Sơn Green Run 2026",
+     "ngay": "2026-07-19",
+     "den": "2026-07-19",
+     "noi": "KM39, QL18, Phường Trần Hưng Đạo, TP. Hải Phòng",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/dai-son-green-run-2.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/dai-son-green-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/ly-son-peace-run/": {
+    "m": "2026-07-03T08:33:15+00:00",
+    "g": {
+     "ten": "LÝ SƠN PEACE RUN 2026",
+     "ngay": "2026-08-12",
+     "den": "2026-08-12",
+     "noi": "Đặc khu Lý Sơn’",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      12.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/07/ly-son.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/ly-son-peace-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vietnam-gold-marathon/": {
+    "m": "2026-07-01T13:17:12+00:00",
+    "g": {
+     "ten": "Vietnam Gold Marathon 2026",
+     "ngay": "2026-07-19",
+     "den": "2026-07-19",
+     "noi": "Vinhomes Green Paradise, Cần Giờ",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/banner-gold.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vietnam-gold-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/aquaman-vietnam/": {
+    "m": "2026-06-26T07:04:55+00:00",
+    "g": {
+     "ten": "Hoiana Aquaman Viet Nam 2026",
+     "ngay": "2026-07-26",
+     "den": "2026-07-26",
+     "noi": "Hoiana Resort & Golf, Ấp Tây Sơn Tây, Xã Duy Nghĩa, Thành phố Đà Nẵng, Việt Nam",
+     "vung": "trung",
+     "loai": "tri",
+     "km": [
+      1.0,
+      2.0,
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2022/08/Aquaman-Vietnam.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/aquaman-vietnam/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vne-vung-tau/": {
+    "m": "2026-06-26T05:23:23+00:00",
+    "g": {
+     "ten": "VnExpress Vung Tau International Half Marathon Herbalife Cup 2026",
+     "ngay": "2026-08-30",
+     "den": "2026-08-30",
+     "noi": "Vũng Tàu",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/06/vne-vung-tau.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vne-vung-tau/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/salonpas/": {
+    "m": "2026-06-24T03:27:07+00:00",
+    "g": {
+     "ten": "Salonpas 2026",
+     "ngay": "2026-11-08",
+     "den": "2026-11-08",
+     "noi": "Công viên Sáng Tạo, Phường An Khánh, Thành phố Hồ Chí Minh.",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      3.0,
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/06/salonpas-run-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/salonpas/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/hcmc-marathon/": {
+    "m": "2026-06-23T03:57:38+00:00",
+    "g": {
+     "ten": "HCMC Marathon 2027",
+     "ngay": "2027-01-17",
+     "den": "2027-01-17",
+     "noi": "Lê Duẩn, Quận 1, thành phố Hồ Chí Minh, Vietnam",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2019/08/HCMC-MARATHON-2027.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/hcmc-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/minh-long-half-marathon/": {
+    "m": "2026-06-23T03:50:44+00:00",
+    "g": {
+     "ten": "Minh Long Half Marathon 2026",
+     "ngay": "2026-08-16",
+     "den": "2026-08-16",
+     "noi": "Xã Minh Long, Tỉnh Quảng Ngãi",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      6.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/06/Minh-Long-Half-Marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/minh-long-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/galaxy-run/": {
+    "m": "2026-06-19T02:28:21+00:00",
+    "g": {
+     "ten": "Galaxy Run 2026",
+     "ngay": "2026-06-21",
+     "den": "2026-06-21",
+     "noi": "Trên đường Nguyễn Thiện Thành, phường An Khánh, TP HCM",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/06/Galaxy-Run-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/galaxy-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/long-chau-ngay-hoi-gia-dinh/": {
+    "m": "2026-06-19T02:20:44+00:00",
+    "g": {
+     "ten": "Long Châu - Ngày hội gia đình Cần Thơ 2026",
+     "ngay": "2026-06-28",
+     "den": "2026-06-28",
+     "noi": "Công viên Lưu Hữu Phước, đường Hòa Bình, phường Ninh Kiều, TP. Cần Thơ",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      1.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/06/ngay-hoi-gia-dinh-1.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/long-chau-ngay-hoi-gia-dinh/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/mang-den-ultra-trail/": {
+    "m": "2026-06-17T02:38:38+00:00",
+    "g": {
+     "ten": "Măng Đen Ultra Trail 2027",
+     "ngay": "2027-01-15",
+     "den": "2027-01-17",
+     "noi": "Thị Trấn Măng Đen, Huyện Kon Plong, Tỉnh Kon Tum",
+     "vung": "tay-nguyen",
+     "loai": "trail",
+     "km": [],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/06/mang-den-ultra-trail.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/mang-den-ultra-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/rang-ham-mat-smile-run/": {
+    "m": "2026-06-12T10:48:18+00:00",
+    "g": {
+     "ten": "Răng Hàm Mặt Smile Run 2026",
+     "ngay": "2026-05-24",
+     "den": "2026-05-24",
+     "noi": "Công viên Sáng Tạo, Phường An Khánh, TP. Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      1.5,
+      5.0,
+      10.0,
+      21.1,
+      30.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/rang-ham-mat.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/rang-ham-mat-smile-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/lao-cai-marathon/": {
+    "m": "2026-06-09T09:43:46+00:00",
+    "g": {
+     "ten": "Lào Cai Marathon 2026 - Dòng Chảy Biên Cương",
+     "ngay": "2026-06-09",
+     "den": "2026-06-09",
+     "noi": "Lào Cai",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.5,
+      10.5,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/06/lao-cai.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/lao-cai-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/tien-phong-marathon/": {
+    "m": "2026-06-08T10:44:11+00:00",
+    "g": {
+     "ten": "Tiền Phong Marathon 2027",
+     "ngay": "2027-03-28",
+     "den": "2027-03-28",
+     "noi": "Nha Trang, tỉnh Khánh Hòa",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2019/12/tien-phong-marathon-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tien-phong-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vietnam-trifactor/": {
+    "m": "2026-06-08T10:41:02+00:00",
+    "g": {
+     "ten": "Vietnam TriFactor 2026",
+     "ngay": "2026-08-14",
+     "den": "2026-08-16",
+     "noi": "KM16, Đường Lạc Long Quân, Phường Tiến Thành, Tỉnh Lâm Đồng",
+     "vung": "tay-nguyen",
+     "loai": "tri",
+     "km": [],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/06/Vietnam-TriFactor-2026-2.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vietnam-trifactor/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/ironkids-viet-nam/": {
+    "m": "2026-06-08T10:22:02+00:00",
+    "g": {
+     "ten": "IRONKIDS Vietnam 2026 - Phú Quốc",
+     "ngay": "2026-11-15",
+     "den": "2026-11-15",
+     "noi": "",
+     "vung": "nam",
+     "loai": "tri",
+     "km": [
+      1.0,
+      2.0,
+      3.0,
+      6.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/05/iron-man.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/ironkids-viet-nam/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/ironman-70-3/": {
+    "m": "2026-06-08T10:15:40+00:00",
+    "g": {
+     "ten": "IRONMAN 70.3 Phu Quoc 2026",
+     "ngay": "2026-11-15",
+     "den": "2026-11-15",
+     "noi": "Phú Quốc",
+     "vung": "nam",
+     "loai": "tri",
+     "km": [],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/05/iron-man.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/ironman-70-3/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/techcombank-ha-noi-marathon/": {
+    "m": "2026-06-08T09:39:42+00:00",
+    "g": {
+     "ten": "Techcombank Hanoi International Marathon 2026",
+     "ngay": "2026-10-04",
+     "den": "2026-10-04",
+     "noi": "Hà Nội, Việt Nam",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/01/Techcombank-Hanoi-International-Marathon.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/techcombank-ha-noi-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/kids-run/": {
+    "m": "2026-06-08T09:36:27+00:00",
+    "g": {
+     "ten": "Kids RUN 2026 Hà Nội",
+     "ngay": "2026-10-03",
+     "den": "2026-10-03",
+     "noi": "Không gian văn hóa sáng tạo Tây Hồ, Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      1.5,
+      3.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/01/KIDSRUNVIETNAM.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/kids-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/kids-run-ho-chi-minh/": {
+    "m": "2026-06-08T09:33:47+00:00",
+    "g": {
+     "ten": "Kids RUN 2026 Hồ Chí Minh",
+     "ngay": "2026-12-06",
+     "den": "2026-12-06",
+     "noi": "Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      1.5,
+      3.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/01/KIDSRUNVIETNAM.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/kids-run-ho-chi-minh/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vietnam-highlands-trail/": {
+    "m": "2026-06-08T08:56:38+00:00",
+    "g": {
+     "ten": "Vietnam Highlands Trail 2027",
+     "ngay": "2027-01-09",
+     "den": "2027-01-10",
+     "noi": "Hồ Tuyền Lâm – Lâm Đồng",
+     "vung": "tay-nguyen",
+     "loai": "trail",
+     "km": [
+      5.0,
+      10.0,
+      20.0,
+      50.0,
+      100.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/09/Vietnam-Highlands-Trail-2027-scaled.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vietnam-highlands-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vietnam-trail-marathon/": {
+    "m": "2026-06-08T08:44:26+00:00",
+    "g": {
+     "ten": "Vietnam Trail Marathon 2027",
+     "ngay": "2027-01-16",
+     "den": "2027-01-16",
+     "noi": "Mộc Châu, Mộc Châu, Vietnam",
+     "vung": "bac",
+     "loai": "trail",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      50.0,
+      70.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2020/07/vietnam-trail-marathon-2027.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vietnam-trail-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vietnam-jungle-marathon/": {
+    "m": "2026-06-08T08:30:59+00:00",
+    "g": {
+     "ten": "Vietnam Jungle Marathon 2026",
+     "ngay": "2026-10-17",
+     "den": "2026-10-17",
+     "noi": "Khu Bảo tồn Thiên nhiên Pù Luông",
+     "vung": "trung",
+     "loai": "trail",
+     "km": [
+      10.0,
+      25.0,
+      50.0,
+      70.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2019/08/VIETNAM-JUNGLE-MARATHON-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vietnam-jungle-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vietnam-mountain-marathon/": {
+    "m": "2026-06-08T08:10:37+00:00",
+    "g": {
+     "ten": "Vietnam Mountain Marathon 2026",
+     "ngay": "2026-09-18",
+     "den": "2026-09-18",
+     "noi": "Sa Pa, Lào Cai, Vietnam",
+     "vung": "bac",
+     "loai": "trail",
+     "km": [
+      10.0,
+      21.1,
+      50.0,
+      70.0,
+      100.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2019/08/Vietnam-Mountain-Marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vietnam-mountain-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/techcombank-ho-chi-minh-city-international-marathon/": {
+    "m": "2026-06-08T07:29:56+00:00",
+    "g": {
+     "ten": "Techcombank Ho Chi Minh City International Marathon 2026",
+     "ngay": "2026-12-06",
+     "den": "2026-12-06",
+     "noi": "Thảo Cầm Viên Sài Gòn, Hồ Chí Minh, Vietnam",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      1.5,
+      3.0,
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2019/08/Techcombank-Ho-Chi-Minh-City-International-Marathon-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/techcombank-ho-chi-minh-city-international-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/van-linh-half-marathon/": {
+    "m": "2026-06-06T07:13:33+00:00",
+    "g": {
+     "ten": "Vạn Linh Half Marathon 2026",
+     "ngay": "2026-08-02",
+     "den": "2026-08-02",
+     "noi": "Xã Vạn Linh, Huyện Chi Lăng, tỉnh Lạng Sơn.",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      25.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/06/Van-Linh-Half-Marathon-2026-.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/van-linh-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/ly-son-cross-island/": {
+    "m": "2026-06-01T04:21:16+00:00",
+    "g": {
+     "ten": "Lý Sơn Cross Island 2026",
+     "ngay": "2026-06-07",
+     "den": "2026-06-07",
+     "noi": "Huyện Đảo Lý Sơn, Quảng Ngãi",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      1.0,
+      2.0,
+      5.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/ly-son-scross-island.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/ly-son-cross-island/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/da-lat-music-run/": {
+    "m": "2026-06-01T04:20:49+00:00",
+    "g": {
+     "ten": "Đà Lạt Music Night Run 2026",
+     "ngay": "2026-06-06",
+     "den": "2026-06-06",
+     "noi": "Quảng Trường Lâm Viên – Đà Lạt",
+     "vung": "tay-nguyen",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2022/03/Da-Lat-Music-Night-Run-.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/da-lat-music-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/con-dao-spirit/": {
+    "m": "2026-05-30T07:22:47+00:00",
+    "g": {
+     "ten": "Ý chí Côn Đảo - Côn Đảo Spirit 2026",
+     "ngay": "2026-08-30",
+     "den": "2026-08-30",
+     "noi": "Cột cờ Côn Đảo, Đặc khu Côn Đảo, TP. Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "trail",
+     "km": [
+      6.0,
+      12.0,
+      25.0,
+      50.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/05/gia-chay-con-dao.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/con-dao-spirit/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/marathon-nghe-an/": {
+    "m": "2026-05-30T03:20:12+00:00",
+    "g": {
+     "ten": "Giải Marathon Nghệ An 2026 \"Cửa Lò - Biển Xanh Vẫy Gọi\"",
+     "ngay": "2026-07-26",
+     "den": "2026-07-26",
+     "noi": "Quảng Trường Bình Minh, Phường Cửa Lò, tỉnh Nghệ An",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/05/nghe-an-marathon.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/marathon-nghe-an/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/cuc-phuong-jungle-paths/": {
+    "m": "2026-05-27T06:56:44+00:00",
+    "g": {
+     "ten": "Giải chạy Cúc Phương Jungle Paths 2026",
+     "ngay": "2026-12-26",
+     "den": "2026-12-27",
+     "noi": "VQG Cúc Phương, Ninh Bình, Việt Nam",
+     "vung": "bac",
+     "loai": "trail",
+     "km": [
+      10.0,
+      25.0,
+      42.2,
+      75.0,
+      100.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2020/11/Cuc-Phuong-Jungle-Paths-2026.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/cuc-phuong-jungle-paths/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/phu-thuan-mo-rong/": {
+    "m": "2026-05-26T11:13:34+00:00",
+    "g": {
+     "ten": "Giải chạy địa hình Phú Thuận mở rộng 2026",
+     "ngay": "2026-06-28",
+     "den": "2026-06-28",
+     "noi": "Khu tổ hợp Mũi Đèn Đỏ – Phường Phú Thuận – Thành phố Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "trail",
+     "km": [
+      5.5,
+      9.5
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/05/phu-thuan.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/phu-thuan-mo-rong/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/sedona-skyrun/": {
+    "m": "2026-05-23T01:59:33+00:00",
+    "g": {
+     "ten": "Sedona SkyRun 2026",
+     "ngay": "2026-08-09",
+     "den": "2026-08-09",
+     "noi": "Tòa nhà Sedona Suites – 67 Lê Lợi, Phường Sài Gòn, Thành phố Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "trail",
+     "km": [],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/06/banner.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/sedona-skyrun/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vtv-lpbank/": {
+    "m": "2026-05-21T04:38:10+00:00",
+    "g": {
+     "ten": "VTV LPBank International Marathon 2026",
+     "ngay": "2026-08-30",
+     "den": "2026-08-30",
+     "noi": "Đầm Vân Long, Ninh Bình",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      6.8,
+      12.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/08/vtv-lbbank.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vtv-lpbank/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/childrens-cancer-run/": {
+    "m": "2026-05-20T02:58:01+00:00",
+    "g": {
+     "ten": "Children's Cancer Run - Chạy vì Bệnh nhi Ung thư 2026",
+     "ngay": "2026-05-31",
+     "den": "2026-05-31",
+     "noi": "The Global City, đường Đỗ Xuân Hợp, phường Bình Trưng, TP. Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/01/Social-Media-1140-596-1.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/childrens-cancer-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vnexpress-marathon-da-nang-midnight/": {
+    "m": "2026-05-14T12:33:26+00:00",
+    "g": {
+     "ten": "VnExpress Da Nang International Marathon Herbalife Cup 2026",
+     "ngay": "2026-07-19",
+     "den": "2026-07-19",
+     "noi": "TP. Đà Nẵng",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      12.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2023/12/VnExpress-Da-Nang-International-Marathon-Herbalife-Cup-2026.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vnexpress-marathon-da-nang-midnight/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/nha-trang-city-trail/": {
+    "m": "2026-05-12T02:50:56+00:00",
+    "g": {
+     "ten": "Nha Trang City Trail 2026",
+     "ngay": "2026-07-19",
+     "den": "2026-07-19",
+     "noi": "Nhà Hát Đó, Thành phố Nha Trang",
+     "vung": "trung",
+     "loai": "trail",
+     "km": [
+      5.0,
+      12.0,
+      21.1,
+      35.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/nha-trang-trail.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/nha-trang-city-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/mekong-delta-marathon/": {
+    "m": "2026-05-08T08:33:00+00:00",
+    "g": {
+     "ten": "Mekong Delta Cross Country Marathon 2026",
+     "ngay": "2026-07-05",
+     "den": "2026-07-05",
+     "noi": "Phường Phú Lợi, Cần Thơ",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/mekong.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/mekong-delta-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/save-turtles-run/": {
+    "m": "2026-05-05T13:20:27+00:00",
+    "g": {
+     "ten": "Save Turtles Run 2026 - Chạy bộ vì rùa biển",
+     "ngay": "2026-08-09",
+     "den": "2026-08-09",
+     "noi": "",
+     "vung": "",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/04/rua-bien-run.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/save-turtles-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/sapa-water-season-trail/": {
+    "m": "2026-05-05T07:02:56+00:00",
+    "g": {
+     "ten": "Sa Pa Water Season Trail 2026",
+     "ngay": "2026-05-17",
+     "den": "2026-05-17",
+     "noi": "Thôn Cát Cát, Tả Van, Lào Cai, Việt Nam",
+     "vung": "bac",
+     "loai": "trail",
+     "km": [
+      9.0,
+      17.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/05/giai-chay-sapa-mua-nuoc-do.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/sapa-water-season-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/cat-tien-jungle-paths/": {
+    "m": "2026-05-04T04:49:42+00:00",
+    "g": {
+     "ten": "Cat Tien Jungle Paths 2026",
+     "ngay": "2026-05-16",
+     "den": "2026-05-17",
+     "noi": "VQG Cát Tiên – Đồng Nai",
+     "vung": "nam",
+     "loai": "trail",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      50.0,
+      70.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/06/cat-tien-.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/cat-tien-jungle-paths/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vpbank-ho-chi-minh-city-music-half-marathon/": {
+    "m": "2026-04-28T05:21:37+00:00",
+    "g": {
+     "ten": "VPBANK HO CHI MINH CITY MUSIC HALF MARATHON 2026",
+     "ngay": "2026-08-02",
+     "den": "2026-08-02",
+     "noi": "Công viên Sáng tạo, Phường An Khánh, Tp. Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/Banner-1140x596-1.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vpbank-ho-chi-minh-city-music-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/tmg-hoi-an-heritage-marathon/": {
+    "m": "2026-04-29T17:00:27+00:00",
+    "g": {
+     "ten": "Hoi An Heritage Half Marathon 2026",
+     "ngay": "2026-08-30",
+     "den": "2026-08-30",
+     "noi": "Hội An",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/hoi-an-half-marathon.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tmg-hoi-an-heritage-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/hanh-trinh-theo-chan-bac/": {
+    "m": "2026-04-28T03:16:45+00:00",
+    "g": {
+     "ten": "Hành trình theo chân Bác - Vì an ninh tổ quốc 2026",
+     "ngay": "2026-05-01",
+     "den": "2026-05-02",
+     "noi": "Thành phố Vinh, tỉnh Nghệ An",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/02/anh-bia-2-06.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/hanh-trinh-theo-chan-bac/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vpbank-hanoi-international-marathon/": {
+    "m": "2026-04-27T03:48:32+00:00",
+    "g": {
+     "ten": "VPBank Hanoi International Marathon 2026",
+     "ngay": "2026-10-25",
+     "den": "2026-10-25",
+     "noi": "Hồ Hoàn Kiếm, Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2023/03/vpbank-2.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vpbank-hanoi-international-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/hue-amazing-marathon/": {
+    "m": "2026-04-25T04:13:38+00:00",
+    "g": {
+     "ten": "Huế Amazing Marathon 2026",
+     "ngay": "2026-08-30",
+     "den": "2026-08-30",
+     "noi": "Huế",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/Hue-Amazing-Marathon-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/hue-amazing-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/dong-nai-marathon/": {
+    "m": "2026-04-22T03:40:21+00:00",
+    "g": {
+     "ten": "Đồng Nai Marathon 2026",
+     "ngay": "2026-11-29",
+     "den": "2026-11-29",
+     "noi": "Phường Bình Phước, tỉnh Đồng Nai.",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      2.0,
+      5.0,
+      10.0,
+      12.0,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/dong-nai-marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/dong-nai-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/chinh-phuc-nui-chop-chai/": {
+    "m": "2026-04-22T03:25:50+00:00",
+    "g": {
+     "ten": "Giải Marathon chinh phục núi Chóp Chài 2026",
+     "ngay": "2026-06-07",
+     "den": "2026-06-07",
+     "noi": "Quảng trường Nghinh Phong, phường Bình Kiến, Đắk Lắk",
+     "vung": "tay-nguyen",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/chinh-phuc-nui-chop-chai.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/chinh-phuc-nui-chop-chai/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/khanh-khe-geopark-run/": {
+    "m": "2026-04-22T03:00:40+00:00",
+    "g": {
+     "ten": "KHÁNH KHÊ GEOPARK RUN 2026",
+     "ngay": "2026-04-22",
+     "den": "2026-04-22",
+     "noi": "VMG5+R47, thôn Cốc Ca, Văn Quan, Lạng Sơn, Việt Nam",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/khanh-khe.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/khanh-khe-geopark-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/quang-tri-marathon/": {
+    "m": "2026-04-22T02:43:30+00:00",
+    "g": {
+     "ten": "Quang Tri Amazing Marathon 2026",
+     "ngay": "2026-08-02",
+     "den": "2026-08-02",
+     "noi": "Phường Đồng Hới, Tỉnh Quảng Trị",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/02/quang-tri-marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/quang-tri-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/hanoi-mountain-trail/": {
+    "m": "2026-04-13T03:01:23+00:00",
+    "g": {
+     "ten": "Hanoi Mountain Trail 2026",
+     "ngay": "2026-04-19",
+     "den": "2026-04-19",
+     "noi": "xã Trung Giã, huyện Sóc Sơn, TP. Hà Nội",
+     "vung": "bac",
+     "loai": "trail",
+     "km": [
+      15.0,
+      25.0,
+      45.0,
+      65.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/01/Hanoi-Mountain-Trail-2026.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/hanoi-mountain-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/ho-chi-minh-city-night-run/": {
+    "m": "2026-04-11T07:24:36+00:00",
+    "g": {
+     "ten": "Ho Chi Minh City Night Run Eximbank 2026",
+     "ngay": "2026-05-16",
+     "den": "2026-05-16",
+     "noi": "Cung Văn hóa Lao động TP.HCM, 55B Nguyễn Thị Minh Khai",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/04/Ho-Chi-Minh-City-Night-Run-Eximbank-2026-6.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/ho-chi-minh-city-night-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/giai-chay-truc-tuyen-run-dna/": {
+    "m": "2026-04-09T03:43:26+00:00",
+    "g": null
+   },
+   "https://irace.vn/su-kien/giai-chay-bo-believe-it-achieve-it/": {
+    "m": "2026-04-09T02:06:12+00:00",
+    "g": null
+   },
+   "https://irace.vn/su-kien/bao-xay-dung-running/": {
+    "m": "2026-04-09T02:02:25+00:00",
+    "g": {
+     "ten": "Báo Xây Dựng Running 2026",
+     "ngay": "2026-06-28",
+     "den": "2026-06-28",
+     "noi": "Phường Vũng Tàu – Thành phố Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/02/banner-1440-x-600-px-copy.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/bao-xay-dung-running/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vinh-long-marathon-2/": {
+    "m": "2026-04-08T08:35:26+00:00",
+    "g": {
+     "ten": "Vĩnh Long Marathon 2026",
+     "ngay": "2026-05-31",
+     "den": "2026-05-31",
+     "noi": "Nhà thi đấu Đa năng tỉnh Vĩnh Long, Phường Long Châu, Tỉnh Vĩnh Long",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/06/vinh-long-marathon-.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vinh-long-marathon-2/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/dinh-discovery-open/": {
+    "m": "2026-04-08T08:12:26+00:00",
+    "g": {
+     "ten": "Dinh Discovery Open 2026",
+     "ngay": "2026-05-23",
+     "den": "2026-05-23",
+     "noi": "Núi Dinh, Phường Tân Hải, Thành phố Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      15.0,
+      20.0,
+      30.0,
+      45.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/DINH-DISCOVERY-OPEN-2026.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/dinh-discovery-open/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/ueh-run-half-marathon/": {
+    "m": "2026-04-08T07:33:25+00:00",
+    "g": {
+     "ten": "UEH Run Half Marathon 2026",
+     "ngay": "2026-06-07",
+     "den": "2026-06-07",
+     "noi": "Khu đô thị Sala, TP. Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/3_1_Banner_PC_c70a054d.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/ueh-run-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vnexpress-marathon-hue/": {
+    "m": "2026-04-06T06:38:39+00:00",
+    "g": {
+     "ten": "VnExpress Marathon Huế 2026",
+     "ngay": "2026-04-19",
+     "den": "2026-04-19",
+     "noi": "",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2022/06/hue-marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vnexpress-marathon-hue/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/tay-ho-half-marathon/": {
+    "m": "2026-04-06T06:37:19+00:00",
+    "g": {
+     "ten": "TAY HO HALF MARATHON 2026 - POWERED BY BIM GROUP",
+     "ngay": "2026-04-12",
+     "den": "2026-04-12",
+     "noi": "Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      15.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/02/tay-ho-marathon-1.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tay-ho-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/nui-da-bia-sky-run/": {
+    "m": "2026-04-02T09:35:23+00:00",
+    "g": {
+     "ten": "Núi Đá Bia SKY RUN 2026",
+     "ngay": "2026-05-03",
+     "den": "2026-05-03",
+     "noi": "Chân Núi Đá Bia, xã Hòa Xuân, Đắk Lắk",
+     "vung": "tay-nguyen",
+     "loai": "trail",
+     "km": [
+      2.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/04/chan-nui-da-bia.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/nui-da-bia-sky-run/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vne-can-gio/": {
+    "m": "2026-03-20T08:04:30+00:00",
+    "g": {
+     "ten": "VNE Marathon Green Paradise Cần Giờ 2026",
+     "ngay": "2026-05-01",
+     "den": "2026-05-01",
+     "noi": "Cần Giờ",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/can-gio.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vne-can-gio/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/vnexpress-marathon-can-tho/": {
+    "m": "2026-03-19T07:04:36+00:00",
+    "g": {
+     "ten": "VnExpress Marathon Can Tho 2026",
+     "ngay": "2026-05-10",
+     "den": "2026-05-10",
+     "noi": "Thành phố Cần Thơ",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/06/vne-can-tho.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/vnexpress-marathon-can-tho/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/yen-tu-mountain-hiking/": {
+    "m": "2026-03-12T13:43:16+00:00",
+    "g": {
+     "ten": "Yen Tu Mountain Hiking 2026",
+     "ngay": "2026-04-19",
+     "den": "2026-04-19",
+     "noi": "Quảng trường Minh Tâm (Làng Nương – Yên Tử)",
+     "vung": "",
+     "loai": "trail",
+     "km": [
+      5.0,
+      8.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/03/giai-leo-nui-yen-tu-chinh-phuc-dinh-phu-van.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/yen-tu-mountain-hiking/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/anessa-run-to-shine/": {
+    "m": "2026-03-05T08:28:30+00:00",
+    "g": {
+     "ten": "ANESSA RUN TO SHINE 2026",
+     "ngay": "2026-03-05",
+     "den": "2026-03-05",
+     "noi": "Khu đô thị Sala",
+     "vung": "",
+     "loai": "road",
+     "km": [
+      5.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/anessa-run-to-shine-4.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/anessa-run-to-shine/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/con-co-half-marathon/": {
+    "m": "2026-03-05T08:08:17+00:00",
+    "g": {
+     "ten": "Cồn Cỏ Half Marathon 2026",
+     "ngay": "2026-04-05",
+     "den": "2026-04-05",
+     "noi": "Đặc khu Cồn Cỏ",
+     "vung": "",
+     "loai": "road",
+     "km": [
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/con-co-half-marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/con-co-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/airasia-red-run-da-nang/": {
+    "m": "2026-03-03T03:44:04+00:00",
+    "g": {
+     "ten": "AirAsia Red Run Đà Nẵng 2026",
+     "ngay": "2026-04-26",
+     "den": "2026-04-26",
+     "noi": "Công viên Biển Đông, Sơn Trà, Đà Nẵng",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/03/AA-1140x596-1.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/airasia-red-run-da-nang/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/ly-son-half-marathon/": {
+    "m": "2026-03-02T09:52:30+00:00",
+    "g": {
+     "ten": "Lý Sơn Half Marathon 2026",
+     "ngay": "2026-06-28",
+     "den": "2026-06-28",
+     "noi": "Huyện Đảo Lý Sơn, tỉnh Quảng Ngãi",
+     "vung": "trung",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/05/Ly-Son-Half-Marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/ly-son-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/green-can-gio-marathon/": {
+    "m": "2026-03-02T08:58:37+00:00",
+    "g": {
+     "ten": "HDBank Green Marathon 2026",
+     "ngay": "2026-09-20",
+     "den": "2026-09-20",
+     "noi": "Thị trấn Cần Thạnh, huyện Cần Giờ, TP. Hồ Chí Minh",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2022/06/HDBank-Green-Marathon.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/green-can-gio-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/prenn-trail-challenge/": {
+    "m": "2026-02-06T08:32:59+00:00",
+    "g": {
+     "ten": "Prenn Trail Summit 2026",
+     "ngay": "2026-12-09",
+     "den": "2026-12-13",
+     "noi": "Chân đèo Prenn, Phường 3, Thành Phố Đà Lạt, Tỉnh Lâm Đồng",
+     "vung": "tay-nguyen",
+     "loai": "trail",
+     "km": [
+      3.0,
+      10.0,
+      25.0,
+      55.0,
+      103.0,
+      187.0,
+      250.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2024/02/prenn-trail-summit.webp",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/prenn-trail-challenge/"
+      }
+     ]
+    }
+   }
+  },
+  "tikpik": {
+   "https://tikpik.vn/events/dinh-harvest-final-2027/": [
+    10.0,
+    20.0,
+    30.0,
+    45.0,
+    75.0
+   ],
+   "https://tikpik.vn/events/dinh-harvest-flowers-2027/": [
+    15.0,
+    25.0,
+    40.0
+   ],
+   "https://tikpik.vn/events/harvest-moon-breaking-2027/": [
+    15.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "https://tikpik.vn/events/kiss-the-rain-2027/": [
+    15.0,
+    25.0,
+    40.0
+   ],
+   "https://tikpik.vn/events/giai-chay-hai-phong-legacy-marathon-2027/": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "https://tikpik.vn/events/aqua-warriors-halong-bay-2027/": [
+    1.0,
+    5.0,
+    10.0,
+    40.0,
+    103.0
+   ],
+   "https://tikpik.vn/events/unique-vietnam-sea-sportival-2027/": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "https://tikpik.vn/events/unique-111-2027/": [
+    2.0,
+    3.0,
+    21.1,
+    88.0
+   ],
+   "https://tikpik.vn/events/giai-chay-run-to-live-2027/": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "https://tikpik.vn/events/the-explorer-trail-2027/": [
+    15.0,
+    25.0,
+    35.0
+   ],
+   "https://tikpik.vn/events/giai-chay-mang-den-lala-trail-2027/": [
+    5.0,
+    10.0,
+    21.1,
+    25.0,
+    50.0
+   ],
+   "https://tikpik.vn/events/ultra-asia-race-2027/": [
+    31.0,
+    49.0,
+    160.0
+   ],
+   "https://tikpik.vn/events/dalat-ultra-trail-2027/": [
+    5.0,
+    160.0
+   ],
+   "https://tikpik.vn/events/2027-sunrise-sprint-viet-nam-in-ha-long-bay/": [
+    5.0,
+    20.0
+   ],
+   "https://tikpik.vn/events/2027-ironkids-viet-nam-in-ha-long-bay/": [],
+   "https://tikpik.vn/events/giai-marathon-quoc-te-da-nang-2027/": [
+    1.5,
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "https://tikpik.vn/events/vietnam-festrival-2027/": [
+    1.9,
+    5.0,
+    10.55,
+    20.0,
+    21.1,
+    45.0,
+    90.0
+   ],
+   "https://tikpik.vn/events/dinh-harvest-spring-2027/": [
+    15.0,
+    25.0,
+    35.0,
+    50.0
+   ],
+   "https://tikpik.vn/events/giai-chay-khoi-song-binh-minh-2027/": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "https://tikpik.vn/events/giai-chay-vietnam-highlands-trail-2027/": [
+    5.0,
+    10.0,
+    11.3,
+    20.0,
+    24.1,
+    50.0,
+    56.4,
+    100.0,
+    104.2
+   ],
+   "https://tikpik.vn/events/giai-mang-den-ultra-trail-2027/": [
+    15.0,
+    25.0,
+    50.0,
+    70.0,
+    100.0
+   ],
+   "https://tikpik.vn/events/giai-chay-vietnam-trail-marathon-2027/": [
+    5.0,
+    10.0,
+    20.0,
+    21.1,
+    40.0,
+    42.2,
+    50.0,
+    70.0
+   ],
+   "https://tikpik.vn/events/giai-chay-angkor-trail-2027/": [
+    4.0,
+    10.0,
+    21.1,
+    32.0,
+    42.2,
+    64.0,
+    100.0
+   ],
+   "https://tikpik.vn/events/giai-chay-tet-run-mien-nam-2027/": [
+    21.1
+   ],
+   "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": [
+    1.5,
+    3.0,
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "https://tikpik.vn/events/giai-chay-carlympic-family-run-2026/": [
+    3.0
+   ],
+   "https://tikpik.vn/events/giai-chay-hanh-trinh-tiep-suc-2026/": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "https://tikpik.vn/events/giai-chay-run-for-the-heart-chay-vi-trai-tim-2026/": [
+    2.0,
+    5.0,
+    10.0
+   ],
+   "https://tikpik.vn/events/prenn-trail-summit-2026/": [
+    3.0,
+    250.0
+   ],
+   "https://tikpik.vn/events/giai-chay-tra-co-half-marathon-2026/": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "https://tikpik.vn/events/giai-chay-soho-jingle-run-2026/": [],
+   "https://tikpik.vn/events/vung-tau-city-trail-2026/": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "https://tikpik.vn/events/can-tho-heritage-marathon-2026/": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "https://tikpik.vn/events/giai-chay-cuc-phuong-jungle-paths-2026/": [
+    10.0,
+    25.0,
+    30.0,
+    42.2,
+    75.0,
+    100.0
+   ],
+   "https://tikpik.vn/events/giai-chay-son-tra-city-trail-2026/": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "https://tikpik.vn/events/dinh-harvest-final-2026/": [
+    10.0,
+    20.0,
+    30.0,
+    45.0,
+    65.0
+   ],
+   "https://tikpik.vn/events/giai-chay-vnexpress-marathon-hai-phong-2026/": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "https://tikpik.vn/events/giai-chay-tien-phong-marathon-dien-bien-discovery-2027/": [
+    5.0,
+    10.0,
+    21.1,
+    48.0
+   ]
+  }
  }
 }

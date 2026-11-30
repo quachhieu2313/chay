@@ -26,6 +26,9 @@ UA = 'Mozilla/5.0 (compatible; lich-giai-chay/1.0; +https://github.com/quachhieu
 VN = timezone(timedelta(hours=7))
 HOM_NAY = datetime.now(VN).date()
 NGHI_GIAY = 1.0  # nghỉ giữa 2 lần tải trang của cùng 1 trang web
+# Bộ nhớ đệm giữa các lần quét (quét mỗi giờ): trang giải không đổi thì khỏi mở lại.
+# irace: url -> {'m': lastmod trong sitemap, 'g': giải đọc được hoặc None}; tikpik: url -> [cự ly]
+BO_NHO = {'irace': {}, 'tikpik': {}}
 
 
 def tai(url, lan=3):
@@ -321,54 +324,76 @@ def _cu_ly_trong(chu):
 # ---------- iRace.vn (giải chạy thật toàn quốc) ----------
 # Danh sách ở /su-kien/ tải bằng JavaScript, nên đọc sitemap sự kiện công khai (dành cho máy tìm kiếm),
 # chỉ mở các trang giải sửa trong ~10 tháng gần đây, lấy ngày từ JSON-LD Event của từng trang.
+def _irace_1(url):
+    """Đọc 1 trang giải iRace -> giải (dict) hoặc None (online, thử thách dài ngày, không có ngày)."""
+    t = tai(url)
+    ev = _ld_sportsevent(t) or {}
+
+    def _iso(k):
+        m = re.match(r'(\d{4})-(\d{1,2})-(\d{1,2})', str(ev.get(k, '')))
+        return date(*map(int, m.groups())) if m else None
+    tu, den = _iso('startDate'), _iso('endDate')
+    chu = sach(t)
+    if not tu:
+        d = _dmy((re.search(r'Thời gian:\s*([^|]{0,40})', chu) or [None, ''])[1])
+        tu = d[0] if d else None
+    if not tu or 'Online' in str(ev.get('eventAttendanceMode', '')):
+        return None
+    if den and (den - tu).days > 7:  # 'thử thách' kéo dài hàng tháng (thực chất chạy online), không phải giải
+        return None
+    ten = sach(ev.get('name', '')) or sach((re.search(r'<title>(.*?)</title>', t, re.S) or [None, ''])[1]).split(' - ')[0]
+    noi = sach((re.search(r'Địa điểm:\s*(.{0,80}?)(?:\s+Bảng giá|\s+Thông tin|\s+Giới thiệu|\s+Xem thêm|$)', chu) or [None, ''])[1])
+    if not noi:
+        loc = ev.get('location') or []
+        loc = loc[0] if isinstance(loc, list) and loc else loc
+        if isinstance(loc, dict):
+            noi = sach((loc.get('address') or {}).get('streetAddress', '') if isinstance(loc.get('address'), dict) else '') or sach(loc.get('name', ''))
+    km = cu_ly([(re.search(r'Cự ly:\s*([^:]{0,80}?)\s*Thời gian', chu) or [None, ''])[1]]) or _cu_ly_trong(t[:200000])
+    loai_txt = (re.search(r'Thể loại:\s*(\S+\s*\S*)', chu) or [None, ''])[1]
+    anh = ev.get('image') if isinstance(ev.get('image'), str) else ''
+    return _giai('iRace', url, ten, tu, max(den or tu, tu), noi, loai_cua(loai_txt, ten), km, None, anh)
+
+
+# ---------- iRace.vn (giải chạy thật toàn quốc) ----------
+# Danh sách ở /su-kien/ tải bằng JavaScript, nên đọc sitemap sự kiện công khai (dành cho máy tìm kiếm),
+# chỉ mở các trang giải sửa trong ~10 tháng gần đây (và chỉ khi ngày sửa khác lần quét trước), lấy ngày từ JSON-LD.
 def quet_irace_vn(so_ngay=300):
     s = ''.join(tai(u) for u in re.findall(r'<loc>(https://irace\.vn/ajde_events-sitemap\d*\.xml)</loc>',
                                                tai('https://irace.vn/sitemap_index.xml')))
     moc = (HOM_NAY - timedelta(days=so_ngay)).isoformat()
-    url_ds = [u for u, m in re.findall(r'<loc>(https://irace\.vn/su-kien/[^<]+)</loc>.*?<lastmod>([^<]+)', s, re.S) if m >= moc]
-    ra, da_co = [], set()
-    for url in dict.fromkeys(url_ds):
-        time.sleep(NGHI_GIAY / 2)
-        try:
-            t = tai(url)
-        except RuntimeError as e:
-            print(f'  [irace.vn] {e}', file=sys.stderr)
+    ds = dict((u, m) for u, m in re.findall(r'<loc>(https://irace\.vn/su-kien/[^<]+)</loc>.*?<lastmod>([^<]+)', s, re.S) if m >= moc)
+    cu, moi = BO_NHO.get('irace', {}), {}
+    ra, da_co, mo = [], set(), 0
+    for url, m in ds.items():
+        c = cu.get(url)
+        if c and c.get('m') == m:
+            g = c.get('g')
+        else:
+            time.sleep(NGHI_GIAY / 2)
+            mo += 1
+            try:
+                g = _irace_1(url)
+            except RuntimeError as e:
+                print(f'  [irace.vn] {e}', file=sys.stderr)
+                continue
+        moi[url] = {'m': m, 'g': g}
+        if not g or g['den'] < HOM_NAY.isoformat():
             continue
-        ev = _ld_sportsevent(t) or {}
-        def _iso(k):
-            m = re.match(r'(\d{4})-(\d{1,2})-(\d{1,2})', str(ev.get(k, '')))
-            return date(*map(int, m.groups())) if m else None
-        tu, den = _iso('startDate'), _iso('endDate')
-        chu = sach(t)
-        if not tu:
-            d = _dmy((re.search(r'Thời gian:\s*([^|]{0,40})', chu) or [None, ''])[1])
-            tu = d[0] if d else None
-        if not tu or (den or tu) < HOM_NAY or 'Online' in str(ev.get('eventAttendanceMode', '')):
-            continue
-        if den and (den - tu).days > 7:  # 'thử thách' kéo dài hàng tháng (thực chất chạy online), không phải giải
-            continue
-        ten = sach(ev.get('name', '')) or sach((re.search(r'<title>(.*?)</title>', t, re.S) or [None, ''])[1]).split(' - ')[0]
-        noi = sach((re.search(r'Địa điểm:\s*(.{0,80}?)(?:\s+Bảng giá|\s+Thông tin|\s+Giới thiệu|\s+Xem thêm|$)', chu) or [None, ''])[1])
-        if not noi:
-            loc = ev.get('location') or []
-            loc = loc[0] if isinstance(loc, list) and loc else loc
-            if isinstance(loc, dict):
-                noi = sach((loc.get('address') or {}).get('streetAddress', '') if isinstance(loc.get('address'), dict) else '') or sach(loc.get('name', ''))
-        km = cu_ly([(re.search(r'Cự ly:\s*([^:]{0,80}?)\s*Thời gian', chu) or [None, ''])[1]]) or _cu_ly_trong(t[:200000])
-        loai_txt = (re.search(r'Thể loại:\s*(\S+\s*\S*)', chu) or [None, ''])[1]
-        anh = ev.get('image') if isinstance(ev.get('image'), str) else ''
-        khoa = frozenset(_tu(ten))
+        tu = date.fromisoformat(g['ngay'])
+        khoa = frozenset(_tu(g['ten']))
         if any(k == khoa and abs((n - tu).days) <= 7 for k, n in da_co):  # cùng 1 giải đăng 2 trang
             continue
         da_co.add((khoa, tu))
-        ra.append(_giai('iRace', url, ten, tu, max(den or tu, tu), noi, loai_cua(loai_txt, ten), km, None, anh))
+        ra.append(json.loads(json.dumps(g)))
+    BO_NHO['irace'] = moi
+    print(f'  [irace.vn] mở {mo}/{len(ds)} trang (còn lại dùng bộ nhớ đệm)', file=sys.stderr)
     return ra
 
 
 # ---------- TikPik (1 trang liệt kê mọi sự kiện; mở trang từng giải sắp tới để lấy cự ly) ----------
 def quet_tikpik():
     s = tai('https://tikpik.vn/events/')
-    ra, da_xem = [], set()
+    ra, da_xem, tp_moi = [], set(), {}
     for c in re.split(r'<div class="bg-white rounded-lg shadow-md', s)[1:]:
         mu = re.search(r'href="(/events/[^"]+)"', c)
         if not mu or mu.group(1) in da_xem:
@@ -387,17 +412,23 @@ def quet_tikpik():
         gia = next((int(o[k + 1].replace('.', '')) for k in range(len(o) - 1)
                     if o[k] == 'Giá từ' and re.fullmatch(r'[\d.]+', o[k + 1])), None)
         url = 'https://tikpik.vn' + mu.group(1)
-        km = []
-        time.sleep(NGHI_GIAY / 2)
-        try:
-            km = _cu_ly_trong(tai(url))
-        except RuntimeError as e:
-            print(f'  [tikpik] {e}', file=sys.stderr)
+        km = BO_NHO.get('tikpik', {}).get(url)
+        if km is None:
+            km = []
+            time.sleep(NGHI_GIAY / 2)
+            try:
+                km = _cu_ly_trong(tai(url))
+                tp_moi[url] = km
+            except RuntimeError as e:
+                print(f'  [tikpik] {e}', file=sys.stderr)
+        else:
+            tp_moi[url] = km
         anh = re.search(r'<img src="([^"]+)"', c)
         nuoc = 'NN' if NUOC_NGOAI.search(bo_dau(noi)) or re.search(r'siem reap', bo_dau(noi)) else 'VN'
         ra.append(_giai('TikPik', url, ten, ngay, ngay, noi,
                         'trail' if o[0] == 'Trail Running' else loai_cua(ten), km, gia,
                         ('https://tikpik.vn' + anh.group(1)) if anh and anh.group(1).startswith('/') else (anh.group(1) if anh else ''), nuoc))
+    BO_NHO['tikpik'] = tp_moi
     return ra
 
 
@@ -631,6 +662,8 @@ def main():
             cu = json.load(f)
     except (OSError, ValueError):
         pass
+    for k, v in (cu.get('boNho') or {}).items():
+        BO_NHO[k] = v
     tat_ca, nguon_ra = [], []
     for ten, trang, ham in NGUON:
         try:
@@ -657,8 +690,9 @@ def main():
         return
     if not giai and cu.get('giai'):
         sys.exit('Không quét được giải nào - giữ nguyên file cũ.')
-    moi = {'capNhat': datetime.now(VN).isoformat(timespec='minutes'), 'nguon': nguon_ra, 'giai': giai, 'daThay': da_thay}
-    if cu and cu.get('giai') == giai and cu.get('daThay') == da_thay and [(n['ten'], n['so'], n.get('loi')) for n in cu.get('nguon', [])] == \
+    moi = {'capNhat': datetime.now(VN).isoformat(timespec='minutes'), 'nguon': nguon_ra, 'giai': giai, 'daThay': da_thay,
+           'boNho': BO_NHO}
+    if cu and cu.get('giai') == giai and cu.get('daThay') == da_thay and cu.get('boNho') == BO_NHO and [(n['ten'], n['so'], n.get('loi')) for n in cu.get('nguon', [])] == \
             [(n['ten'], n['so'], n.get('loi')) for n in nguon_ra]:
         print('Không có gì mới.')
         return
