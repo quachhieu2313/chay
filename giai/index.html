@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch giải chạy</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16171b,#eceef2);--mut:light-dark(#5b5f67,#a3a8b0);--line:light-dark(#e2e3e6,#2c2e34);--pan:light-dark(#f4f4f5,#1b1d22);--trk:light-dark(#c63f1f,#e2593b);--p2:light-dark(#0b7285,#30b6cc);--p3:light-dark(#2c7a34,#5cc165);--warn:light-dark(#9a6700,#e3b341)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif}
+.in{max-width:960px;margin:0 auto;padding:clamp(20px,5vw,48px) max(4vw,16px) 64px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,7vw,56px)}
+.lanes{height:24px;background:var(--trk) repeating-linear-gradient(to bottom,rgba(255,255,255,.42) 0 2px,transparent 2px 8px)}
+a{color:var(--p2)}
+.top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:14px;font-size:14px}
+.home{color:var(--mut);text-decoration:none;background:none;border:0;padding:0;font:inherit;cursor:pointer}
+.home:hover{color:var(--ink)}
+button.home[data-st]{border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.lede{color:var(--mut);margin:6px 0 4px;max-width:62ch}
+.src{color:var(--mut);font-size:13px;margin:0 0 18px}
+.src .loi{color:var(--warn)}
+.tabs{display:flex;gap:6px;margin:0 0 12px;border-bottom:1px solid var(--line)}
+.tabs button{font:600 15px/1 "Be Vietnam Pro",sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:var(--mut);padding:10px 6px;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--trk)}
+.tabs .n{display:inline-block;min-width:20px;padding:1px 6px;margin-left:4px;border-radius:999px;background:var(--pan);font-size:12px}
+.loc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin:0 0 8px}
+.loc input,.loc select,.f input,.f select{width:100%;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.loc .q{grid-column:1/-1}
+.dem{color:var(--mut);font-size:13px;margin:4px 0 6px}
+.thang{font-size:26px;margin:26px 0 10px;padding-bottom:4px;border-bottom:2px solid var(--line)}
+.card{display:grid;grid-template-columns:64px 1fr;gap:4px 14px;background:var(--pan);border-radius:14px;padding:14px;margin:0 0 10px;border-left:6px solid var(--c,var(--line))}
+.card.qt{--c:var(--p2)}.card.dk{--c:var(--trk)}.card.qua{opacity:.62}
+.ngay{text-align:center;font-family:"Barlow Condensed",sans-serif;line-height:1}
+.ngay b{display:block;font-size:34px}.ngay small{display:block;color:var(--mut);font:500 12px/1.3 "Be Vietnam Pro",sans-serif}
+.card h3{font-size:22px}
+.meta{color:var(--mut);font-size:14px;margin:2px 0 6px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);margin:0 4px 4px 0}
+.tag.road{color:var(--p2)}.tag.trail{color:var(--p3)}.tag.tri{color:var(--warn)}
+.hd{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
+.btn{font:600 13px/1 "Be Vietnam Pro",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+.btn:hover{border-color:var(--ink)}
+.btn.on{background:var(--c,var(--ink));border-color:var(--c,var(--ink));color:#fff}
+.btn:focus-visible,.tabs button:focus-visible{outline:3px solid var(--p2);outline-offset:2px}
+.con{font-size:13px;font-weight:600;color:var(--trk);margin-left:auto}
+.ghi{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;margin-top:4px}
+.ghi select{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:4px 6px;background:var(--bg);color:var(--ink)}
+.cach{color:var(--mut);font-size:13px;margin:-4px 0 10px 78px}
+.cach.gan{color:var(--warn);font-weight:600}
+.trong{color:var(--mut);padding:24px 0}
+details.them{background:var(--pan);border-radius:14px;padding:12px 14px;margin:18px 0}
+details.them summary{cursor:pointer;font-weight:600}
+.lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:10px 0}
+.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mut)}
+.note{color:var(--mut);font-size:13px}
+@media (max-width:520px){.card{grid-template-columns:52px 1fr;padding:12px}.ngay b{font-size:28px}.cach{margin-left:0}.con{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<div class="lanes" aria-hidden="true"></div>
+<main class="in">
+  <nav class="top"><a class="home" href="../">← Trang chủ</a><a class="home" href="../tap/">Lịch chạy cá nhân →</a><button class="home" id="sync" type="button" hidden></button></nav>
+  <h1>Lịch giải chạy</h1>
+  <p class="lede">Giải chạy sắp diễn ra ở Việt Nam, tự cập nhật mỗi sáng từ các trang bán vé (Pace8, EnjoySport, 5BIB, ActiUp) và giải online (iRace, VietRace365, vRace). Đánh dấu giải quan tâm hoặc đã đăng ký, rồi thêm thẳng vào lịch tập.</p>
+  <p class="src" id="src">Đang tải…</p>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-tab="tat-ca" aria-selected="true">Sắp diễn ra <span class="n" id="n-all"></span></button>
+    <button type="button" role="tab" data-tab="cua-toi" aria-selected="false">Giải của tôi <span class="n" id="n-me"></span></button>
+  </div>
+  <div id="loc"></div>
+  <div id="ds"></div>
+  <details class="them" id="them">
+    <summary>Thêm giải không có trong danh sách</summary>
+    <div class="lg">
+      <label class="f">Tên giải<input id="t-ten" type="text" maxlength="80" placeholder="VD: Giải chạy Hồ Tây"></label>
+      <label class="f">Ngày<input id="t-ngay" type="date"></label>
+      <label class="f">Địa điểm<input id="t-noi" type="text" maxlength="80" placeholder="Hà Nội"></label>
+      <label class="f">Cự ly (km, cách nhau dấu phẩy)<input id="t-km" type="text" inputmode="decimal" placeholder="5, 10, 21.1"></label>
+      <label class="f">Loại<select id="t-loai"><option value="road">Đường bằng</option><option value="trail">Trail</option><option value="tri">Ba môn</option></select></label>
+      <label class="f">Link (không bắt buộc)<input id="t-url" type="url" placeholder="https://"></label>
+    </div>
+    <button class="btn" type="button" data-a="themLuu">Thêm vào Giải của tôi</button>
+  </details>
+  <p class="note"><span id="nguon">Nguồn: các trang bán vé giải chạy.</span> Ngày giờ, cự ly, giá lấy tự động nên có thể lệch; luôn xem lại trên trang của giải trước khi đăng ký. Đánh dấu lưu trên máy này, đăng nhập Google (nút ở đầu trang) để mở ở máy khác vẫn thấy.</p>
+</main>
+<script src="../firebase-config.js"></script>
+<script src="../dong-bo.js"></script>
+<script>
+(function(){
+'use strict';
+const K='lich-giai-v1';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(String(u||''))?String(u):'';
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const TODAY=ymd(new Date());
+const dObj=s=>new Date(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10));
+const soNgay=(a,b)=>Math.round((dObj(b)-dObj(a))/864e5);
+const THU=['CN','T2','T3','T4','T5','T6','T7'];
+const LOAI={road:'Đường bằng',trail:'Trail',tri:'Ba môn',khac:'Khác',online:'Online'};
+const VUNG={bac:'Miền Bắc',trung:'Miền Trung','tay-nguyen':'Tây Nguyên',nam:'Miền Nam','nuoc-ngoai':'Nước ngoài'};
+/* Ngày dùng để xếp và chia tháng: giải online đang diễn ra (bắt đầu từ trước) xếp vào hôm nay */
+const hien=g=>g.ngay<TODAY&&g.den>=TODAY?TODAY:g.ngay;
+const fmtKm=k=>(Math.round(k*10)/10).toLocaleString('vi-VN');
+const fmtTien=v=>v?Number(v).toLocaleString('vi-VN')+'đ':'';
+const trong=()=>({danh:{},tu:[],loc:{}});
+
+let S;try{S=JSON.parse(localStorage.getItem(K))||trong()}catch(e){S=trong()}
+S={...trong(),...S};
+let DATA={giai:[],nguon:[]},TAB='tat-ca';
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}if(SYNC)SYNC.changed()};
+const SYNC=window.DongBo?DongBo.start({key:'giai',btn:$('#sync'),get:()=>S,local:['loc'],
+  apply:d=>{const l=S.loc;S={...trong(),...d,loc:l};try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}render()}}):null;
+
+/* Giải trong dữ liệu quét + giải tự thêm; giải đã đánh dấu mà không còn trong dữ liệu (đã qua, trang gỡ) thì lấy bản lưu lúc đánh dấu */
+function tatCa(){
+  const m=new Map();
+  for(const g of DATA.giai)m.set(g.id,g);
+  for(const g of S.tu)m.set(g.id,{...g,tu:1});
+  for(const[id,x]of Object.entries(S.danh))if(!m.has(id)&&x.snap)m.set(id,{...x.snap,id,cu:1});
+  return[...m.values()].sort((a,b)=>{const x=hien(a),y=hien(b);return x<y?-1:x>y?1:a.ten<b.ten?-1:1});
+}
+const tt=id=>(S.danh[id]||{}).tt||'';
+function kmNhom(g,v){const k=g.km||[];if(!v)return true;if(!k.length)return false;
+  if(v==='10')return k.some(x=>x<=10.5);if(v==='21')return k.some(x=>x>=20&&x<=22);if(v==='42')return k.some(x=>x>=41&&x<=43);return k.some(x=>x>43)}
+function locDs(ds){
+  const L=S.loc,q=(L.q||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+  return ds.filter(g=>{
+    if(!L.loai&&g.loai==='online')return false;               /* mặc định: chỉ giải chạy thật */
+    if(L.loai&&L.loai!=='tat'&&g.loai!==L.loai)return false;
+    if(L.vung&&g.vung!==L.vung)return false;
+    if(L.thang&&!(g.ngay.slice(0,7)<=L.thang&&g.den.slice(0,7)>=L.thang))return false;
+    if(!kmNhom(g,L.km))return false;
+    if(q){const t=(g.ten+' '+g.noi).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');if(!t.includes(q))return false}
+    return true});
+}
+function vLoc(ds){
+  const L=S.loc,o=(v,t,c)=>`<option value="${esc(v)}"${c?' selected':''}>${esc(t)}</option>`;
+  const thang=[...new Set(ds.map(g=>hien(g).slice(0,7)))].sort();
+  return `<div class="loc">
+    <input class="q" type="search" data-l="q" placeholder="Tìm tên giải hoặc địa điểm" value="${esc(L.q||'')}" aria-label="Tìm giải">
+    <select data-l="loai" aria-label="Loại">${o('','Giải chạy thật',!L.loai)}${['road','trail','tri'].map(k=>o(k,LOAI[k],L.loai===k)).join('')}${o('online','Chỉ giải online',L.loai==='online')}${o('tat','Tất cả, cả online',L.loai==='tat')}</select>
+    <select data-l="km" aria-label="Cự ly">${o('','Mọi cự ly',!L.km)}${o('10','Tới 10 km',L.km==='10')}${o('21','Có 21 km',L.km==='21')}${o('42','Có 42 km',L.km==='42')}${o('ultra','Trên 42 km',L.km==='ultra')}</select>
+    <select data-l="vung" aria-label="Vùng">${o('','Mọi vùng',!L.vung)}${Object.entries(VUNG).map(([k,t])=>o(k,t,L.vung===k)).join('')}</select>
+    <select data-l="thang" aria-label="Tháng">${o('','Mọi tháng',!L.thang)}${thang.map(t=>o(t,'Tháng '+(+t.slice(5))+'/'+t.slice(0,4),L.thang===t)).join('')}</select>
+  </div>`;
+}
+function linkTap(g,km){
+  const p=new URLSearchParams({gp:g.ngay,km:String(km),dh:g.loai==='trail'?'trail':'road',ten:g.ten.slice(0,60)});
+  return '../tap/?'+p.toString()+'#/ngay/'+g.ngay;
+}
+function the(g){
+  const t=tt(g.id),x=S.danh[g.id]||{},qua=g.den<TODAY,con=soNgay(TODAY,g.ngay);
+  const dmS=s=>`${+s.slice(8)}/${+s.slice(5,7)}`;
+  const ngay=g.den&&g.den!==g.ngay?(g.ngay.slice(0,7)===g.den.slice(0,7)?`${+g.ngay.slice(8)}–${dmS(g.den)}`:`${dmS(g.ngay)} – ${dmS(g.den)}${g.den.slice(0,4)!==g.ngay.slice(0,4)?'/'+g.den.slice(0,4):''}`):dmS(g.ngay);
+  const nguon=(g.link||[]).map(l=>safeUrl(l.url)?`<a class="btn" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.nguon)} ↗</a>`:'').join('');
+  const km=g.km||[],clChon=x.cl&&km.includes(+x.cl)?+x.cl:(km.length?km[km.length-1]:10);
+  return `<article class="card${t==='dk'?' dk':t==='qt'?' qt':''}${qua?' qua':''}">
+    <div class="ngay">${g.loai==='online'&&g.ngay<TODAY?`<small>đến</small><b>${+g.den.slice(8)}</b><small>th ${+g.den.slice(5,7)}</small>`:`<small>${THU[dObj(g.ngay).getDay()]}</small><b>${+g.ngay.slice(8)}</b><small>th ${+g.ngay.slice(5,7)}</small>`}</div>
+    <div><h3>${esc(g.ten)}</h3>
+      <p class="meta">${esc(ngay)}${g.noi?' · '+esc(g.noi):''}${g.gia?' · từ '+fmtTien(g.gia):''}${g.cu?' · (không còn trên trang bán vé)':''}</p>
+      <span class="tag ${esc(g.loai)}">${esc(LOAI[g.loai]||g.loai)}</span>${km.map(k=>`<span class="tag">${fmtKm(k)} km</span>`).join('')}${g.vung&&VUNG[g.vung]?`<span class="tag">${VUNG[g.vung]}</span>`:''}
+    </div>
+    <div class="hd">
+      <button class="btn${t==='qt'?' on':''}" type="button" data-a="qt" data-id="${esc(g.id)}" style="--c:var(--p2)" aria-pressed="${t==='qt'}">${t==='qt'?'★ Quan tâm':'☆ Quan tâm'}</button>
+      <button class="btn${t==='dk'?' on':''}" type="button" data-a="dk" data-id="${esc(g.id)}" style="--c:var(--trk)" aria-pressed="${t==='dk'}">${t==='dk'?'✓ Đã đăng ký':'Đã đăng ký'}</button>
+      ${nguon}${g.tu?`<button class="btn" type="button" data-a="xoaTu" data-id="${esc(g.id)}">Xoá</button>`:''}
+      ${qua?'':`<span class="con">${con<=0?(g.loai==='online'?'Đang diễn ra, còn '+(soNgay(TODAY,g.den)+1)+' ngày':'Đang diễn ra'):con===1?'Ngày mai':'Còn '+con+' ngày'}</span>`}
+    </div>
+    ${t==='dk'&&!qua?`<div class="ghi">Chạy cự ly <select data-a="cl" data-id="${esc(g.id)}" aria-label="Cự ly đăng ký">${(km.length?km:[clChon]).map(k=>`<option value="${k}"${k===clChon?' selected':''}>${fmtKm(k)} km</option>`).join('')}</select>
+      ${g.loai==='online'?'':`<a class="btn" href="${esc(linkTap(g,clChon))}">Thêm vào lịch tập →</a>`}<button class="btn" type="button" data-a="ics1" data-id="${esc(g.id)}">Lưu vào lịch điện thoại</button></div>`:''}
+  </article>`;
+}
+function vTatCa(){
+  const all=tatCa().filter(g=>g.den>=TODAY&&!g.tu),ds=locDs(all);
+  if(!DATA.giai.length)return '<p class="trong">Chưa có dữ liệu giải. Kiểm tra lại sau khi bản quét đầu tiên chạy xong.</p>';
+  const L=S.loc,on=all.filter(g=>g.loai==='online').length,an=!L.loai&&on?` · đang ẩn ${on} giải online (chọn "Tất cả, cả online" để xem)`:'';
+  const goc=L.loai==='tat'?all.length:L.loai==='online'?on:all.length-on,loc=Object.entries(L).some(([k,v])=>v&&k!=='loai');
+  let h=vLoc(all)+`<p class="dem">${loc||(L.loai&&L.loai!=='tat'&&L.loai!=='online')?ds.length+' / '+goc+' giải':ds.length+' giải'}${an}</p>`,cur='';
+  for(const g of ds){const m=hien(g).slice(0,7);if(m!==cur){cur=m;h+=`<h2 class="thang">Tháng ${+m.slice(5)}/${m.slice(0,4)}</h2>`}h+=the(g)}
+  return h+(ds.length?'':'<p class="trong">Không có giải nào khớp bộ lọc.</p>');
+}
+function vCuaToi(){
+  const ds=tatCa().filter(g=>tt(g.id)||g.tu);
+  if(!ds.length)return '<p class="trong">Chưa có giải nào. Bấm ☆ Quan tâm hoặc Đã đăng ký ở tab Sắp diễn ra, hoặc thêm giải ở cuối trang.</p>';
+  const sap=ds.filter(g=>g.den>=TODAY),qua=ds.filter(g=>g.den<TODAY).reverse();
+  let h='';
+  if(sap.some(g=>tt(g.id)==='dk'))h+=`<p class="dem"><button class="btn" type="button" data-a="icsAll">Lưu tất cả giải đã đăng ký vào lịch điện thoại (.ics)</button></p>`;
+  let truoc=null;
+  for(const g of sap){
+    if(tt(g.id)==='dk'){
+      if(truoc){const d=soNgay(truoc.den,g.ngay),x=S.danh[g.id]||{},dai=(+x.cl||Math.max(0,...(g.km||[0])))>=21;
+        h+=`<p class="cach${d<(dai?21:10)?' gan':''}">↕ cách giải trước ${d} ngày${d<(dai?21:10)?' – sát nhau, nên chọn một giải chạy hết sức, giải kia chạy vui':''}</p>`}
+      truoc=g}
+    h+=the(g)}
+  if(qua.length)h+=`<h2 class="thang">Đã qua</h2>`+qua.map(the).join('');
+  return h;
+}
+function vSrc(){
+  if(!DATA.capNhat)return 'Chưa có dữ liệu.';
+  const t=new Date(DATA.capNhat),ns=(DATA.nguon||[]).map(n=>`${esc(n.ten)} ${n.so}${n.loi?' <span class="loi">(lần quét gần nhất lỗi, đang giữ dữ liệu cũ)</span>':''}`).join(' · ');
+  const ng=$('#nguon');if(ng)ng.innerHTML='Nguồn: '+(DATA.nguon||[]).map(n=>safeUrl(n.url)?`<a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener">${esc(n.ten)}</a>`:esc(n.ten)).join(', ')+'.';
+  return `Cập nhật ${pad(t.getHours())}:${pad(t.getMinutes())} ngày ${t.getDate()}/${t.getMonth()+1} · ${ns}`;
+}
+function render(){
+  const fa=document.activeElement,fl=fa&&fa.dataset&&fa.dataset.l,pos=fl&&fa.selectionStart;
+  $('#src').innerHTML=vSrc();
+  $('#n-all').textContent=tatCa().filter(g=>g.den>=TODAY&&!g.tu&&g.loai!=='online').length;
+  $('#n-me').textContent=tatCa().filter(g=>(tt(g.id)||g.tu)&&g.den>=TODAY).length;
+  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===TAB)));
+  $('#ds').innerHTML=TAB==='tat-ca'?vTatCa():vCuaToi();
+  if(fl){const e=document.querySelector(`[data-l="${fl}"]`);if(e){e.focus();if(pos!=null&&e.setSelectionRange)try{e.setSelectionRange(pos,pos)}catch(_){}}}
+}
+function danhDau(id,loai){
+  const g=tatCa().find(x=>x.id===id);if(!g)return;
+  if(tt(id)===loai){delete S.danh[id]}
+  else{const{tu:_t,cu:_c,...snap}=g;S.danh[id]={...(S.danh[id]||{}),tt:loai,snap}}
+  save();render();
+}
+/* .ics: sự kiện cả ngày, mở bằng Lịch Google/iPhone */
+function ics(ds){
+  const e=s=>String(s||'').replace(/[\\;,]/g,m=>'\\'+m).replace(/\n/g,'\\n'),d=s=>s.replace(/-/g,'');
+  const sau=s=>{const x=dObj(s);x.setDate(x.getDate()+1);return ymd(x)};
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//chay//lich-giai//VI','CALSCALE:GREGORIAN'];
+  for(const g of ds){const x=S.danh[g.id]||{},l=(g.link||[]).map(z=>safeUrl(z.url)).filter(Boolean)[0]||'';
+    L.push('BEGIN:VEVENT','UID:'+e(g.id)+'@chay-giai','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',
+      'DTSTART;VALUE=DATE:'+d(g.ngay),'DTEND;VALUE=DATE:'+d(sau(g.den||g.ngay)),
+      'SUMMARY:'+e(g.ten+(x.cl?' – '+fmtKm(+x.cl)+' km':'')),'LOCATION:'+e(g.noi),'DESCRIPTION:'+e(l),
+      'BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY','DESCRIPTION:'+e('Còn 1 tuần: '+g.ten),'END:VALARM','END:VEVENT')}
+  L.push('END:VCALENDAR');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));
+  a.download=ds.length===1?'giai-'+ds[0].ngay+'.ics':'giai-da-dang-ky.ics';document.body.appendChild(a);a.click();a.remove();
+}
+document.addEventListener('click',e=>{
+  const tab=e.target.closest('[data-tab]');if(tab){TAB=tab.dataset.tab;render();return}
+  const a=e.target.closest('button[data-a]');if(!a)return;
+  const id=a.dataset.id;
+  switch(a.dataset.a){
+    case 'qt':danhDau(id,'qt');break;
+    case 'dk':danhDau(id,'dk');break;
+    case 'ics1':{const g=tatCa().find(x=>x.id===id);if(g)ics([g]);break}
+    case 'icsAll':ics(tatCa().filter(g=>tt(g.id)==='dk'&&g.den>=TODAY));break;
+    case 'xoaTu':if(confirm('Xoá giải tự thêm này?')){S.tu=S.tu.filter(g=>g.id!==id);delete S.danh[id];save();render()}break;
+    case 'themLuu':{
+      const ten=$('#t-ten').value.trim().slice(0,80),ngay=$('#t-ngay').value;
+      if(!ten||!/^\d{4}-\d{2}-\d{2}$/.test(ngay)){alert('Điền tên giải và ngày.');break}
+      const km=[...new Set($('#t-km').value.split(/[,;\s]+/).map(v=>+v.replace(',','.')).filter(v=>v>=0.5&&v<=500))].sort((x,y)=>x-y);
+      const url=safeUrl($('#t-url').value.trim());
+      const g={id:'tu_'+Date.now().toString(36),ten,ngay,den:ngay,noi:$('#t-noi').value.trim().slice(0,80),loai:$('#t-loai').value,vung:'',km,gia:null,link:url?[{nguon:'Trang giải',url}]:[]};
+      S.tu.push(g);S.danh[g.id]={tt:'dk',snap:g};save();
+      ['#t-ten','#t-ngay','#t-noi','#t-km','#t-url'].forEach(s=>$(s).value='');$('#them').open=false;TAB='cua-toi';render();break}
+  }
+});
+document.addEventListener('input',e=>{const l=e.target.dataset&&e.target.dataset.l;if(!l)return;S.loc={...S.loc,[l]:e.target.value};try{localStorage.setItem(K,JSON.stringify(S))}catch(_){}render()});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.a==='cl'){const x=S.danh[t.dataset.id];if(x){x.cl=+t.value;save();render()}}});
+
+render();
+fetch('du-lieu.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{DATA={giai:[],nguon:[],...d};render()})
+  .catch(()=>{$('#src').textContent='Không tải được danh sách giải (mất mạng?). Giải của tôi vẫn xem được.';render()});
+})();
+</script>
+</body>
+</html>

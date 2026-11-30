@@ -15,6 +15,12 @@ Trang tĩnh (HTML + CSS + JS, không cần build), chạy trên GitHub Pages:
   - `tap/doc-file.js`: đọc file .fit/.tcx/.gpx/.zip (Garmin Export Original) ngay trong trình duyệt; không lưu toạ độ.
   - `tap/manifest.webmanifest`, `tap/sw.js`, `tap/icon-*.png`: cài lên điện thoại như ứng dụng, mở được khi không có mạng. Đổi file của trang thì không cần đổi gì; đổi danh sách file cần lưu thì tăng `V` trong `sw.js`.
   - Dữ liệu: localStorage, và nếu đăng nhập Google thì `runners/<uid>` trên Firestore. Cần thêm khối `match /runners/{uid}` trong `firestore.rules` vào Rules trên console (không cần đổi email). Đăng xuất xoá bản trên máy; trang Dữ liệu có tải về JSON và xoá vĩnh viễn.
+- `giai/`: **Lịch giải chạy**. Danh sách giải sắp diễn ra ở Việt Nam, lọc theo loại, cự ly, vùng, tháng. Đánh dấu Quan tâm / Đã đăng ký (lưu trên máy, đăng nhập Google thì đồng bộ ở `habits/giai_<uid>`, không cần sửa Rules), thêm giải tự nhập, xuất .ics. Giải đã đăng ký có nút "Thêm vào lịch tập": mở `tap/?gp=<ngày>&km=&dh=&ten=` và điền sẵn ô "Ngày này đi chạy giải?" của ngày đó.
+  - `scripts/quet_giai.py`: quét rồi gộp giải trùng giữa các trang, đoán vùng theo địa điểm, ghi `giai/du-lieu.json`. Chạy thử: `python scripts/quet_giai.py --thu`.
+    - Đọc thẳng HTML (thư viện chuẩn Python): Pace8 (danh sách sự kiện), EnjoySport (`llms.txt` + JSON-LD từng giải), 5BIB (`/giai-chay`), iRace (`app.irace.vn`, bỏ giải nội bộ doanh nghiệp miễn phí), VietRace365 (giải còn nút Đăng ký, đọc "Thời gian tính thành tích" trong trang giải).
+    - Cần trình duyệt (Playwright, danh sách tải bằng JavaScript): ActiUp (`/vi/events/sports`, lật trang tới khi gặp trang toàn giải đã qua), vRace (`/su-kien`). Máy không có Playwright thì 2 nguồn này báo lỗi, giữ dữ liệu cũ, các nguồn khác vẫn chạy.
+    - iRace, VietRace365, vRace là giải online: loại `online`, trang mặc định ẩn, chọn "Chỉ giải online" hoặc "Tất cả" để xem.
+  - `.github/workflows/quet-giai.yml`: chạy script lúc 05:00 mỗi ngày và commit nếu có thay đổi (chạy tay ở tab Actions). Một trang lỗi thì giữ giải cũ của trang đó tối đa 14 ngày.
 - `bai-tap-data.js`: thư viện bài tập dùng chung (hình động, nội dung, buổi mẫu) cho `bai-tap-bo-tro.html` và `tap/`.
 - `ke-hoach-nha-minh.html`: kế hoạch chung của hai vợ chồng (tập luyện, lịch chung, việc nhà, bữa ăn, thói quen). Đăng nhập bằng Google, dữ liệu lưu trên Firebase Firestore nên hai người thấy cùng một dữ liệu.
 

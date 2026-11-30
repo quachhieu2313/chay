@@ -210,13 +210,18 @@ function quanhGiai(P,d){
   return `<div class="log" style="margin:12px 0"><h3>Lịch quanh giải đã tự chỉnh</h3><table class="zt"><thead><tr><th>Ngày</th><th>Lịch cũ</th><th>Bây giờ</th></tr></thead><tbody>${ds.map(x=>`<tr><td><a href="#/ngay/${x.date}">${DOW[x.thu]} ${dm(x.date)}</a></td><td class="mut">${esc(doiTen(x.doi))}</td><td><b>${esc(t(x))}</b></td></tr>`).join('')}</tbody></table>
   <p class="note">Bỏ giải thì lịch trở lại như cũ.</p></div>`;
 }
+/* Mở từ trang Lịch giải (../giai/): ?gp=yyyy-mm-dd&km=&dh=&ten= -> mở ngày đó, điền sẵn ô "Ngày này đi chạy giải?" (bấm Lưu giải mới lưu) */
+let GPRE=(()=>{try{const q=new URLSearchParams(location.search),d=q.get('gp')||'';if(!/^\d{4}-\d{2}-\d{2}$/.test(d))return null;
+  history.replaceState(null,'',location.pathname+'#/ngay/'+d);
+  const km=Math.round((+q.get('km')||10)*10)/10;
+  return{date:d,km:km>=1&&km<=250?km:10,dh:q.get('dh')==='trail'?'trail':'road',ten:(q.get('ten')||'').slice(0,60),cach:'het',dPlus:0}}catch(e){return null}})();
 /* Thêm, sửa, bỏ giải của một ngày */
 const CACH={het:'hết sức',tempo:'nhanh vừa',nhe:'chạy vui'};
 function giaiBox(P,d){
-  const g=d.giai||(S.hs.giaiPhu||{})[d.date]||null,laLog=g&&g.tuLog,km=g?+g.km:10,chuan=[5,10,21.1,42.2].includes(km);
+  const g0=d.giai||(S.hs.giaiPhu||{})[d.date]||null,pre=!g0&&GPRE&&GPRE.date===d.date?GPRE:null,g=g0||pre,laLog=g0&&g0.tuLog,km=g?+g.km:10,chuan=[5,10,21.1,42.2].includes(km);
   const o=(v,t,c)=>`<option value="${v}"${c?' selected':''}>${t}</option>`;
   const dh=g?g.dh||'road':(P.X.trail?'trail':'road'),c0=g?g.cach||'het':'het';
-  return `<details class="blk" id="gpbox"${g?' open':''}><summary><h3>${g?'Giải ngày này':'Ngày này đi chạy giải?'}</h3><span class="mut">${g?esc((g.ten?g.ten+' · ':'')+LC.fmtKm(km)+' km · '+CACH[c0]):'thêm giải: lịch tự chỉnh các ngày trước và sau'}</span></summary><div class="blkin">
+  return `<details class="blk" id="gpbox"${g?' open':''}><summary><h3>${g0?'Giải ngày này':'Ngày này đi chạy giải?'}</h3><span class="mut">${pre?'điền sẵn từ Lịch giải, kiểm tra rồi bấm Lưu giải: ':''}${g?esc((g.ten?g.ten+' · ':'')+LC.fmtKm(km)+' km · '+CACH[c0]):'thêm giải: lịch tự chỉnh các ngày trước và sau'}</span></summary><div class="blkin">
     ${laLog?`<p class="msg info">Ngày này được tính là giải vì bạn đánh dấu "chạy hết sức" trong phần Sau buổi chạy. Bấm Lưu giải để sửa cự ly hoặc cách chạy.</p>`:''}
     <p class="note">Thêm giải vào ngày bất kỳ, trước hay sau khi chạy đều được. Ngày giải có pace và nhịp tim riêng, nhận xét không so với vùng tập. Các ngày trước giải nhẹ lại, các ngày sau chạy hồi phục; lâu hay mau tuỳ cự ly và cách chạy. Cách chạy: <b>Hết sức</b> để lấy thành tích; <b>Nhanh vừa</b> như một bài nặng, thay bài nặng của tuần; <b>Chạy vui</b> như buổi chạy dài nhẹ.</p>
     <div class="lg">
@@ -227,7 +232,7 @@ function giaiBox(P,d){
       <label class="f">Số mét leo (trail)<input id="gp-leo" type="number" inputmode="numeric" placeholder="0" value="${g&&+g.dPlus?esc(g.dPlus):''}"></label>
       <label class="f w">Tên giải (không bắt buộc)<input id="gp-ten" type="text" placeholder="VD: Giải chạy Hồ Tây" value="${esc(g&&g.ten||'')}"></label>
     </div>
-    <div class="row" style="margin-top:10px"><button class="btn pri" type="button" data-a="gpLuu" data-d="${d.date}">${g&&!laLog?'Lưu thay đổi':'Lưu giải'}</button>${g?`<button class="btn" type="button" data-a="gpBo" data-d="${d.date}">Bỏ giải</button>`:''}</div>
+    <div class="row" style="margin-top:10px"><button class="btn pri" type="button" data-a="gpLuu" data-d="${d.date}">${g0&&!laLog?'Lưu thay đổi':'Lưu giải'}</button>${g0?`<button class="btn" type="button" data-a="gpBo" data-d="${d.date}">Bỏ giải</button>`:''}</div>
   </div></details>`;
 }
 /* ---------- Kiểm tra buổi sáng ---------- */
@@ -1082,7 +1087,7 @@ document.addEventListener('click',async ev=>{
       gp[dt]={km:k,cach:$('#gp-cach').value,dh,dPlus:dh==='trail'?+$('#gp-leo').value||0:0};
       const ten=($('#gp-ten').value||'').trim().slice(0,60);if(ten)gp[dt].ten=ten;
       const L=S.log[dt];if(L&&L.hetSuc!=null&&L.hetSuc!==''){if(gp[dt].cach==='het')delete L.hetSuc;else L.hetSuc=0}
-      PLAN=null;save();keep(render);break}
+      GPRE=null;PLAN=null;save();keep(render);break}
     case 'gpBo':{const dt=a.dataset.d;if(S.hs.giaiPhu)delete S.hs.giaiPhu[dt];const L=S.log[dt];if(L&&+L.hetSuc===1)L.hetSuc=0;PLAN=null;save();keep(render);break}
     case 'gpPace':case 'gpMax':{const dt=a.dataset.d,L=S.log[dt];if(!L)break;
       const laPace=a.dataset.a==='gpPace';
@@ -1156,4 +1161,6 @@ function startT(b){
 }
 
 acct();render();
+if(GPRE)setTimeout(()=>{const b=$('#gpbox');if(b&&location.hash==='#/ngay/'+GPRE.date){b.open=true;b.scrollIntoView({block:'start'})}
+  else alert(`Chưa điền sẵn được giải ${GPRE.ten||''} ngày ${dmy(GPRE.date)}: cần có hồ sơ và lịch tập, ngày giải nằm trong lịch và không phải ngày thi chính. Ngày thi chính thì sửa trong Hồ sơ.`)},150);
 })();

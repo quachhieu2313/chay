@@ -1,0 +1,1343 @@
+{
+ "capNhat": "2026-11-30T16:17+07:00",
+ "nguon": [
+  {
+   "ten": "Pace8",
+   "url": "https://pace8.vn/su-kien",
+   "so": 21,
+   "luc": "2026-11-30T16:16+07:00"
+  },
+  {
+   "ten": "EnjoySport",
+   "url": "https://enjoysport.vn/vi/events",
+   "so": 7,
+   "luc": "2026-11-30T16:16+07:00"
+  },
+  {
+   "ten": "5BIB",
+   "url": "https://5bib.com/giai-chay",
+   "so": 4,
+   "luc": "2026-11-30T16:16+07:00"
+  },
+  {
+   "ten": "iRace",
+   "url": "https://app.irace.vn/",
+   "so": 4,
+   "luc": "2026-11-30T16:16+07:00"
+  },
+  {
+   "ten": "VietRace365",
+   "url": "https://vietrace365.vn/races/running-races",
+   "so": 1,
+   "luc": "2026-11-30T16:16+07:00"
+  },
+  {
+   "ten": "ActiUp",
+   "url": "https://actiup.net/vi/events/sports",
+   "so": 26,
+   "luc": "2026-11-30T16:17+07:00"
+  },
+  {
+   "ten": "vRace",
+   "url": "https://vrace.com.vn/su-kien",
+   "so": 15,
+   "luc": "2026-11-30T16:17+07:00"
+  }
+ ],
+ "giai": [
+  {
+   "ten": "SẢI BƯỚC TỰ DO",
+   "ngay": "2026-07-06",
+   "den": "2026-12-31",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/07/27/FShop1-178512982465.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=bAS7M8de0tIHx5fuQ-Sauw",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/sai-buoc-tu-do"
+    }
+   ],
+   "id": "2026-07-06_sai-buoc-tu-do"
+  },
+  {
+   "ten": "HÀNH TRÌNH NON SÔNG - CHẶNG 1: DẤU CHÂN BÁCH VIỆT",
+   "ngay": "2026-07-10",
+   "den": "2027-03-10",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/07/20/Thumbnail-1400x840px-178451936499.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=VN2sz-RVOLCCmmjvSQWXnQ",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-non-song-chang-1-dau-chan-bach-viet"
+    }
+   ],
+   "id": "2026-07-10_hanh-trinh-non-song-chang-1-dau-chan-bach-viet"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 CHẶNG 4: ĐÀ NẴNG",
+   "ngay": "2026-07-27",
+   "den": "2027-04-30",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/08/03/Thumbnail_5x3_1400x840px-178572875681.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=c6hxLsmeg1dzBfIA_sDDdA",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-da-nang"
+    }
+   ],
+   "id": "2026-07-27_hanh-trinh-viet-nam-mua-3-chang-4-da-nang"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 CHẶNG 5: NHA TRANG",
+   "ngay": "2026-08-11",
+   "den": "2027-04-30",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/09/23/Thumbnail_5x3_1400x840px-179013517650.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=d598M4I28txwwjAMba7kgA",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-nha-trang"
+    }
+   ],
+   "id": "2026-08-11_hanh-trinh-viet-nam-mua-3-chang-5-nha-trang"
+  },
+  {
+   "ten": "SCRG On the Move 2026",
+   "ngay": "2026-08-25",
+   "den": "2026-11-30",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/08/21/Thumbnail_5x3_1400x840px-178729555398.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=X6DNwAgByKx12_NJZcoa8A",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/scrg-on-the-move-2026"
+    }
+   ],
+   "id": "2026-08-25_scrg-on-the-move"
+  },
+  {
+   "ten": "HÀNH TRÌNH NON SÔNG - CHẶNG 2: NẮNG GIÓ BIỂN ĐÔNG",
+   "ngay": "2026-09-02",
+   "den": "2027-03-31",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/09/08/Thumbnail_5x3_1400x840px-178886130519.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=UgdHwsrYNqXwHxw1Zijx8w",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-non-song-chang-2-nang-gio-bien-dong"
+    }
+   ],
+   "id": "2026-09-02_hanh-trinh-non-song-chang-2-nang-gio-bien-dong"
+  },
+  {
+   "ten": "Đại Tiệc Vạn Năng - ShopeeFood Mega Fest 2026",
+   "ngay": "2026-09-11",
+   "den": "2026-12-26",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 99000,
+   "anh": "https://i.vrace.com.vn/2026/11/03/Thumbnail_5x3_1400x840px-179367972734.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=NZkmtzNA-PDRvihnOBu6zw",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/shopeefood-megafest-2026"
+    }
+   ],
+   "id": "2026-09-11_dai-tiec-van-nang-shopeefood-mega-fest"
+  },
+  {
+   "ten": "Yuanta Việt Nam: Bước chân Thịnh vượng 2026",
+   "ngay": "2026-09-21",
+   "den": "2026-12-21",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/09/16/Thumbnail_5x3_1400x840px-178954936431.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=3m6OGxb-al_GziPjhETmwQ",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/buoc-chan-thinh-vuong-2026"
+    }
+   ],
+   "id": "2026-09-21_yuanta-viet-nam-buoc-chan-thinh-vuong"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 CHẶNG 6: VŨNG TÀU",
+   "ngay": "2026-09-28",
+   "den": "2027-04-30",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/09/16/Thumbnail_5x3_1400x840px-178953482279.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=nLzNMM8ADXzCMDB2g2wdeg",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-vung-tau"
+    }
+   ],
+   "id": "2026-09-28_hanh-trinh-viet-nam-mua-3-chang-6-vung-tau"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 CHẶNG 7: QUY NHƠN",
+   "ngay": "2026-10-09",
+   "den": "2027-04-30",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/10/09/Thumbnail_1400x840-179153075219.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=EQyX2bjC73J2bJOmeeoC2g",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-quy-nhon"
+    }
+   ],
+   "id": "2026-10-09_hanh-trinh-viet-nam-mua-3-chang-7-quy-nhon"
+  },
+  {
+   "ten": "HÀNH TRÌNH NON SÔNG - CHẶNG 3: THEO DÒNG PHÙ SA",
+   "ngay": "2026-10-29",
+   "den": "2027-05-01",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/11/06/Thumbnail_5x3_1400x840px-179395944786.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=_yLr1BWz-DV4BkTTk8jKCw",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-non-song-chang-3-theo-dong-phu-sa"
+    }
+   ],
+   "id": "2026-10-29_hanh-trinh-non-song-chang-3-theo-dong-phu-sa"
+  },
+  {
+   "ten": "HFIC Run",
+   "ngay": "2026-10-30",
+   "den": "2026-11-30",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/10/29/Thumbnail_5x3_1400x840px-179326901861.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=tbGdOnl4Y4evt4aFsryjdw",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hfic-run"
+    }
+   ],
+   "id": "2026-10-30_hfic-run"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 8: NGHỆ AN",
+   "ngay": "2026-11-11",
+   "den": "2027-05-31",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/11/11/Thumbnail_5x3_1400x840px-179437168923.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=eNS1oaixxaCcXARHFjKqBQ",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-nghe-an"
+    }
+   ],
+   "id": "2026-11-11_hanh-trinh-viet-nam-mua-3-chang-8-nghe-an"
+  },
+  {
+   "ten": "5KM Virtual Run - Eximbank HCMC Marathon 2027",
+   "ngay": "2026-11-25",
+   "den": "2026-12-24",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [
+    5.0
+   ],
+   "gia": 395000,
+   "anh": "https://media.irace.com.vn/enterprise/5km-virtual-run-eximbank-hcmc-marathon-2027/upload-image-5km-virtual-run-eximbank-hcmc-marathon-2027@m.png",
+   "link": [
+    {
+     "nguon": "iRace",
+     "url": "https://app.irace.vn/5km-virtual-run-eximbank-hcmc-marathon-2027"
+    }
+   ],
+   "id": "2026-11-25_5km-virtual-run-eximbank-hcmc-marathon"
+  },
+  {
+   "ten": "Giải chạy trực tuyến Herbalife - Road to VnExpress Marathon Hai Phong 2026",
+   "ngay": "2026-11-27",
+   "den": "2026-12-27",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/11/23/Thumbnail_5x3_1400x840px-179540147278.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=qjP5Dj06rYNrcNmqpfz6kA",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/giai-chay-truc-tuyen-herbalife-road-to-hai-phong-2026"
+    }
+   ],
+   "id": "2026-11-27_giai-chay-truc-tuyen-herbalife-road-to-vnexpress-m"
+  },
+  {
+   "ten": "Siberian Wellness Run - 30 năm bền bước – Cùng nhau vươn xa",
+   "ngay": "2026-11-28",
+   "den": "2026-12-31",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/11/05/Thumbnail_5x3_1400x840px-179386485077.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=yXm4T1r191e_-f4sfftH0g",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/siberien-wellness-run"
+    }
+   ],
+   "id": "2026-11-28_siberian-wellness-run-30-nam-ben-buoc-cung-nhau-vu"
+  },
+  {
+   "ten": "Believe It - Achieve It",
+   "ngay": "2026-11-30",
+   "den": "2026-12-29",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 180000,
+   "anh": "https://media.irace.com.vn/o/photos/race/2024/01/01/race-believe-it-achieve-it-image@m.jpeg",
+   "link": [
+    {
+     "nguon": "iRace",
+     "url": "https://app.irace.vn/believe-it-achieve-it"
+    }
+   ],
+   "id": "2026-11-30_believe-it-achieve-it"
+  },
+  {
+   "ten": "Rise Again",
+   "ngay": "2026-11-30",
+   "den": "2026-12-29",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 299000,
+   "anh": "https://media.irace.com.vn/rise-again/irace_rise_again_banner_final@m.png",
+   "link": [
+    {
+     "nguon": "iRace",
+     "url": "https://app.irace.vn/rise-again"
+    }
+   ],
+   "id": "2026-11-30_rise-again"
+  },
+  {
+   "ten": "Spin & Run Together - Challenge Your Limits",
+   "ngay": "2026-11-30",
+   "den": "2026-12-29",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 199000,
+   "anh": "https://media.irace.com.vn/o/photos/race/2025/08/12/race-spin-run-together-challenge-your-limits-image@m.png",
+   "link": [
+    {
+     "nguon": "iRace",
+     "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
+    }
+   ],
+   "id": "2026-11-30_spin-run-together-challenge-your-limits"
+  },
+  {
+   "ten": "GIFT FOR YOU – CHRISTMAS 2026",
+   "ngay": "2026-12-01",
+   "den": "2026-12-31",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [
+    24.12,
+    48.0,
+    72.0
+   ],
+   "gia": null,
+   "anh": "https://cdn-vietrace365.vn/uploads/f_5ce61e1be601fa1e66398287/579ecf6b0dfbfffd6f9856e59.png?w&#x3D;500",
+   "link": [
+    {
+     "nguon": "VietRace365",
+     "url": "https://vietrace365.vn/races/gift-for-you-christmas-2026"
+    }
+   ],
+   "id": "2026-12-01_gift-for-you-christmas"
+  },
+  {
+   "ten": "Techcombank Ho Chi Minh City International Marathon 2026",
+   "ngay": "2026-12-04",
+   "den": "2026-12-06",
+   "noi": "Hồ Chí Minh",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/01/1-453142508_875593634606319_8568143722637248211_n-1-.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/techcombank-ho-chi-minh-city-international-marathon-2026"
+    }
+   ],
+   "id": "2026-12-04_techcombank-ho-chi-minh-city-international-maratho"
+  },
+  {
+   "ten": "Hành Trình Tiếp Sức 2026",
+   "ngay": "2026-12-05",
+   "den": "2026-12-06",
+   "noi": "Khu vực Hồ Tây và Phố đi bộ Trịnh Công Sơn",
+   "vung": "bac",
+   "loai": "road",
+   "km": [
+    3.0,
+    5.0,
+    10.0
+   ],
+   "gia": 159000,
+   "anh": "https://pace8.vn/uploads/2026/08/1-536283917_122166412916580707_6269801795238322234_n-1-.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/hanh-trinh-tiep-suc-2026"
+    },
+    {
+     "nguon": "5BIB",
+     "url": "https://5bib.com/giai-chay/227"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/empower-run-2026"
+    }
+   ],
+   "id": "2026-12-05_hanh-trinh-tiep-suc"
+  },
+  {
+   "ten": "NGHỆ AN LEGACY MARATHON - VỀ MIỀN NON XANH NƯỚC BIẾC",
+   "ngay": "2026-12-05",
+   "den": "2026-12-06",
+   "noi": "Quảng trường Bình Minh, Cửa Lò, Nghệ An",
+   "vung": "trung",
+   "loai": "road",
+   "km": [],
+   "gia": 137000,
+   "anh": "https://rjp-v2-prod.s3.ap-southeast-1.amazonaws.com/users/images/1_5c5ae8ceb2686f166edba4c7e21ee30793e8f369429c728f37bf58b3c4adc927.jpeg",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/nghe-an-legacy-marathon-ve-mien-non-xanh-nuoc-biec"
+    },
+    {
+     "nguon": "5BIB",
+     "url": "https://5bib.com/giai-chay/225"
+    }
+   ],
+   "id": "2026-12-05_nghe-an-legacy-marathon-ve-mien-non-xanh-nuoc-biec"
+  },
+  {
+   "ten": "CATHAY RUN 2026 - ĐƯỜNG CHẠY RỰC RỠ",
+   "ngay": "2026-12-06",
+   "den": "2026-12-06",
+   "noi": "Quảng Trường Tây Nam Bộ, Cần Thơ",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    1.8,
+    5.0,
+    10.0
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/10/1-cathaylogo.png?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/cathay-run-2026-duong-chay-ruc-ro"
+    }
+   ],
+   "id": "2026-12-06_cathay-run-duong-chay-ruc-ro"
+  },
+  {
+   "ten": "Run For The Heart - Chạy vì trái tim 2026",
+   "ngay": "2026-12-06",
+   "den": "2026-12-06",
+   "noi": "Công viên Yên Sở, phường Yên Sở, TP. Hà Nội",
+   "vung": "bac",
+   "loai": "road",
+   "km": [],
+   "gia": 219000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/run-for-the-heart-2026"
+    }
+   ],
+   "id": "2026-12-06_run-for-the-heart-chay-vi-trai-tim"
+  },
+  {
+   "ten": "PRENN TRAIL SUMMIT 2026",
+   "ngay": "2026-12-09",
+   "den": "2026-12-13",
+   "noi": "Chân đèo Prenn, Phường 3, Thành Phố Đà Lạt, Tỉnh Lâm Đồng",
+   "vung": "tay-nguyen",
+   "loai": "trail",
+   "km": [
+    3.0,
+    10.0,
+    25.0,
+    55.0,
+    75.0
+   ],
+   "gia": 800000,
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/pshV9Sn7.png",
+   "link": [
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/prenn-trail-summit"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/prenn-trail-summit-2026"
+    }
+   ],
+   "id": "2026-12-09_prenn-trail-summit"
+  },
+  {
+   "ten": "NHA TRANG NIGHT RUN SANEST, SANVINEST - BKH 2026",
+   "ngay": "2026-12-12",
+   "den": "2026-12-12",
+   "noi": "Quảng trường 2/4, Phường Nha Trang, Tỉnh Khánh Hòa",
+   "vung": "trung",
+   "loai": "road",
+   "km": [],
+   "gia": 500000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/nha-trang-night-run-sanest-sanvinest-bkh-2026"
+    }
+   ],
+   "id": "2026-12-12_nha-trang-night-run-sanest-sanvinest-bkh"
+  },
+  {
+   "ten": "AMATA HAPPY RUN 2026",
+   "ngay": "2026-12-13",
+   "den": "2026-12-13",
+   "noi": "KCN AMATA, Phường Long Bình, Tỉnh Đồng Nai",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    3.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/10/1-amatalg.png?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/amata-happy-run-2026"
+    }
+   ],
+   "id": "2026-12-13_amata-happy-run"
+  },
+  {
+   "ten": "Giải Marathon Quốc tế Di sản Cần Thơ 2026",
+   "ngay": "2026-12-19",
+   "den": "2026-12-20",
+   "noi": "Công viên Sông Hậu, phường Cái Khế, thành phố Cần Thơ",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "gia": 295000,
+   "anh": "https://pace8.vn/uploads/2026/08/1-605856351_1384017146847843_6321791279997368448_n-1-.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/di-san-can-tho-2026"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/giai-marathon-quoc-te-di-san-can-tho-quan-quan-21"
+    },
+    {
+     "nguon": "5BIB",
+     "url": "https://5bib.com/giai-chay/228"
+    }
+   ],
+   "id": "2026-12-19_giai-marathon-quoc-te-di-san-can-tho"
+  },
+  {
+   "ten": "Giải Việt dã - Leo núi Chứa Chan",
+   "ngay": "2026-12-19",
+   "den": "2026-12-20",
+   "noi": "Phường Xuân Lộc, Thành phố Đồng Nai",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    14.0
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/11/49-logochuachan-a6ba779a.png?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/giai-viet-da-leo-nui-chua-chan"
+    }
+   ],
+   "id": "2026-12-19_giai-viet-da-leo-nui-chua-chan"
+  },
+  {
+   "ten": "SOHO JINGLE RUN 2026",
+   "ngay": "2026-12-19",
+   "den": "2026-12-20",
+   "noi": "khu đô thị The Global City",
+   "vung": "nam",
+   "loai": "road",
+   "km": [],
+   "gia": 250000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/soho-jingle-run-2026"
+    }
+   ],
+   "id": "2026-12-19_soho-jingle-run"
+  },
+  {
+   "ten": "Cuc Phuong Jungle Paths 2026",
+   "ngay": "2026-12-25",
+   "den": "2026-12-27",
+   "noi": "VƯỜN QUỐC GIA CÚC PHƯƠNG",
+   "vung": "bac",
+   "loai": "trail",
+   "km": [
+    10.0,
+    25.0,
+    42.2,
+    75.0,
+    100.0
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2025/11/1-483511411_1192139362920305_6235499910351528178_n.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/cuc-phuong-jungle-paths-2026"
+    }
+   ],
+   "id": "2026-12-25_cuc-phuong-jungle-paths"
+  },
+  {
+   "ten": "SƠN TRÀ CITY TRAIL 2026",
+   "ngay": "2026-12-26",
+   "den": "2026-12-27",
+   "noi": "Sơn Trà, Đà Nẵng",
+   "vung": "trung",
+   "loai": "trail",
+   "km": [],
+   "gia": 466000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/son-tra-city-trail-2026"
+    }
+   ],
+   "id": "2026-12-26_son-tra-city-trail"
+  },
+  {
+   "ten": "Cầu Đất Hybrid Run 2026",
+   "ngay": "2026-12-27",
+   "den": "2026-12-27",
+   "noi": "Cầu Đất, Xuân Trường, Đà Lạt",
+   "vung": "tay-nguyen",
+   "loai": "road",
+   "km": [
+    5.0,
+    15.0,
+    30.0
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/11/1-caudatlogo-1cf31915.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/cau-dat-hybrid-run-2026"
+    }
+   ],
+   "id": "2026-12-27_cau-dat-hybrid-run"
+  },
+  {
+   "ten": "Sa Đéc Flower Half Marathon",
+   "ngay": "2026-12-27",
+   "den": "2026-12-27",
+   "noi": "Phường Sa Đéc, tỉnh Đồng Tháp",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    1.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/11/1-sadeclogo-ca593eac.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/sa-dec-flower-half-marathon"
+    }
+   ],
+   "id": "2026-12-27_sa-dec-flower-half-marathon"
+  },
+  {
+   "ten": "Vnexpress Hải Phòng 2026",
+   "ngay": "2026-12-27",
+   "den": "2026-12-27",
+   "noi": "Hải Phòng",
+   "vung": "bac",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/08/1-haiphongavata.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/vnexpress-hai-phong-2026"
+    }
+   ],
+   "id": "2026-12-27_vnexpress-hai-phong"
+  },
+  {
+   "ten": "TIỀN PHONG MARATHON ĐIỆN BIÊN DISCOVERY 2026",
+   "ngay": "2026-12-31",
+   "den": "2027-01-02",
+   "noi": "Phường Điện Biên Phủ, tỉnh Điện Biên",
+   "vung": "bac",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0,
+    21.1,
+    48.0
+   ],
+   "gia": 336000,
+   "anh": "https://pace8.vn/uploads/2026/08/1-tpm_dienbiendiscovery_logo-02-1-.png?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/tien-phong-marathon-dien-bien-discovery-2026"
+    },
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/tien-phong-marathon-dien-bien-discovery-2026"
+    }
+   ],
+   "id": "2026-12-31_tien-phong-marathon-dien-bien-discovery"
+  },
+  {
+   "ten": "KHƠI SÓNG BÌNH MINH 2027",
+   "ngay": "2027-01-03",
+   "den": "2027-01-03",
+   "noi": "Quảng trường Tam Thắng, Phường Vũng Tàu, TP. Hồ Chí Minh",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/10/1-avatabm-88842c73.png?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/khoi-song-binh-minh-2027"
+    }
+   ],
+   "id": "2027-01-03_khoi-song-binh-minh"
+  },
+  {
+   "ten": "Vietnam Highlands Trail by UTMB",
+   "ngay": "2027-01-08",
+   "den": "2027-01-10",
+   "noi": "Quảng Trường Lâm Viên - Đà Lạt",
+   "vung": "tay-nguyen",
+   "loai": "trail",
+   "km": [
+    5.0,
+    10.0,
+    20.0,
+    50.0,
+    100.0
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/06/1-707079618_122162508200978986_6194496140698952134_n.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/vietnam-highlands-trail-by-utmb"
+    }
+   ],
+   "id": "2027-01-08_vietnam-highlands-trail-by-utmb"
+  },
+  {
+   "ten": "Giải chạy Bắc Ninh Dấu chân Miền Quan họ 2027",
+   "ngay": "2027-01-10",
+   "den": "2027-01-10",
+   "noi": "Quảng trường Trung tâm Văn hóa Kinh Bắc",
+   "vung": "bac",
+   "loai": "road",
+   "km": [],
+   "gia": 350000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/bac-ninh-legacy-marathon-2027"
+    }
+   ],
+   "id": "2027-01-10_giai-chay-bac-ninh-dau-chan-mien-quan-ho"
+  },
+  {
+   "ten": "HCMC MARATHON 2027",
+   "ngay": "2027-01-15",
+   "den": "2027-01-17",
+   "noi": "Công viên 30/4, Đường Lê Duẩn, Hồ Chí Minh",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    10.0,
+    21.1,
+    42.2
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/06/1-hcmclogo.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/hcmc-marathon-2027"
+    }
+   ],
+   "id": "2027-01-15_hcmc-marathon"
+  },
+  {
+   "ten": "Măng Đen Ultra Trail 2027",
+   "ngay": "2027-01-15",
+   "den": "2027-01-17",
+   "noi": "Xã Măng Đen, tỉnh Quảng Ngãi",
+   "vung": "tay-nguyen",
+   "loai": "trail",
+   "km": [
+    5.0,
+    10.0,
+    15.0,
+    21.1,
+    25.0,
+    50.0,
+    70.0,
+    100.0
+   ],
+   "gia": 739000,
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/crZp3EXa.jpg",
+   "link": [
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/mang-den-ultra-trail-2027"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/mang-den-ultra-trail-2027"
+    },
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/vietnam-trail-marathon-2027"
+    }
+   ],
+   "id": "2027-01-15_mang-den-ultra-trail"
+  },
+  {
+   "ten": "ANGKOR TRAIL 2027",
+   "ngay": "2027-01-23",
+   "den": "2027-01-23",
+   "noi": "Siem Reap, Cambodia",
+   "vung": "nuoc-ngoai",
+   "loai": "trail",
+   "km": [],
+   "gia": 935000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/angkor-trail-2027"
+    }
+   ],
+   "id": "2027-01-23_angkor-trail"
+  },
+  {
+   "ten": "Đất Thép City Trail 2027",
+   "ngay": "2027-01-23",
+   "den": "2027-01-24",
+   "noi": "Trung tâm cung ứng dịch vụ công xã Tân An Hội",
+   "vung": "nam",
+   "loai": "trail",
+   "km": [],
+   "gia": 350000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/dat-thep-city-trail-2027"
+    }
+   ],
+   "id": "2027-01-23_dat-thep-city-trail"
+  },
+  {
+   "ten": "TẾT RUN MIỀN NAM 2027",
+   "ngay": "2027-01-24",
+   "den": "2027-01-24",
+   "noi": "Vinhomes Grand Park, TP Thủ Đức, TP Hồ Chí Minh",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    21.1
+   ],
+   "gia": 678000,
+   "anh": "https://pace8.vn/uploads/2026/09/1-trmnlg.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/tet-run-mien-nam-2027"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/tet-run-mien-nam-2027"
+    }
+   ],
+   "id": "2027-01-24_tet-run-mien-nam"
+  },
+  {
+   "ten": "Kalaw Ultra Trail Run 2027",
+   "ngay": "2027-02-13",
+   "den": "2027-02-14",
+   "noi": "Kalaw Shan State, Myanmar",
+   "vung": "nuoc-ngoai",
+   "loai": "trail",
+   "km": [],
+   "gia": null,
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/BhDtOe7a.jpg",
+   "link": [
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/kalaw-ultra-trail-run-2027"
+    }
+   ],
+   "id": "2027-02-13_kalaw-ultra-trail-run"
+  },
+  {
+   "ten": "Bắc Sơn Marathon - Ná Nhèm Festival 2027",
+   "ngay": "2027-02-21",
+   "den": "2027-02-21",
+   "noi": "Sân Trung tâm hành chính xã, Làng du lịch Cộng đồng Quỳnh Sơn và các cung đường qua các điểm di tích lịch sử cách mạng",
+   "vung": "bac",
+   "loai": "road",
+   "km": [],
+   "gia": null,
+   "anh": "https://rjp-v2-prod.s3.ap-southeast-1.amazonaws.com/users/images/1_36a26349f350947dc9eb80b3e0a5e9ef76b4f2f5f3dce9f32542617e24144eb4.jpg",
+   "link": [
+    {
+     "nguon": "5BIB",
+     "url": "https://5bib.com/giai-chay/201"
+    }
+   ],
+   "id": "2027-02-21_bac-son-marathon-na-nhem-festival"
+  },
+  {
+   "ten": "MĂNG ĐEN LALA TRAIL 2027",
+   "ngay": "2027-03-05",
+   "den": "2027-03-07",
+   "noi": "Măng Đen, Kon Tum",
+   "vung": "tay-nguyen",
+   "loai": "trail",
+   "km": [
+    5.0,
+    10.0,
+    25.0,
+    50.0
+   ],
+   "gia": 568000,
+   "anh": "https://pace8.vn/uploads/2026/09/1-mangdenava.png?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/mang-den-lala-trail-2027"
+    },
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/mang-den-lala-trail-2027"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/mang-den-lala-trail-2027"
+    }
+   ],
+   "id": "2027-03-05_mang-den-lala-trail"
+  },
+  {
+   "ten": "Danang International Marathon 2027",
+   "ngay": "2027-03-18",
+   "den": "2027-03-21",
+   "noi": "Công viên Biển Đông – Đường Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",
+   "vung": "trung",
+   "loai": "road",
+   "km": [
+    10.0,
+    21.1,
+    42.2
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/07/1-dim27logo.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/danang-international-marathon-2027"
+    }
+   ],
+   "id": "2027-03-18_danang-international-marathon"
+  },
+  {
+   "ten": "Dalat Ultra Trail 2027",
+   "ngay": "2027-03-19",
+   "den": "2027-03-21",
+   "noi": "Thung Lũng Tình Yêu",
+   "vung": "tay-nguyen",
+   "loai": "trail",
+   "km": [
+    5.0,
+    15.0,
+    21.1,
+    50.0,
+    75.0,
+    100.0,
+    110.0,
+    160.0
+   ],
+   "gia": 760000,
+   "anh": "https://pace8.vn/uploads/2026/10/1-dalatlg.png?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/dalat-ultra-trail-2027"
+    },
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/dalat-ultra-trail-2027"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/dalat-ultra-trail-2027"
+    }
+   ],
+   "id": "2027-03-19_dalat-ultra-trail"
+  },
+  {
+   "ten": "2027 IRONKIDS Viet Nam in HA LONG BAY",
+   "ngay": "2027-03-20",
+   "den": "2027-03-20",
+   "noi": "Hạ Long",
+   "vung": "bac",
+   "loai": "tri",
+   "km": [],
+   "gia": 980000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/2027-ironkids-viet-nam-in-ha-long-bay"
+    }
+   ],
+   "id": "2027-03-20_ironkids-viet-nam-in-ha-long-bay"
+  },
+  {
+   "ten": "2027 SUNRISE SPRINT Viet Nam in HẠ LONG BAY",
+   "ngay": "2027-03-20",
+   "den": "2027-03-20",
+   "noi": "Hạ Long, Việt Nam",
+   "vung": "bac",
+   "loai": "tri",
+   "km": [],
+   "gia": 2980000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/2027-sunrise-sprint-viet-nam-in-ha-long-bay"
+    }
+   ],
+   "id": "2027-03-20_sunrise-sprint-viet-nam-in-ha-long-bay"
+  },
+  {
+   "ten": "Tiền Phong Marathon 2027 - Sải Bước Kinh Bắc",
+   "ngay": "2027-03-21",
+   "den": "2027-03-21",
+   "noi": "Quảng trường 3/2, Phường Bắc Giang",
+   "vung": "bac",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/11/49-41807-a5d7b0f9.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/tien-phong-marathon-2027"
+    }
+   ],
+   "id": "2027-03-21_tien-phong-marathon-sai-buoc-kinh-bac"
+  },
+  {
+   "ten": "Vietnam FesTRIval 2027",
+   "ngay": "2027-03-21",
+   "den": "2027-03-21",
+   "noi": "Bàu Trắng - Hòa Thắng - Lâm Đồng",
+   "vung": "tay-nguyen",
+   "loai": "tri",
+   "km": [],
+   "gia": 2590000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/vietnam-festrival-2027"
+    }
+   ],
+   "id": "2027-03-21_vietnam-festrival"
+  },
+  {
+   "ten": "AQUA WARRIORS HALONG BAY 2027",
+   "ngay": "2027-04-03",
+   "den": "2027-04-04",
+   "noi": "Thành Phố Hạ Long",
+   "vung": "bac",
+   "loai": "khac",
+   "km": [],
+   "gia": 529000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/aqua-warriors-halong-bay-2027"
+    }
+   ],
+   "id": "2027-04-03_aqua-warriors-halong-bay"
+  },
+  {
+   "ten": "Run To Live 2027",
+   "ngay": "2027-04-09",
+   "den": "2027-04-11",
+   "noi": "Công viên bờ sông Sài Gòn",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0,
+    21.1
+   ],
+   "gia": 900000,
+   "anh": "https://pace8.vn/uploads/2026/05/1-rtl27logo.jpg?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/run-to-live-2027"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/run-to-live-2027"
+    }
+   ],
+   "id": "2027-04-09_run-to-live"
+  },
+  {
+   "ten": "UNIQUE 111",
+   "ngay": "2027-04-09",
+   "den": "2027-04-11",
+   "noi": "Cam Ranh, Khánh Hòa, Việt Nam",
+   "vung": "trung",
+   "loai": "tri",
+   "km": [
+    1.5,
+    2.0,
+    3.0,
+    5.0,
+    10.0,
+    20.0,
+    21.1,
+    44.0,
+    88.0
+   ],
+   "gia": 750000,
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/ijB44Lv4.jpg",
+   "link": [
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/unique111-vietnam-sea-sportival-2027"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/unique-111"
+    }
+   ],
+   "id": "2027-04-09_unique-111"
+  },
+  {
+   "ten": "UNIQUE VIETNAM SEA SPORTIVAL 2027",
+   "ngay": "2027-04-09",
+   "den": "2027-04-11",
+   "noi": "Cam Ranh, Khánh Hòa, Việt Nam",
+   "vung": "trung",
+   "loai": "road",
+   "km": [
+    3.0,
+    5.0,
+    10.0,
+    21.1
+   ],
+   "gia": 300000,
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/KZZmubKZ.jpg",
+   "link": [
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/unique-vietnam-sea-sportival-2027"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/unique-vietnam-sea-sportival-2027"
+    }
+   ],
+   "id": "2027-04-09_unique-vietnam-sea-sportival"
+  },
+  {
+   "ten": "2027 IRONKIDS Viet Nam in Da Nang",
+   "ngay": "2027-05-08",
+   "den": "2027-05-08",
+   "noi": "Đà Nẵng, Việt Nam",
+   "vung": "trung",
+   "loai": "tri",
+   "km": [],
+   "gia": 980000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/2027-ironkids-viet-nam-in-da-nang"
+    }
+   ],
+   "id": "2027-05-08_ironkids-viet-nam-in-da-nang"
+  },
+  {
+   "ten": "2027 SUNRISE SPRINT Viet Nam in Da Nang",
+   "ngay": "2027-05-08",
+   "den": "2027-05-08",
+   "noi": "Đà Nẵng, Việt Nam",
+   "vung": "trung",
+   "loai": "tri",
+   "km": [],
+   "gia": 2980000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/2027-sunrise-sprint-viet-nam-in-da-nang"
+    }
+   ],
+   "id": "2027-05-08_sunrise-sprint-viet-nam-in-da-nang"
+  },
+  {
+   "ten": "Giải chạy Hải Phòng - Dấu chân miền đất Cảng 2027",
+   "ngay": "2027-05-16",
+   "den": "2027-05-16",
+   "noi": "Hải phòng",
+   "vung": "bac",
+   "loai": "road",
+   "km": [],
+   "gia": 99000,
+   "anh": "",
+   "link": [
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027"
+    }
+   ],
+   "id": "2027-05-16_giai-chay-hai-phong-dau-chan-mien-dat-cang"
+  }
+ ]
+}
