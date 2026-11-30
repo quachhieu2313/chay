@@ -78,7 +78,7 @@ details.them summary{cursor:pointer;font-weight:600}
   <p class="src" id="src">Đang tải…</p>
   <div class="tabs" role="tablist">
     <button type="button" role="tab" data-tab="uu-dai" aria-selected="true">Đang có <span class="n" id="n-ud"></span></button>
-    <button type="button" role="tab" data-tab="san-pham" aria-selected="false">Hời dưới 10k <span class="n" id="n-sp"></span></button>
+    <button type="button" role="tab" data-tab="san-pham" aria-selected="false">Sản phẩm hời <span class="n" id="n-sp"></span></button>
     <button type="button" role="tab" data-tab="cua-toi" aria-selected="false">Đã lưu <span class="n" id="n-me"></span></button>
     <button type="button" role="tab" data-tab="danh-ba" aria-selected="false">Danh bạ cửa hàng</button>
   </div>
@@ -138,7 +138,7 @@ function locDs(ds){
   const L=S.loc,q=khongDau(L.q).trim();
   return ds.filter(g=>{
     const n=g.nhan||[];
-    if(!L.nhan&&!n.some(x=>x!=='giam-gia'))return false;        /* mặc định: bỏ tin chỉ giảm giá */
+    if(!L.nhan&&!g.chinhThuc&&!n.some(x=>x!=='giam-gia'))return false;  /* mặc định: bỏ tin báo chỉ giảm giá; trang chính thức thì luôn hiện */
     if(L.nhan&&L.nhan!=='tat'&&!n.includes(L.nhan))return false;
     if(L.nhom&&g.nhom!==L.nhom)return false;
     if(L.cua&&!(g.cua||[]).includes(L.cua))return false;
@@ -150,7 +150,7 @@ function vLoc(all){
   const cua=[...new Set(all.flatMap(g=>g.cua||[]))].sort((a,b)=>a.localeCompare(b,'vi'));
   return `<div class="loc">
     <input class="q" type="search" data-l="q" placeholder="Tìm quà, cửa hàng" value="${esc(L.q||'')}" aria-label="Tìm">
-    <select data-l="nhan" aria-label="Loại ưu đãi">${o('','Quà, miễn phí, dưới 10k',!L.nhan)}${['mien-phi','tang','duoi-10k'].map(k=>o(k,'Chỉ: '+NHAN[k],L.nhan===k)).join('')}${o('tat','Mọi ưu đãi, cả giảm giá',L.nhan==='tat')}</select>
+    <select data-l="nhan" aria-label="Loại ưu đãi">${o('','Quà, miễn phí, dưới 10k + trang chính thức',!L.nhan)}${['mien-phi','tang','duoi-10k'].map(k=>o(k,'Chỉ: '+NHAN[k],L.nhan===k)).join('')}${o('tat','Mọi ưu đãi, cả giảm giá',L.nhan==='tat')}</select>
     <select data-l="nhom" aria-label="Nhóm cửa hàng">${o('','Mọi loại cửa hàng',!L.nhom)}${Object.entries(DATA.nhom||{}).map(([k,t])=>o(k,t,L.nhom===k)).join('')}</select>
     <select data-l="cua" aria-label="Cửa hàng">${o('','Mọi cửa hàng',!L.cua)}${cua.map(c=>o(c,c,L.cua===c)).join('')}</select>
   </div>`;
@@ -185,7 +185,7 @@ const xep=(a,b)=>(a.den||'9999')<(b.den||'9999')?-1:(a.den||'9999')>(b.den||'999
 function vUuDai(){
   if(!DATA.uuDai.length&&!DATA.capNhat)return '<p class="trong">Chưa có dữ liệu. Kiểm tra lại sau khi bản quét đầu tiên chạy xong.</p>';
   const all=tatCa().filter(g=>!g.tuGhi&&!g.cu&&conHan(g)),ds=locDs(all);
-  const an=!S.loc.nhan?all.filter(g=>!(g.nhan||[]).some(x=>x!=='giam-gia')).length:0;
+  const an=!S.loc.nhan?all.filter(g=>!g.chinhThuc&&!(g.nhan||[]).some(x=>x!=='giam-gia')).length:0;
   let h=vLoc(all)+`<p class="dem">${ds.length} chương trình${an?` · đang ẩn ${an} tin chỉ giảm giá (chọn "Mọi ưu đãi" để xem)`:''}</p>`;
   const nhom=[['Đang diễn ra, có hạn rõ',ds.filter(g=>g.den&&(!g.tu||g.tu<=TODAY)).sort(xep),'Xếp theo ngày hết hạn, gần nhất lên trước.'],
     ['Sắp bắt đầu',ds.filter(g=>g.tu&&g.tu>TODAY).sort((a,b)=>a.tu<b.tu?-1:1),''],
@@ -195,13 +195,16 @@ function vUuDai(){
 }
 function vSanPham(){
   const ds=DATA.sanPham||[];
-  if(!ds.length)return '<p class="trong">Hôm nay chưa thấy sản phẩm khuyến mãi dưới 10.000đ (hoặc lần quét gần nhất lỗi).</p>';
-  return `<p class="dem">Hàng flash sale giá dưới 10.000đ trên trang khuyến mãi Bách hóa Xanh, lấy lúc quét buổi sáng. Giá theo khu vực mặc định của trang, có thể khác cửa hàng gần bạn; hết suất là hết giá.</p><div class="sp">`+
-    ds.map(p=>{const het=/còn 0 /i.test(p.ghi||'');return `<article class="${het?'het':''}">${safeUrl(p.anh)?`<img src="${esc(safeUrl(p.anh))}" alt="" loading="lazy">`:''}
-      <h3>${esc(p.ten)}</h3><span class="nho">${esc(p.donVi||'')}${p.giam?' · '+esc(p.giam):''}</span>
+  if(!ds.length)return '<p class="trong">Hôm nay chưa thấy sản phẩm hời (hoặc lần quét gần nhất lỗi).</p>';
+  const o=p=>{const het=/còn 0 /i.test(p.ghi||'');return `<article class="${het?'het':''}">${safeUrl(p.anh)?`<img src="${esc(safeUrl(p.anh))}" alt="" loading="lazy">`:''}
+      <h3>${esc(p.ten)}</h3><span class="nho">${esc(p.cua)}${p.donVi?' · '+esc(p.donVi):''}${p.giam?' · '+esc(p.giam):''}</span>
       <div class="gia">${tien(p.gia)}${p.giaGoc?`<s>${tien(p.giaGoc)}</s>`:''}</div>
       <span class="nho">${het?'Đã hết suất · ':''}${esc(p.ghi||'')}</span>
-      ${safeUrl(p.url)?`<a class="btn" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.cua)} ↗</a>`:''}</article>`}).join('')+'</div>';
+      ${safeUrl(p.url)?`<a class="btn" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.cua)} ↗</a>`:''}</article>`};
+  const re=ds.filter(p=>p.gia<10000).sort((a,b)=>a.gia-b.gia),tg=ds.filter(p=>p.gia>=10000&&p.tang);
+  return `<p class="dem">Lấy từ trang khuyến mãi Bách hóa Xanh, 7-Eleven, Kingfoodmart lúc quét buổi sáng. Giá theo khu vực mặc định của trang, có thể khác cửa hàng gần bạn; hết suất là hết giá.</p>`+
+    (re.length?`<h2 class="muc">Dưới 10.000đ</h2><div class="sp">${re.map(o).join('')}</div>`:'')+
+    (tg.length?`<h2 class="muc">Mua là được tặng</h2><div class="sp">${tg.map(o).join('')}</div>`:'');
 }
 function vCuaToi(){
   const ds=tatCa().filter(g=>tt(g.id)||g.tuGhi);
@@ -231,7 +234,7 @@ function render(){
   const fa=document.activeElement,fl=fa&&fa.dataset&&fa.dataset.l,pos=fl&&fa.selectionStart;
   $('#src').innerHTML=vSrc();
   const all=tatCa();
-  $('#n-ud').textContent=all.filter(g=>!g.tuGhi&&!g.cu&&conHan(g)&&(g.nhan||[]).some(x=>x!=='giam-gia')).length;
+  $('#n-ud').textContent=all.filter(g=>!g.tuGhi&&!g.cu&&conHan(g)&&(g.chinhThuc||(g.nhan||[]).some(x=>x!=='giam-gia'))).length;
   $('#n-sp').textContent=(DATA.sanPham||[]).length;
   $('#n-me').textContent=all.filter(g=>(tt(g.id)==='luu'||g.tuGhi&&tt(g.id)!=='bao')&&conHan(g)).length;
   document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===TAB)));

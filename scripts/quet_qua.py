@@ -59,21 +59,21 @@ def sach(s):
 NHOM = {'sieu-thi': 'Siêu thị', 'tien-loi': 'Cửa hàng tiện lợi', 'thuoc': 'Nhà thuốc & mỹ phẩm', 'mall': 'Trung tâm thương mại',
         'an-uong': 'Cà phê & đồ ăn', 'dien-may': 'Điện máy & điện thoại', 'rap': 'Rạp phim', 'online': 'Mua online & giao hàng'}
 CUA_HANG = [
-    ('Bách hóa Xanh', 'sieu-thi', 'https://www.bachhoaxanh.com/', r'bach hoa xanh|\bbhx\b'),
+    ('Bách hóa Xanh', 'sieu-thi', 'https://www.bachhoaxanh.com/khuyen-mai', r'bach hoa xanh|\bbhx\b'),
     ('WinMart', 'sieu-thi', 'https://winmart.vn/', r'winmart|wincommerce'),
     ('Co.opmart', 'sieu-thi', 'https://co-opmart.com.vn/tin-khuyen-mai', r'co\.? ?op ?(mart|xtra|food)|saigon co\.? ?op'),
-    ('Kingfoodmart', 'sieu-thi', 'https://kingfoodmart.com/', r'kingfood'),
+    ('Kingfoodmart', 'sieu-thi', 'https://kingfoodmart.com/kingfoodmart/campaigns/khuyen-mai-gia-tot', r'kingfood'),
     ('Lotte Mart', 'sieu-thi', 'https://www.lottemart.vn/', r'lotte ?mart'),
     ('AEON', 'sieu-thi', 'https://www.aeon.com.vn/', r'\baeon\b(?! ?mall)'),
     ('GO! / Big C', 'sieu-thi', 'https://sieuthi-go.vn/', r'\bbig ?c\b|sieu thi go\b|\bgo! '),
     ('MM Mega Market', 'sieu-thi', 'https://mmvietnam.com/', r'mm mega|mega market'),
     ('Emart', 'sieu-thi', '', r'\be-?mart\b'),
     ('Satrafoods', 'sieu-thi', 'https://satrafoods.com.vn/', r'satra'),
-    ('Circle K', 'tien-loi', 'https://www.circlek.com.vn/vi/', r'circle ?k\b'),
-    ('FamilyMart', 'tien-loi', 'https://famima.vn/', r'family ?mart'),
+    ('Circle K', 'tien-loi', 'https://www.circlek.com.vn/vi/uu-dai-dac-biet/', r'circle ?k\b'),
+    ('FamilyMart', 'tien-loi', 'https://famima.vn/special', r'family ?mart'),
     ('7-Eleven', 'tien-loi', 'https://7-eleven.vn/', r'7-? ?eleven'),
-    ('GS25', 'tien-loi', 'https://gs25.com.vn/vi', r'\bgs25\b'),
-    ('Ministop', 'tien-loi', 'https://ministop.vn/', r'ministop'),
+    ('GS25', 'tien-loi', 'https://gs25.com.vn/vi/tin-tuc', r'\bgs25\b'),
+    ('Ministop', 'tien-loi', 'https://ministop.vn/vi/campaign', r'ministop'),
     ('Long Châu', 'thuoc', 'https://nhathuoclongchau.com.vn/', r'(nha thuoc|fpt) long chau|long chau (tang|mien phi|uu dai|giam)|^long chau'),
     ('An Khang', 'thuoc', 'https://www.nhathuocankhang.com/', r'(nha thuoc|chuoi) an khang|an khang (tang|mien phi|uu dai|giam)'),
     ('Pharmacity', 'thuoc', 'https://www.pharmacity.vn/', r'pharmacity'),
@@ -140,7 +140,7 @@ BO = re.compile(r'bắt giữ|khởi tố|tạm giam|lừa đảo|giả mạo|ch
                 r'người nghèo|từ thiện|bệnh nhân|học bổng|khuyến học|cơ nhỡ|ủng hộ|quyên góp|trao tặng|xe buýt|tài xế|shipper|'
                 r'tuyển dụng|nhân sự|công an|tòa án|\bkiện\b|tranh chấp|đấu giá|thị phần|mở rộng|bắc tiến|hiện diện|đám tang|'
                 r'là gì|khi nào|có sale không|cẩm nang|bí quyết|vì sao|tại sao|bắt trend|chiến dịch nổi bật|đông nghịt|nguồn hàng|'
-                r'sửa chữa|chẩn đoán|trả góp|laptop|điện thoại|smartphone|\bphim\b.*\bra mắt\b|kỷ lục|xếp hạng|giải thưởng|vinh danh')
+                r'sửa chữa|chẩn đoán|trả góp|linh vật|đại hội|laptop|điện thoại|smartphone|\bphim\b.*\bra mắt\b|kỷ lục|xếp hạng|giải thưởng|vinh danh')
 CO_KM = re.compile(r'tặng|miễn phí|0 ?đồng|\b0đ\b|\bfree\b|quà|đồng giá|ưu đãi|khuyến mãi|giảm|\bsale\b|giá sốc|giá hời|\bdeal\b|'
                    r'voucher|khai trương|chỉ từ|chỉ còn|hoàn tiền|dùng thử|lì xì')
 MIEN_PHI = re.compile(r'miễn phí|\b0 ?đồng\b|\b0đ\b|\bfree\b|phát quà|check-?in nhận quà|nhận quà (miễn phí|tại chỗ|ngay)|dùng thử|'
@@ -359,22 +359,7 @@ JS_BHX = r"""()=>[...document.querySelectorAll('.product_price')].map(p=>{
 
 
 def quet_bhx(cuon=30):
-    from playwright.sync_api import sync_playwright
-    with sync_playwright() as p:
-        try:
-            b = p.chromium.launch(headless=True)
-        except Exception:  # máy Windows chưa tải chromium của Playwright: dùng Edge có sẵn
-            b = p.chromium.launch(channel='msedge', headless=True)
-        try:
-            pg = b.new_page(viewport={'width': 1280, 'height': 1600}, locale='vi-VN')
-            pg.goto('https://www.bachhoaxanh.com/khuyen-mai', wait_until='domcontentloaded', timeout=90000)
-            pg.wait_for_selector('.product_price', timeout=60000)
-            for _ in range(cuon):  # danh sách tải thêm khi cuộn
-                pg.mouse.wheel(0, 4000)
-                pg.wait_for_timeout(900)
-            the = pg.evaluate(JS_BHX)
-        finally:
-            b.close()
+    the = _trinh_duyet('https://www.bachhoaxanh.com/khuyen-mai', '.product_price', JS_BHX, cuon)
     ra, da = [], set()
     for x in the:
         if not x['ten'] or not x['url'].startswith('https://www.bachhoaxanh.com/') or x['url'] in da or not x['gia']:
@@ -391,12 +376,208 @@ def quet_bhx(cuon=30):
     return sorted(ra, key=lambda g: g['gia'])
 
 
-SAN_PHAM = [('Bách hóa Xanh', 'https://www.bachhoaxanh.com/khuyen-mai', quet_bhx)]
+# ---------- Bài khuyến mãi trên trang chính thức (GS25, Ministop, 7-Eleven) ----------
+CO_QUA = re.compile(r'tặng|quà|trúng|nhận|miễn phí|\b0đ\b|0 đồng|voucher|quay|rinh|đồng giá|mua \d+ tặng')
+
+
+def _bai_ct(url, bo_tien_to=''):
+    """Trả (tiêu đề, thân bài ~3000 ký tự, từ, đến) của 1 bài khuyến mãi."""
+    t = tai(url)
+    tieu = ''
+    for mau in (r'<h1[^>]*>(.*?)</h1>', r'<meta property="og:title" content="([^"]+)"', r'<title>(.*?)</title>'):
+        m = re.search(mau, t, re.S)
+        if m and sach(m.group(1)):
+            tieu = sach(m.group(1))
+            break
+    if bo_tien_to:
+        tieu = re.sub(r'^\s*(' + bo_tien_to + r')\s*[-|–:]\s*|\s*[-|–]\s*(' + bo_tien_to + r')\s*$', '', tieu, flags=re.I)
+    chu = sach(re.sub(r'<script.*?</script>|<style.*?</style>|<header.*?</header>|<nav.*?</nav>', ' ', t, flags=re.S))
+    i = chu.rfind(tieu[:40]) if tieu else -1
+    than = (chu[i + len(tieu):] if i >= 0 else chu)[:3000]
+    tu, den = khoang_ngay(bo_dau(than))
+    if not (tu or den):  # "Khuyến mãi tháng 11/2026" (nội dung là ảnh): cả tháng đó
+        m = re.search(r'thang (\d{1,2})[/.-](\d{4})', bo_dau(tieu))
+        if m and 1 <= int(m.group(1)) <= 12:
+            tu = date(int(m.group(2)), int(m.group(1)), 1)
+            den = (tu.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
+    return tieu, than, tu, den
+
+
+def _dep(tieu):
+    """Bỏ emoji đầu/cuối; tiêu đề viết HOA toàn bộ thì đổi về chữ thường (giữ chữ đầu)."""
+    tieu = re.sub(r'^[^\wÀ-ỹ"“]+|[^\wÀ-ỹ!?)"”]+$', '', tieu).strip()
+    if tieu and tieu.isupper():
+        tieu = tieu[0] + tieu[1:].lower()
+        for ten in ('Ministop', 'GS25', 'Circle K', '7-Eleven', 'iPhone', 'Kingfoodmart', 'Co.opmart', 'Việt Nam', 'TP.HCM'):
+            tieu = re.sub(re.escape(ten), ten, tieu, flags=re.I)
+    return tieu
+
+
+def _cac_bai(cua, ds_url, bo_tien_to='', dang_hien=False, toi_da=15):
+    """dang_hien=True: link lấy từ banner đang chạy trên trang chủ -> bài không ghi ngày vẫn lấy nếu có quà."""
+    ra = []
+    for url in list(dict.fromkeys(ds_url))[:toi_da]:
+        time.sleep(1)
+        try:
+            tieu, than, tu, den = _bai_ct(url, bo_tien_to)
+        except RuntimeError as e:
+            print(f'  [{cua}] {e}', file=sys.stderr)
+            continue
+        if not tieu:
+            continue
+        if tu or den:
+            if (den or tu) < HOM_NAY:
+                continue
+        elif not (dang_hien and CO_QUA.search(thuong(tieu + ' ' + than[:400]))):
+            continue  # không rõ ngày: không biết còn chạy không, bỏ
+        g = _muc(cua, url, _dep(tieu), [cua], HOM_NAY, than[:1500], tu, den, True)
+        g['tom'] = than[:220].strip()
+        ra.append(g)
+    return ra
+
+
+def quet_gs25():
+    s = tai('https://gs25.com.vn/vi/tin-tuc')
+    url = [u if u.startswith('http') else 'https://gs25.com.vn' + u
+           for u in re.findall(r'href="((?:https://gs25\.com\.vn)?/vi/tin-tuc/[^"#?]+)"', s)]
+    return _cac_bai('GS25', [u for u in url if 'danh-sach' not in u], 'GS25 Vietnam')
+
+
+MS_BO = {'all-product', 'best-seller', 'campaign', 'corporate', 'ministopfan', 'ms', 'new-product', 'store', 'contact', 'service'}
+
+
+def quet_ministop():
+    url = []
+    for trang in ('https://ministop.vn/vi', 'https://ministop.vn/vi/campaign'):
+        s = tai(trang)
+        url += ['https://ministop.vn/vi/' + x for x in re.findall(r'href="/vi/([a-z0-9-]+)"', s) if x not in MS_BO]
+        time.sleep(1)
+    return _cac_bai('Ministop', url, 'Ministop', dang_hien=True, toi_da=25)
+
+
+def _json_7e():
+    s = tai('https://7-eleven.vn/')
+    return s.replace('\\"', '"')
+
+
+def quet_7eleven():
+    s = _json_7e()
+    # banner đang chạy trên trang chủ -> trang thông tin chương trình
+    url = list(dict.fromkeys(re.findall(r'"link":"(https://7-eleven\.vn/thong-tin/[^"]+)"', s)))
+    ra = _cac_bai('7-Eleven', url, '7-Eleven', dang_hien=True)
+    # banner trỏ tới danh mục sản phẩm của 1 chương trình (vd uong-tra-ito-en-trung-qua-nghi-duong-15-trieu)
+    for u in dict.fromkeys(re.findall(r'"link":"(https://7-eleven\.vn/danh-muc/[^"]+)"', s)):
+        ten = u.rsplit('/', 1)[-1].replace('-', ' ')
+        if re.search(r'\b(trung|qua|tang|nhan|quay|mien phi)\b', ten):
+            try:
+                tieu, than, tu, den = _bai_ct(u, '7-Eleven')
+            except RuntimeError:
+                tieu, than, tu, den = '', '', None, None
+            tieu = '' if 'Chuỗi cửa hàng' in tieu else tieu
+            ra.append(_muc('7-Eleven', u, _dep(tieu) or ten.capitalize(), ['7-Eleven'], HOM_NAY, '', tu, den, True))
+    return ra
+
+
+def sp_7eleven():
+    s = _json_7e()
+    ra, da = [], set()
+    for m in re.finditer(r'\{"id":(\d+),"name":"((?:[^"\\]|\\.)+)","price":(\d+),"have_inventory":(true|false),"image_url":"([^"]*)",'
+                         r'"product_type":"\w+","promotion_price":(\d+),"origin_price":(\d+)', s):
+        pid, ten, gia, con, anh, km, goc = m.groups()
+        try:
+            ten = json.loads('"' + ten + '"')
+        except ValueError:
+            pass
+        gia_ban = int(km) or int(gia)
+        tang = 'tặng' in ten.lower()
+        if pid in da or (gia_ban >= 10000 and not tang) or con != 'true':
+            continue
+        da.add(pid)
+        goc = int(goc) if int(goc) > gia_ban else None
+        ra.append({'id': '7e_' + pid, 'ten': ten, 'cua': '7-Eleven', 'donVi': '', 'gia': gia_ban, 'giaGoc': goc,
+                   'giam': f'-{round((1 - gia_ban / goc) * 100)}%' if goc else '', 'ghi': 'Đặt qua app/web 7-Eleven hoặc mua tại cửa hàng',
+                   'tang': tang, 'url': 'https://7-eleven.vn/', 'anh': anh})
+    return ra
+
+
+def _trinh_duyet(url, cho, js, cuon=20):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        try:
+            b = p.chromium.launch(headless=True)
+        except Exception:  # máy Windows chưa tải chromium của Playwright: dùng Edge có sẵn
+            b = p.chromium.launch(channel='msedge', headless=True)
+        try:
+            pg = b.new_page(viewport={'width': 1280, 'height': 1600}, locale='vi-VN')
+            pg.goto(url, wait_until='domcontentloaded', timeout=90000)
+            pg.wait_for_selector(cho, timeout=60000)
+            for _ in range(cuon):  # danh sách tải thêm khi cuộn
+                pg.mouse.wheel(0, 4000)
+                pg.wait_for_timeout(900)
+            return pg.evaluate(js)
+        finally:
+            b.close()
+
+
+# ---------- Kingfoodmart (Playwright) ----------
+KF_TRANG = 'https://kingfoodmart.com/kingfoodmart/campaigns/khuyen-mai-gia-tot'
+JS_KF = r"""()=>[...document.querySelectorAll('a[data-product-id]')].map(a=>{
+  const i=a.querySelector('img'),p=a.querySelector('p[title]');
+  return {ten:p?p.title:(i?i.alt:''),url:a.href,anh:i?i.src:'',
+          ts:[...a.querySelectorAll('div,span,p')].filter(e=>!e.childElementCount).map(e=>e.textContent.trim()).filter(Boolean)}})"""
+
+
+def sp_kingfood():
+    ra, da = [], set()
+    for x in _trinh_duyet(KF_TRANG, 'a[data-product-id]', JS_KF):
+        so = [t for t in x['ts'] if re.fullmatch(r'[\d.]+(\s*đ)?', t)]
+        if not x['ten'] or not so or x['url'] in da:
+            continue
+        da.add(x['url'])
+        gia = int(re.sub(r'\D', '', so[0]))
+        goc = int(re.sub(r'\D', '', so[1])) if len(so) > 1 else None
+        tang = any('tặng' in t.lower() for t in x['ts'])
+        if not gia or (gia >= 10000 and not tang):
+            continue
+        ra.append({'id': 'kf_' + x['url'].rstrip('/').rsplit('-', 1)[-1], 'ten': x['ten'], 'cua': 'Kingfoodmart', 'donVi': '',
+                   'gia': gia, 'giaGoc': goc if goc and goc > gia else None,
+                   'giam': next((t for t in x['ts'] if re.fullmatch(r'-\d+%', t)), ''),
+                   'ghi': next((re.split(r'\.\s*Quà tặng có hạn', t)[0] for t in x['ts'] if 'tặng' in t.lower()), '')
+                   or next((t for t in x['ts'] if t.startswith('Tiết kiệm')), ''), 'tang': tang, 'url': x['url'], 'anh': x['anh']})
+    return ra
+
+
+def quet_kingfood():
+    """Chương trình đang chạy trên trang chủ Kingfoodmart (báo ít đưa tin Kingfood)."""
+    s = tai('https://kingfoodmart.com/')
+    ra = []
+    for slug in dict.fromkeys(re.findall(r'href="/kingfoodmart/campaigns/([a-z0-9-]+)"', s)):
+        u = 'https://kingfoodmart.com/kingfoodmart/campaigns/' + slug
+        time.sleep(1)
+        try:
+            t = tai(u)
+        except RuntimeError:
+            continue
+        m = re.search(r'"title":"([^"]+)"', t)
+        ten = json.loads('"' + m.group(1) + '"') if m else slug.replace('-', ' ').capitalize()
+        if not CO_KM.search(thuong(ten)):
+            continue  # 'Món ngon mỗi ngày', 'Đặt trước online': không phải khuyến mãi
+        ra.append(_muc('Kingfoodmart', u, 'Kingfoodmart: ' + ten, ['Kingfoodmart'], HOM_NAY, '', None, None, True))
+    return ra
+
+
+SAN_PHAM = [('Bách hóa Xanh', 'https://www.bachhoaxanh.com/khuyen-mai', quet_bhx),
+            ('7-Eleven', 'https://7-eleven.vn/', sp_7eleven),
+            ('Kingfoodmart', KF_TRANG, sp_kingfood)]
 
 
 NGUON = [('Báo chí (Google News)', 'https://news.google.com/', quet_tin),
          ('Co.opmart', 'https://co-opmart.com.vn/tin-khuyen-mai', quet_coopmart),
-         ('Circle K', 'https://www.circlek.com.vn/vi/specials-offers/', quet_circlek)]
+         ('Circle K', 'https://www.circlek.com.vn/vi/specials-offers/', quet_circlek),
+         ('GS25', 'https://gs25.com.vn/vi/tin-tuc', quet_gs25),
+         ('Ministop', 'https://ministop.vn/vi/campaign', quet_ministop),
+         ('7-Eleven', 'https://7-eleven.vn/', quet_7eleven),
+         ('Kingfoodmart', 'https://kingfoodmart.com/', quet_kingfood)]
 
 
 # ---------- Gộp tin trùng (nhiều báo đưa cùng 1 chương trình) ----------
