@@ -34,6 +34,17 @@ h1{font-size:clamp(38px,6.5vw,52px);line-height:1.05;margin:0 0 6px}
 .chips button{min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chips button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.lnh-t{font-weight:600;font-size:14px;margin:0 0 8px}
+.lnh{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px;scroll-margin-top:12px}
+.lnh button{min-height:40px;padding:0 12px;border-radius:20px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.lnh button small{font-weight:500;color:var(--mut);margin-left:2px}
+.lnh button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lnh button[aria-pressed=true] small{color:inherit;opacity:.75}
+.lnh button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.gnh{margin:0 0 30px}
+.gnh h3{font-size:18px;margin:0 0 4px}
+.gnh h3 span{font-size:13px;font-weight:500;color:var(--mut);margin-left:6px}
+.gnh .sub{margin:0 0 12px}
 .ph{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:18px}
 .kick{margin:0 0 4px;color:var(--mut);font-size:15px;font-weight:500}
 h2{font-size:clamp(32px,5vw,44px);line-height:1.05;margin:0}
@@ -161,7 +172,7 @@ svg .ws{stroke:var(--z2);stroke-width:2;fill:none;opacity:.55}
 <script>
 {
 const K='bai-tap-bo-tro-v1';
-const {F,E,LV,SES,chiTiet,chiTietThem,nhomBuoi}=window.BaiTap;
+const {F,E,LV,SES,NHOM,chiTiet,chiTietThem,nhomBuoi}=window.BaiTap;
 const TABS=[['ses','Buổi mẫu'],['warm','Khởi động'],['drill','Kỹ thuật chạy'],['bw','Sức mạnh không tạ'],['wt','Tạ'],['core','Core'],['mob','Giãn cơ'],['hip','Mở khớp háng'],['pil','Pilates'],['swim','Bơi'],['van','Văn phòng'],['plyo','Bật nhảy']];
 const INTRO={warm:'Trước mọi buổi chạy, 12–15 phút. Động tác nhẹ, biên độ tăng dần, không giữ lâu như giãn cơ. Buổi mẫu "Khởi động trước chạy" xếp sẵn thứ tự.',drill:'Làm sau 5 phút đi bộ hoặc chạy chậm, trước buổi chạy nhẹ. Không làm trước buổi chạy dài khi chân đang mỏi.',bw:'Nền tảng cho những tuần đầu chạy lại. Khi làm đủ số lần mà vẫn dễ thì chuyển sang bản có tạ.',wt:'Chọn tạ sao cho hết hiệp vẫn còn làm được thêm 2–3 lần. Ghi mức tạ vào ô trên thẻ để lần sau nhớ.',core:'10–15 phút, 2–3 lần mỗi tuần. Giữ đúng tư thế quan trọng hơn giữ lâu.',mob:'Sau buổi chạy hoặc buổi tối. Giữ mỗi tư thế 30 giây, thở đều, không ép tới đau.',hip:'Giữ khớp háng linh hoạt theo mọi hướng: xoay trong, xoay ngoài, mở ngang. Người chạy chủ yếu dùng hông theo một hướng nên các hướng khác dễ cứng, kéo căng hông ngoài. Làm 3–4 lần mỗi tuần, chậm, không ép tới đau.',pil:'Pilates trên thảm: chậm, có kiểm soát, đi cùng nhịp thở. Bụng dưới hóp nhẹ suốt bài, cột sống giữ đường cong tự nhiên. Mỗi bài ghi nhóm cơ chính (ô đậm) và nhóm phụ. Mỗi mức có 2 buổi xen kẽ: A cho bụng và lưng, B cho hông, mông và xoay thân, để cùng một nhóm cơ không bị tập 2 ngày liền. Người mới bắt đầu từ Pilates cơ bản A và B. Đang mang thai, mới sinh, hoặc có thoát vị đĩa đệm, loãng xương thì hỏi bác sĩ trước và bỏ các bài cuộn người. Nữ nên tập thêm buổi mẫu Bổ trợ cho nữ (sàn chậu, bụng sâu, mông).',swim:'Bài kỹ thuật cho bơi sải, cùng bài chạy dưới nước. Với người chạy, bơi là buổi tập tim phổi mà chân được nghỉ. Hạn chế đạp chân ếch mạnh nếu gối hay đau, vì động tác xoắn gối.',van:'Bài đứng, nhẹ, làm ngay trong văn phòng mà không đổ mồ hôi; hợp nhất là sau bữa trưa. Đi bộ 10 phút sau ăn là phần có tác dụng nhất. Mỡ bụng không giảm tại chỗ bằng bài bụng: nó giảm nhờ tổng vận động cả tuần, ăn uống và ngủ đủ. Buổi sáng chọn buổi mẫu Sau bữa trưa ở văn phòng.',plyo:'Bài bật nhảy tập sức bật và phản ứng nhanh của gân, cơ. Tải lên gân và gối cao hơn bài thường: chỉ làm khi đã chạy đều ít nhất 4 tuần không đau, 1–2 lần mỗi tuần, ít lần mà chất lượng. Đau mặt ngoài gối, gân gót hay ống chân thì dừng nhóm này.'};
 
@@ -174,7 +185,7 @@ Object.keys(S.done).forEach(d=>{if(d!==TODAY)delete S.done[d]});
 const DN=()=>S.done[TODAY]||(S.done[TODAY]={});
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}if(SYNC)SYNC.changed()};
 /* Đồng bộ đánh dấu và mức tạ giữa các máy khi đăng nhập Google (dong-bo.js). Tab đang xem và nút tắt hình chỉ áp dụng cho từng máy. */
-const SYNC=window.DongBo?DongBo.start({key:'bo-tro',btn:document.getElementById('sync'),get:()=>S,local:['anim','view','ses'],
+const SYNC=window.DongBo?DongBo.start({key:'bo-tro',btn:document.getElementById('sync'),get:()=>S,local:['anim','view','ses','pilNhom'],
   apply:d=>{const keep={anim:S.anim,view:S.view,ses:S.ses};S={...d};Object.keys(keep).forEach(k=>{if(keep[k]!==undefined)S[k]=keep[k]});S.done=S.done||{};S.kg=S.kg||{};Object.keys(S.done).forEach(x=>{if(x!==TODAY)delete S.done[x]});save();render();}}):null;
 let view=TABS.some(t=>t[0]===S.view)?S.view:'ses',ses=SES.some(x=>x.id===S.ses)?S.ses:'kt';
 {const h=location.hash.slice(1);if(TABS.some(t=>t[0]===h))view=h;else if(SES.some(x=>x.id===h)){view='ses';ses=h;}}
@@ -211,6 +222,7 @@ function render(){
       +(x.mini?`<div class="minis">${x.mini.map(k=>miniCard(k,x.id)).join('')}</div>`:'')
       +`<div class="grid">${x.ex.map(k=>exCard(k,x.id)).join('')}</div>`;
   }else{
+    if(view==='pil'){document.getElementById('panel').innerHTML=pilPanel();prog();return;}
     const ks=Object.keys(E).filter(k=>E[k].cat===view),t=TABS.find(z=>z[0]===view)[1];
     const mi=ks.filter(k=>E[k].mini),ex=ks.filter(k=>!E[k].mini);
     h=`<div class="ph"><div><p class="kick">${ex.length} bài</p><h2>${t}</h2><p class="sub">${INTRO[view]}</p></div></div>`
@@ -219,6 +231,30 @@ function render(){
   }
   document.getElementById('panel').innerHTML=h;
   prog();
+}
+/* Tab Pilates: lọc theo nhóm cơ. Gồm bài Pilates và các bài khác có trong buổi Pilates mẫu (chim-chó, bọ chết, đá chân...). */
+let PN=S.pilNhom||'';
+function pilPanel(){
+  const dung=new Set(SES.filter(x=>/^pil\d/.test(x.id)).flatMap(x=>x.ex));
+  const ks=Object.keys(E).filter(k=>!E[k].mini&&E[k].nhom&&(E[k].cat==='pil'||dung.has(k)));
+  const mi=Object.keys(E).filter(k=>E[k].cat==='pil'&&E[k].mini);
+  const ds=Object.keys(NHOM).filter(g=>ks.some(k=>E[k].nhom.includes(g)));
+  if(PN&&!ds.includes(PN))PN='';
+  const dem=g=>ks.filter(k=>E[k].nhom.includes(g)).length;
+  let h=`<div class="ph"><div><p class="kick">${ks.length} bài</p><h2>Pilates</h2><p class="sub">${INTRO.pil}</p></div></div>`
+    +`<p class="lnh-t">Chọn nhóm cơ muốn tập</p><div class="lnh" role="group" aria-label="Lọc theo nhóm cơ"><button data-g="" aria-pressed="${!PN}">Tất cả</button>${ds.map(g=>`<button data-g="${g}" aria-pressed="${PN===g}" title="${esc(NHOM[g][1])}">${NHOM[g][0]} <small>${dem(g)}</small></button>`).join('')}</div>`;
+  if(!PN){
+    h+=(mi.length?`<div class="minis">${mi.map(k=>miniCard(k)).join('')}</div>`:'');
+    for(const g of ds){const ms=ks.filter(k=>E[k].nhom[0]===g);if(!ms.length)continue;
+      h+=`<section class="gnh"><h3>${NHOM[g][0]} <span>${ms.length} bài</span></h3><p class="sub">${NHOM[g][1]}</p><div class="grid">${ms.map(k=>exCard(k)).join('')}</div></section>`}
+    h+=`<p class="hint">Mỗi bài xếp vào nhóm cơ chính đầu tiên của nó. Bấm một nhóm ở trên để xem mọi bài tác động vào nhóm đó.</p>`;
+  }else{
+    const chinh=ks.filter(k=>E[k].nhom.includes(PN)),phu=ks.filter(k=>!E[k].nhom.includes(PN)&&E[k].phu.includes(PN));
+    h+=`<section class="gnh"><h3>${NHOM[PN][0]}: nhóm chính <span>${chinh.length} bài</span></h3><p class="sub">${NHOM[PN][1]}</p><div class="grid">${chinh.map(k=>exCard(k)).join('')}</div></section>`;
+    if(phu.length)h+=`<section class="gnh"><h3>Có dùng ${NHOM[PN][0].toLowerCase()} làm nhóm phụ <span>${phu.length} bài</span></h3><p class="sub">Tác động nhẹ hơn. Hợp để thêm vào khi nhóm này còn mỏi, hoặc để khởi động.</p><div class="grid">${phu.map(k=>exCard(k)).join('')}</div></section>`;
+    if(PN!=='gian'&&PN!=='sau')h+=`<p class="hint">Tự ghép buổi: chọn 2–3 bài nhóm chính, xen với bài nhóm khác, đừng để 2 bài cùng nhóm đứng liền nhau. Nhóm này không nên tập 2 ngày liền.</p>`;
+  }
+  return h;
 }
 function go(v,s){view=v;if(s)ses=s;S.view=view;S.ses=ses;save();render();const hh='#'+(view==='ses'?ses:view);if(location.hash!==hh)history.replaceState(null,'',hh);}
 
@@ -252,6 +288,7 @@ document.addEventListener('click',ev=>{
   const t=ev.target;
   if(t.closest('#anim')){S.anim=RM();save();t.closest('#anim').textContent=animLabel();render();return;}
   const tb=t.closest('.tabs button');if(tb){go(tb.dataset.v);return;}
+  const lg=t.closest('.lnh button');if(lg){PN=lg.dataset.g;S.pilNhom=PN;save();render();const p=document.querySelector('.lnh');if(p)p.scrollIntoView({block:'start',behavior:'smooth'});return;}
   const ch=t.closest('.chips button');if(ch){Object.keys(TM).forEach(stopT);go('ses',ch.dataset.s);return;}
   const dot=t.closest('.dot');if(dot){const k=dot.dataset.k,i=+dot.dataset.i;setDot(k,i,!isDone(k,i));return;}
   const tm=t.closest('.tm');if(tm){startT(tm);return;}
