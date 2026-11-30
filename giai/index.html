@@ -27,6 +27,7 @@ button.home[data-st]{border:1px solid var(--line);border-radius:999px;padding:3p
 .tabs{display:flex;gap:6px;margin:0 0 12px;border-bottom:1px solid var(--line)}
 .tabs button{font:600 15px/1 "Be Vietnam Pro",sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:var(--mut);padding:10px 6px;cursor:pointer}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--trk)}
+.tabs .n:empty{display:none}
 .tabs .n{display:inline-block;min-width:20px;padding:1px 6px;margin-left:4px;border-radius:999px;background:var(--pan);font-size:12px}
 .loc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin:0 0 8px}
 .loc input,.loc select,.f input,.f select{width:100%;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
@@ -40,6 +41,8 @@ button.home[data-st]{border:1px solid var(--line);border-radius:999px;padding:3p
 .card h3{font-size:22px}
 .meta{color:var(--mut);font-size:14px;margin:2px 0 6px}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);margin:0 4px 4px 0}
+.tag.moi{background:var(--trk);border-color:var(--trk);color:#fff}
+.moiluc{grid-column:1/-1;font-size:13px;font-weight:600;color:var(--trk);margin:-2px 0 2px}
 .tag.road{color:var(--p2)}.tag.trail{color:var(--p3)}.tag.tri{color:var(--warn)}
 .hd{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
 .btn{font:600 13px/1 "Be Vietnam Pro",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
@@ -65,10 +68,11 @@ details.them summary{cursor:pointer;font-weight:600}
 <main class="in">
   <nav class="top"><a class="home" href="../">← Trang chủ</a><a class="home" href="../tap/">Lịch chạy cá nhân →</a><button class="home" id="sync" type="button" hidden></button></nav>
   <h1>Lịch giải chạy</h1>
-  <p class="lede">Giải chạy sắp diễn ra ở Việt Nam, tự cập nhật mỗi sáng từ các trang bán vé (Pace8, iRace, TikPik, EnjoySport, 5BIB, ActiUp) và giải online (iRace Online, VietRace365, vRace). Đánh dấu giải quan tâm hoặc đã đăng ký, rồi thêm thẳng vào lịch tập.</p>
+  <p class="lede">Giải chạy sắp diễn ra ở Việt Nam, tự cập nhật 4 lần mỗi ngày từ các trang bán vé (Pace8, iRace, TikPik, EnjoySport, 5BIB, ActiUp) và giải online (iRace Online, VietRace365, vRace). Tab Mới nhất báo giải vừa mở bán để kịp giá early bird. Đánh dấu giải quan tâm hoặc đã đăng ký, rồi thêm thẳng vào lịch tập.</p>
   <p class="src" id="src">Đang tải…</p>
   <div class="tabs" role="tablist">
     <button type="button" role="tab" data-tab="tat-ca" aria-selected="true">Sắp diễn ra <span class="n" id="n-all"></span></button>
+    <button type="button" role="tab" data-tab="moi" aria-selected="false">Mới nhất <span class="n" id="n-moi"></span></button>
     <button type="button" role="tab" data-tab="cua-toi" aria-selected="false">Giải của tôi <span class="n" id="n-me"></span></button>
   </div>
   <div id="loc"></div>
@@ -109,6 +113,10 @@ const hien=g=>g.ngay<TODAY&&g.den>=TODAY?TODAY:g.ngay;
 const fmtKm=k=>(Math.round(k*10)/10).toLocaleString('vi-VN');
 const fmtTien=v=>v?Number(v).toLocaleString('vi-VN')+'đ':'';
 const trong=()=>({danh:{},tu:[],loc:{}});
+/* lanDau: lúc script quét thấy giải lần đầu ('' = có từ trước khi bắt đầu theo dõi) */
+const ngayMoi=g=>g.lanDau?ymd(new Date(g.lanDau)):'';
+const laMoi=(g,n)=>!!g.lanDau&&soNgay(ngayMoi(g),TODAY)<n;
+const gioMoi=g=>{const t=new Date(g.lanDau);return pad(t.getHours())+':'+pad(t.getMinutes())+' '+t.getDate()+'/'+(t.getMonth()+1)};
 
 let S;try{S=JSON.parse(localStorage.getItem(K))||trong()}catch(e){S=trong()}
 S={...trong(),...S};
@@ -154,17 +162,18 @@ function linkTap(g,km){
   const p=new URLSearchParams({gp:g.ngay,km:String(km),dh:g.loai==='trail'?'trail':'road',ten:g.ten.slice(0,60)});
   return '../tap/?'+p.toString()+'#/ngay/'+g.ngay;
 }
-function the(g){
+function the(g,moi){
   const t=tt(g.id),x=S.danh[g.id]||{},qua=g.den<TODAY,con=soNgay(TODAY,g.ngay);
   const dmS=s=>`${+s.slice(8)}/${+s.slice(5,7)}`;
   const ngay=g.den&&g.den!==g.ngay?(g.ngay.slice(0,7)===g.den.slice(0,7)?`${+g.ngay.slice(8)}–${dmS(g.den)}`:`${dmS(g.ngay)} – ${dmS(g.den)}${g.den.slice(0,4)!==g.ngay.slice(0,4)?'/'+g.den.slice(0,4):''}`):dmS(g.ngay);
   const nguon=(g.link||[]).map(l=>safeUrl(l.url)?`<a class="btn" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.nguon)} ↗</a>`:'').join('');
   const km=g.km||[],clChon=x.cl&&km.includes(+x.cl)?+x.cl:(km.length?km[km.length-1]:10);
   return `<article class="card${t==='dk'?' dk':t==='qt'?' qt':''}${qua?' qua':''}">
+    ${moi?`<p class="moiluc">Lên trang bán vé lúc ${esc(gioMoi(g))}</p>`:''}
     <div class="ngay">${g.loai==='online'&&g.ngay<TODAY?`<small>đến</small><b>${+g.den.slice(8)}</b><small>th ${+g.den.slice(5,7)}</small>`:`<small>${THU[dObj(g.ngay).getDay()]}</small><b>${+g.ngay.slice(8)}</b><small>th ${+g.ngay.slice(5,7)}</small>`}</div>
     <div><h3>${esc(g.ten)}</h3>
       <p class="meta">${esc(ngay)}${g.noi?' · '+esc(g.noi):''}${g.gia?' · từ '+fmtTien(g.gia):''}${g.cu?' · (không còn trên trang bán vé)':''}</p>
-      <span class="tag ${esc(g.loai)}">${esc(LOAI[g.loai]||g.loai)}</span>${km.map(k=>`<span class="tag">${fmtKm(k)} km</span>`).join('')}${g.vung&&VUNG[g.vung]?`<span class="tag">${VUNG[g.vung]}</span>`:''}
+      ${!moi&&laMoi(g,3)?'<span class="tag moi">Mới</span>':''}<span class="tag ${esc(g.loai)}">${esc(LOAI[g.loai]||g.loai)}</span>${km.map(k=>`<span class="tag">${fmtKm(k)} km</span>`).join('')}${g.vung&&VUNG[g.vung]?`<span class="tag">${VUNG[g.vung]}</span>`:''}
     </div>
     <div class="hd">
       <button class="btn${t==='qt'?' on':''}" type="button" data-a="qt" data-id="${esc(g.id)}" style="--c:var(--p2)" aria-pressed="${t==='qt'}">${t==='qt'?'★ Quan tâm':'☆ Quan tâm'}</button>
@@ -180,10 +189,22 @@ function vTatCa(){
   const all=tatCa().filter(g=>g.den>=TODAY&&!g.tu),ds=locDs(all);
   if(!DATA.giai.length)return '<p class="trong">Chưa có dữ liệu giải. Kiểm tra lại sau khi bản quét đầu tiên chạy xong.</p>';
   const L=S.loc,on=all.filter(g=>g.loai==='online').length,an=!L.loai&&on?` · đang ẩn ${on} giải online (chọn "Tất cả, cả online" để xem)`:'';
-  const goc=L.loai==='tat'?all.length:L.loai==='online'?on:all.length-on,loc=Object.entries(L).some(([k,v])=>v&&k!=='loai');
+  const goc=L.loai==='tat'?all.length:L.loai==='online'?on:all.length-on,loc=Object.entries(L).some(([k,v])=>v&&k!=='loai'&&k!=='moiOn');
   let h=vLoc(all)+`<p class="dem">${loc||(L.loai&&L.loai!=='tat'&&L.loai!=='online')?ds.length+' / '+goc+' giải':ds.length+' giải'}${an}</p>`,cur='';
   for(const g of ds){const m=hien(g).slice(0,7);if(m!==cur){cur=m;h+=`<h2 class="thang">Tháng ${+m.slice(5)}/${m.slice(0,4)}</h2>`}h+=the(g)}
   return h+(ds.length?'':'<p class="trong">Không có giải nào khớp bộ lọc.</p>');
+}
+/* Tab Mới nhất: giải vừa lên trang bán vé trong 14 ngày, mới nhất trước, chia theo ngày phát hiện */
+function vMoi(){
+  const L=S.loc,all=tatCa().filter(g=>!g.tu&&g.den>=TODAY&&laMoi(g,14)),on=all.filter(g=>g.loai==='online').length;
+  const ds=all.filter(g=>L.moiOn||g.loai!=='online').sort((a,b)=>a.lanDau<b.lanDau?1:-1);
+  let h=`<p class="dem">Giải vừa xuất hiện trên các trang bán vé trong 14 ngày qua, mới nhất lên đầu. Trang quét 4 lần mỗi ngày (5h, 11h, 17h, 21h). Giải mới mở bán thường có giá đợt đầu (early bird, flash sale) nên bấm vào trang bán vé xem giá ngay.${on?` <label><input type="checkbox" data-l="moiOn"${L.moiOn?' checked':''}> Hiện cả ${on} giải online</label>`:''}</p>`;
+  if(!ds.length)return h+`<p class="trong">Chưa có giải mới nào từ khi bắt đầu theo dõi. Giải nào vừa lên trang bán vé sẽ hiện ở đây kèm giờ phát hiện.</p>`;
+  let cur='';
+  for(const g of ds){const d=ngayMoi(g);if(d!==cur){cur=d;const c=soNgay(d,TODAY);
+    h+=`<h2 class="thang">${c===0?'Hôm nay':c===1?'Hôm qua':THU[dObj(d).getDay()]+', '+(+d.slice(8))+'/'+(+d.slice(5,7))}</h2>`}
+    h+=the(g,true)}
+  return h;
 }
 function vCuaToi(){
   const ds=tatCa().filter(g=>tt(g.id)||g.tu);
@@ -211,9 +232,10 @@ function render(){
   const fa=document.activeElement,fl=fa&&fa.dataset&&fa.dataset.l,pos=fl&&fa.selectionStart;
   $('#src').innerHTML=vSrc();
   $('#n-all').textContent=tatCa().filter(g=>g.den>=TODAY&&!g.tu&&g.loai!=='online').length;
+  $('#n-moi').textContent=tatCa().filter(g=>!g.tu&&g.den>=TODAY&&g.loai!=='online'&&laMoi(g,1)).length||'';
   $('#n-me').textContent=tatCa().filter(g=>(tt(g.id)||g.tu)&&g.den>=TODAY).length;
   document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===TAB)));
-  $('#ds').innerHTML=TAB==='tat-ca'?vTatCa():vCuaToi();
+  $('#ds').innerHTML=TAB==='tat-ca'?vTatCa():TAB==='moi'?vMoi():vCuaToi();
   if(fl){const e=document.querySelector(`[data-l="${fl}"]`);if(e){e.focus();if(pos!=null&&e.setSelectionRange)try{e.setSelectionRange(pos,pos)}catch(_){}}}
 }
 function danhDau(id,loai){
@@ -256,7 +278,7 @@ document.addEventListener('click',e=>{
       ['#t-ten','#t-ngay','#t-noi','#t-km','#t-url'].forEach(s=>$(s).value='');$('#them').open=false;TAB='cua-toi';render();break}
   }
 });
-document.addEventListener('input',e=>{const l=e.target.dataset&&e.target.dataset.l;if(!l)return;S.loc={...S.loc,[l]:e.target.value};try{localStorage.setItem(K,JSON.stringify(S))}catch(_){}render()});
+document.addEventListener('input',e=>{const l=e.target.dataset&&e.target.dataset.l;if(!l)return;S.loc={...S.loc,[l]:e.target.type==='checkbox'?e.target.checked:e.target.value};try{localStorage.setItem(K,JSON.stringify(S))}catch(_){}render()});
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.a==='cl'){const x=S.danh[t.dataset.id];if(x){x.cl=+t.value;save();render()}}});
 
 render();

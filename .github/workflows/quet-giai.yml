@@ -1,9 +1,9 @@
-# Quét lịch giải chạy (scripts/quet_giai.py) mỗi sáng, commit giai/du-lieu.json nếu có thay đổi.
+# Quét lịch giải chạy (scripts/quet_giai.py) 4 lần/ngày để tab Mới nhất bắt kịp giải mới mở bán, commit giai/du-lieu.json nếu có thay đổi.
 # Chạy tay: tab Actions → "Quét lịch giải chạy" → Run workflow.
 name: Quét lịch giải chạy
 on:
   schedule:
-    - cron: '0 22 * * *'   # 05:00 giờ Việt Nam
+    - cron: '0 22,4,10,14 * * *'   # 05:00, 11:00, 17:00, 21:00 giờ Việt Nam
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,4 +32,5 @@ jobs:
           git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
           git add giai/du-lieu.json
           git commit -m "Cập nhật lịch giải chạy"
+          git pull --rebase
           git push

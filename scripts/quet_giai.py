@@ -601,6 +601,28 @@ def gop(ds):
     return ra
 
 
+def danh_dau_moi(giai, cu):
+    """Ghi 'lanDau' = lúc đầu tiên thấy giải trên trang bán vé (để tab Mới nhất săn early bird / flash sale).
+    Nhớ theo link từng trang (daThay: url -> lúc thấy) nên đổi tên, đổi id, nguồn lỗi vài hôm rồi quay lại vẫn không bị coi là mới.
+    Lần đầu chạy (file cũ chưa có daThay): mọi giải đang có coi như đã có từ trước (lanDau = '')."""
+    bay_gio = datetime.now(VN).isoformat(timespec='minutes')
+    moc = 'daThay' in cu
+    da_thay = dict(cu.get('daThay', {}))
+    if not moc:
+        for g in cu.get('giai', []):
+            for l in g['link']:
+                da_thay.setdefault(l['url'], '')
+    for g in giai:
+        cu_thay = [da_thay[l['url']] for l in g['link'] if l['url'] in da_thay]
+        g['lanDau'] = min(cu_thay) if cu_thay else (bay_gio if moc or cu.get('giai') else '')
+        for l in g['link']:
+            da_thay.setdefault(l['url'], g['lanDau'])
+    # bỏ link cũ hơn 1 năm không còn trong danh sách cho file khỏi phình
+    con = {l['url'] for g in giai for l in g['link']}
+    han = (HOM_NAY - timedelta(days=365)).isoformat()
+    return {u: t for u, t in sorted(da_thay.items()) if u in con or (t and t >= han)}
+
+
 def main():
     thu = '--thu' in sys.argv
     cu = {}
@@ -628,14 +650,15 @@ def main():
             nguon_ra.append({'ten': ten, 'url': trang, 'so': len(ds), 'luc': luc, 'loi': str(e)[:200]})
         tat_ca += ds
     giai = [g for g in gop(tat_ca) if g['den'] >= HOM_NAY.isoformat()]
+    da_thay = danh_dau_moi(giai, cu)
     if thu:
         for g in giai:
-            print(g['ngay'], g['loai'], g['vung'] or '?', g['km'], g['ten'], '|', g['noi'], '|', ', '.join(l['nguon'] for l in g['link']))
+            print(g['lanDau'] or '-', g['ngay'], g['loai'], g['vung'] or '?', g['km'], g['ten'], '|', g['noi'], '|', ', '.join(l['nguon'] for l in g['link']))
         return
     if not giai and cu.get('giai'):
         sys.exit('Không quét được giải nào - giữ nguyên file cũ.')
-    moi = {'capNhat': datetime.now(VN).isoformat(timespec='minutes'), 'nguon': nguon_ra, 'giai': giai}
-    if cu and cu.get('giai') == giai and [(n['ten'], n['so'], n.get('loi')) for n in cu.get('nguon', [])] == \
+    moi = {'capNhat': datetime.now(VN).isoformat(timespec='minutes'), 'nguon': nguon_ra, 'giai': giai, 'daThay': da_thay}
+    if cu and cu.get('giai') == giai and cu.get('daThay') == da_thay and [(n['ten'], n['so'], n.get('loi')) for n in cu.get('nguon', [])] == \
             [(n['ten'], n['so'], n.get('loi')) for n in nguon_ra]:
         print('Không có gì mới.')
         return
