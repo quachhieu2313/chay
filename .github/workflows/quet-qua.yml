@@ -1,0 +1,36 @@
+# Quét Lịch bào quà (scripts/quet_qua.py) mỗi sáng, commit qua/du-lieu.json nếu có thay đổi.
+# Chạy tay: tab Actions → "Quét lịch bào quà" → Run workflow.
+name: Quét lịch bào quà
+on:
+  schedule:
+    - cron: '30 22 * * *'   # 05:30 giờ Việt Nam (sau lần quét giải chạy lúc 05:00)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: quet-qua
+  cancel-in-progress: false
+jobs:
+  quet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cài trình duyệt cho Bách hóa Xanh (trang tự tải danh sách bằng JavaScript)
+        run: |
+          pip install playwright==1.48.0
+          python -m playwright install --with-deps chromium
+      - name: Quét
+        run: python scripts/quet_qua.py
+      - name: Commit nếu có thay đổi
+        run: |
+          if git diff --quiet -- qua/du-lieu.json; then echo "Không có gì mới"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add qua/du-lieu.json
+          git commit -m "Cập nhật lịch bào quà"
+          git pull --rebase
+          git push

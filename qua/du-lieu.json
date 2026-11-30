@@ -1,0 +1,1228 @@
+{
+ "capNhat": "2026-11-30T21:35+07:00",
+ "nguon": [
+  {
+   "ten": "Báo chí (Google News)",
+   "url": "https://news.google.com/",
+   "so": 60,
+   "luc": "2026-11-30T21:34+07:00"
+  },
+  {
+   "ten": "Co.opmart",
+   "url": "https://co-opmart.com.vn/tin-khuyen-mai",
+   "so": 0,
+   "luc": "2026-11-30T21:34+07:00"
+  },
+  {
+   "ten": "Circle K",
+   "url": "https://www.circlek.com.vn/vi/specials-offers/",
+   "so": 1,
+   "luc": "2026-11-30T21:34+07:00"
+  },
+  {
+   "ten": "Bách hóa Xanh (sản phẩm)",
+   "url": "https://www.bachhoaxanh.com/khuyen-mai",
+   "so": 4,
+   "luc": "2026-11-30T21:35+07:00"
+  }
+ ],
+ "nhom": {
+  "sieu-thi": "Siêu thị",
+  "tien-loi": "Cửa hàng tiện lợi",
+  "thuoc": "Nhà thuốc & mỹ phẩm",
+  "mall": "Trung tâm thương mại",
+  "an-uong": "Cà phê & đồ ăn",
+  "dien-may": "Điện máy & điện thoại",
+  "rap": "Rạp phim",
+  "online": "Mua online & giao hàng"
+ },
+ "cuaHang": [
+  {
+   "ten": "Bách hóa Xanh",
+   "nhom": "sieu-thi",
+   "url": "https://www.bachhoaxanh.com/"
+  },
+  {
+   "ten": "WinMart",
+   "nhom": "sieu-thi",
+   "url": "https://winmart.vn/"
+  },
+  {
+   "ten": "Co.opmart",
+   "nhom": "sieu-thi",
+   "url": "https://co-opmart.com.vn/tin-khuyen-mai"
+  },
+  {
+   "ten": "Kingfoodmart",
+   "nhom": "sieu-thi",
+   "url": "https://kingfoodmart.com/"
+  },
+  {
+   "ten": "Lotte Mart",
+   "nhom": "sieu-thi",
+   "url": "https://www.lottemart.vn/"
+  },
+  {
+   "ten": "AEON",
+   "nhom": "sieu-thi",
+   "url": "https://www.aeon.com.vn/"
+  },
+  {
+   "ten": "GO! / Big C",
+   "nhom": "sieu-thi",
+   "url": "https://sieuthi-go.vn/"
+  },
+  {
+   "ten": "MM Mega Market",
+   "nhom": "sieu-thi",
+   "url": "https://mmvietnam.com/"
+  },
+  {
+   "ten": "Emart",
+   "nhom": "sieu-thi",
+   "url": ""
+  },
+  {
+   "ten": "Satrafoods",
+   "nhom": "sieu-thi",
+   "url": "https://satrafoods.com.vn/"
+  },
+  {
+   "ten": "Circle K",
+   "nhom": "tien-loi",
+   "url": "https://www.circlek.com.vn/vi/"
+  },
+  {
+   "ten": "FamilyMart",
+   "nhom": "tien-loi",
+   "url": "https://famima.vn/"
+  },
+  {
+   "ten": "7-Eleven",
+   "nhom": "tien-loi",
+   "url": "https://7-eleven.vn/"
+  },
+  {
+   "ten": "GS25",
+   "nhom": "tien-loi",
+   "url": "https://gs25.com.vn/vi"
+  },
+  {
+   "ten": "Ministop",
+   "nhom": "tien-loi",
+   "url": "https://ministop.vn/"
+  },
+  {
+   "ten": "Long Châu",
+   "nhom": "thuoc",
+   "url": "https://nhathuoclongchau.com.vn/"
+  },
+  {
+   "ten": "An Khang",
+   "nhom": "thuoc",
+   "url": "https://www.nhathuocankhang.com/"
+  },
+  {
+   "ten": "Pharmacity",
+   "nhom": "thuoc",
+   "url": "https://www.pharmacity.vn/"
+  },
+  {
+   "ten": "Guardian",
+   "nhom": "thuoc",
+   "url": "https://guardian.com.vn/"
+  },
+  {
+   "ten": "Watsons",
+   "nhom": "thuoc",
+   "url": "https://watsons.vn/"
+  },
+  {
+   "ten": "Hasaki",
+   "nhom": "thuoc",
+   "url": "https://hasaki.vn/"
+  },
+  {
+   "ten": "Vincom",
+   "nhom": "mall",
+   "url": "https://vincom.com.vn/"
+  },
+  {
+   "ten": "AEON Mall",
+   "nhom": "mall",
+   "url": "https://aeonmall-vietnam.com/vi/"
+  },
+  {
+   "ten": "Crescent Mall",
+   "nhom": "mall",
+   "url": "https://www.crescentmall.com.vn/"
+  },
+  {
+   "ten": "SC VivoCity",
+   "nhom": "mall",
+   "url": "https://scvivocity.com.vn/"
+  },
+  {
+   "ten": "Saigon Centre / Takashimaya",
+   "nhom": "mall",
+   "url": "https://www.saigoncentre.com.vn/"
+  },
+  {
+   "ten": "Vạn Hạnh Mall",
+   "nhom": "mall",
+   "url": "https://vanhanhmall.com/"
+  },
+  {
+   "ten": "Gigamall",
+   "nhom": "mall",
+   "url": "https://gigamall.com.vn/"
+  },
+  {
+   "ten": "Thiso Mall",
+   "nhom": "mall",
+   "url": ""
+  },
+  {
+   "ten": "Estella Place",
+   "nhom": "mall",
+   "url": ""
+  },
+  {
+   "ten": "Highlands Coffee",
+   "nhom": "an-uong",
+   "url": "https://www.highlandscoffee.com.vn/"
+  },
+  {
+   "ten": "Phúc Long",
+   "nhom": "an-uong",
+   "url": "https://phuclong.com.vn/"
+  },
+  {
+   "ten": "Starbucks",
+   "nhom": "an-uong",
+   "url": "https://starbucks.vn/"
+  },
+  {
+   "ten": "Katinat",
+   "nhom": "an-uong",
+   "url": "https://katinat.vn/"
+  },
+  {
+   "ten": "The Coffee House",
+   "nhom": "an-uong",
+   "url": "https://thecoffeehouse.com/"
+  },
+  {
+   "ten": "Mixue",
+   "nhom": "an-uong",
+   "url": ""
+  },
+  {
+   "ten": "KFC",
+   "nhom": "an-uong",
+   "url": "https://kfcvietnam.com.vn/"
+  },
+  {
+   "ten": "Jollibee",
+   "nhom": "an-uong",
+   "url": "https://jollibee.com.vn/"
+  },
+  {
+   "ten": "Lotteria",
+   "nhom": "an-uong",
+   "url": "https://www.lotteria.vn/"
+  },
+  {
+   "ten": "Điện Máy Xanh",
+   "nhom": "dien-may",
+   "url": "https://www.dienmayxanh.com/khuyen-mai"
+  },
+  {
+   "ten": "Thế Giới Di Động",
+   "nhom": "dien-may",
+   "url": "https://www.thegioididong.com/"
+  },
+  {
+   "ten": "FPT Shop",
+   "nhom": "dien-may",
+   "url": "https://fptshop.com.vn/"
+  },
+  {
+   "ten": "CellphoneS",
+   "nhom": "dien-may",
+   "url": "https://cellphones.com.vn/"
+  },
+  {
+   "ten": "Nguyễn Kim",
+   "nhom": "dien-may",
+   "url": "https://www.nguyenkim.com/"
+  },
+  {
+   "ten": "CGV",
+   "nhom": "rap",
+   "url": "https://cgv.vn/"
+  },
+  {
+   "ten": "Galaxy Cinema",
+   "nhom": "rap",
+   "url": "https://www.galaxycine.vn/"
+  },
+  {
+   "ten": "Lotte Cinema",
+   "nhom": "rap",
+   "url": "https://lottecinemavn.com/"
+  },
+  {
+   "ten": "BHD Star",
+   "nhom": "rap",
+   "url": "https://bhdstar.vn/"
+  },
+  {
+   "ten": "Shopee",
+   "nhom": "online",
+   "url": "https://shopee.vn/"
+  },
+  {
+   "ten": "ShopeeFood",
+   "nhom": "online",
+   "url": ""
+  },
+  {
+   "ten": "Lazada",
+   "nhom": "online",
+   "url": "https://www.lazada.vn/"
+  },
+  {
+   "ten": "TikTok Shop",
+   "nhom": "online",
+   "url": ""
+  },
+  {
+   "ten": "GrabFood / GrabMart",
+   "nhom": "online",
+   "url": ""
+  }
+ ],
+ "uuDai": [
+  {
+   "ten": "Cách mua sữa chua uống men sống Nuvi được tặng thêm 1-2 lốc tại Bách hóa XANH đến 30/11/2026",
+   "cua": [
+    "Bách hóa Xanh"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": "2026-11-30",
+   "ngayTin": "2026-11-20",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Báo Đà Nẵng",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQalo0Z3NsaHdKYWpLaEZKUndjSm9FTjhhRVJjZElWQ1RKNkdrN21OenBkbGdhcE1OVVN2R0lSeVhORk1Kc2V4aFdRalR0YUtMR3NoekNwQlR1dlZWck93X1Zmams3dUZNWW13R2dQZFlvcHNHalc4cmhaRm5Za2FuSFVxZGVBZ21yT3VYaWFGUkQweUhwaTZFbVNWcG5tRW13d3hNSGRfdVh1MzZGZkIzM2MwZW9HcE1oZXdmbGlzTDdtQQ?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "d79120d0fd3c"
+  },
+  {
+   "ten": "Circle K: Khuyến mãi đặc biệt tháng 12/2026",
+   "cua": [
+    "Circle K"
+   ],
+   "nhom": "tien-loi",
+   "tu": "2026-11-06",
+   "den": "2026-12-03",
+   "ngayTin": "2026-11-30",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": true,
+   "link": [
+    {
+     "nguon": "Circle K",
+     "url": "https://www.circlek.com.vn/vi/specials-offers/"
+    }
+   ],
+   "_nguon": "Circle K",
+   "id": "657dabfbc463"
+  },
+  {
+   "ten": "Co.opmart Pro 230 Nguyễn Trãi tiếp tục tung ưu đãi đến 50%",
+   "cua": [
+    "Co.opmart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-09",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "VTC News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS1Y2SVc4eGhzQ1p3UkFld2YtQXFlTUpSaHU3WnJTVVRGeXBPZG00NmQ1dFRBTjBnbEdpcGdlYkU1Q2tjdEhQLUgwa0lvZ1c3cExUQ1BqSmpFVXZGWmQ2M1l2WmQ0STlmMzVpN29ZNWhzWm1VVV93Q01kTDZFLUtjNWZ1eEg2Tml3VkNJMHRXMFBGclVHT1E?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "fc8f1969b3bb"
+  },
+  {
+   "ten": "Co.opmart Pro 230 Nguyễn Trãi nối dài sức nóng mua sắm với ưu đãi lớn",
+   "cua": [
+    "Co.opmart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-09",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Báo Công Thương",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTF96QjZRR0psb2RVNWJOM01vR0VQcnZ2NFV2dHJ1UzNSaGV6VEJIaFhRek05RWY2b1JEdnplU0ZMc2xfV1VSZHFKUWh5Mm5yMERCM0NGRDFuTzFZVW43dzV4bzBtNUNiQW81Z1l6ZDJsbElseGN0VGlyRFFLUW41eWNhcVotejkwVW5GSXFwUVNsVnNPczdFVWhxallxUU1YaEl3Qmp3?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "b73fd9d246fe"
+  },
+  {
+   "ten": "AOC Days - Step Up: Săn deal màn hình gaming siêu sốc tại TGDĐ",
+   "cua": [
+    "Thế Giới Di Động"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-10",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Thế Giới Di Động",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGlfTUhQZ09YM0dXeDdFbGEzd2dRblgzWHJpME1yZ1RPWExpQmx1VjhRQ0V1TkxOeWVyN3ZRbVJRU3BuZkdYdzNWc0pKOTg2N2p6YWZsVUtsajg4bmhBQVdBYktWR0FaWmhtNUxRZGdmX2tOakxFREdqWFVqSTNQemcyZnkyeGZ6ZEE?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "e602ffab46ca"
+  },
+  {
+   "ten": "Thỏa sức săn voucher, lắc siêu xu và mua sắm dịp 11.11 cùng chuỗi chương trình trên Shopee",
+   "cua": [
+    "Shopee"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-10",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Yeah1 News",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpCLU9OWGxJNEIwMi1jTFZjN1drbWstUjRxY19vbmRnNmRGbGs3ZktOS0RiWW1Td25hcE92SFVPcFlJR01tREVQZ1NlbnF6ZWtGZUp4MFdlYWJPeThYUW91ODhnbzBDSE50R0NhS185V3dYMFp6UEpGNDItdDhKcFhJWHlzMmdieUM5SHEzUGpqNlAzd3ZMS3h5Y2dMNzJncl9rR1VFNEtXQVctNGRkeXFzRFZyS3lMWmNCdUl3?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "e8a3b047f819"
+  },
+  {
+   "ten": "ShopeeFood mở đại tiệc món ngon, tung loạt ưu đãi dịp 11/11",
+   "cua": [
+    "ShopeeFood"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-10",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Znews",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDRHQV9oUjBKUGZiUHQ5ZE9aanZ6S1dvWm9HbTBwYWRhSGN5V1p3TE5kanQzTll0ZUtNM0VMd1dJeGxGUDRqcVRFdWNTN0drVDB4ZnlMd3pEVm1RWFdkU2tKTDI0Vkpmbks0TUJSZ01kM28zbXI1US14UW5GVl9YUlJDanY1UUxTcXRHWDA2Ni1LVi1WX1E?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "1345dead25a5"
+  },
+  {
+   "ten": "Ngày ma quái - Giảm hú hồn tại TGDĐ: Săn deal sốc, trúng quà 0đ",
+   "cua": [
+    "Thế Giới Di Động"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-11",
+   "nhan": [
+    "mien-phi",
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Thế Giới Di Động",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFNqc2t1clFQU18zZ1hKUTk0U25CVTFWSkRUckxidDQxNG1FaThWNjEyYWhqQ2lGU20xa0xYek1XRUpVeXFoTVNqS3RCZ2FodDl3SWZubnJXdUwybG1ZVHdfeDV2SHZlZEsxeFJySk9BejdSRUJLb3dDUWRPWTNQZFpqcHhvTm5faXc?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "684283ae0cd6"
+  },
+  {
+   "ten": "iMac M6 chính thức mở đặt trước tại CellphoneS, ưu đãi thu cũ lên đời cực hời!",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-11",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiWXg3MXN4MlkzY3VUSm9ObFdjbDc1RDRIeXN4MHROdTZadWxMR1REQ0RfWVB2NG80eVNjM2ZLaVI4ZUlBaklXcDI5S09hTUZnSTVkMG42cW1vbkxOMUtnS0ZYUHVCeGpnLTB6RnZnR09xUQ?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "eeca9590b2d6"
+  },
+  {
+   "ten": "Shopee đồng hành cùng Vibrant Ho Chi Minh City 2026 mang đến loạt ưu đãi mua sắm dịp 11.11",
+   "cua": [
+    "Shopee"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-11",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Laodong.vn",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWMzcmtPREoxVlRGUTBWVG8xQ1RsYmQ1QTl2aTBxNVdrNmN2YWdNSmFndlpDd1kxUDVMbTloTnZiaExVVTFFNl9veEpGbWVaTDFqNDRsR0kxeFAtNzhpQnRJMG4wb01fMEdXM1U1UXMtN2tnbkpHOFQ0T0JUMlRqZnRXV1JmeWFMTVRMV3ZqUnZadldVUXcyckRwSnEtSEEyWnFxUHlUdFU5U2JHaFlJTFFmNWdubGM4QXJhQVZvZkxtMWFpT1RjQm9Fcw?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "2327e05df310"
+  },
+  {
+   "ten": "‏Co.opmart khép lại mùa tri ân 30 bằng loạt ưu đãi hấp dẫn ‏",
+   "cua": [
+    "Co.opmart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-12",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JcGxKNThybW14MVA2aHVJTDBjcndjNlpPQ2EyNG9HOS10cTR0clctOWs0cWg2N3Y2d3RKZmZJVG5DcUtsZTlDYzZZcEpwbjkxTFNF?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "9c57515e76d2"
+  },
+  {
+   "ten": "Black Friday 2026 tại CellphoneS sắp bùng nổ: Đại tiệc sale khủng nhất năm, đăng ký ngay kẻo lỡ!",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-12",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZVowZktDZDdfYVpUcVF6YV85UHd3ZUpTX0RCVHdpUFR6emloMUtMNlB5djZTM09BWDBzSGxxY0lZLTZBa1l6d0t2U3l5U2xUSWZfa05rVzJxU0Q4ZXgwanJuSEFuSzMwODJxQlc3UWpvNlJ3RWlZWHVaVi1TcDl4SXFydUc?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "b1534549f5a2"
+  },
+  {
+   "ten": "Linh vật Đại hội Thể thao Toàn quốc 2026: Từ món quà dành tặng VĐV đến đại sứ du lịch TP Hồ Chí Minh",
+   "cua": [],
+   "nhom": "",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-12",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "VTV.vn",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN0xUQ0dMQzdFNFpUUlhjN2NBM1ZqYnJRTy1Ia3dNeWEyaFYyd0tnVEo5NHd3VnRkMG5BYmRQdEh0VV9rZU9rSXhQVmZrVF9BeVlscTg4TDY4S1pFVkNBNGJ1cHhqV1d0azRxcUdKUmVuT3A2MVF1R2E0TGZrdXNUR3YzeTZMcVMtNnYyWlpFeEh0R0VsMDhqZVRHRVYtNzlBM3VBNnA0d042cmlIQzdLY1YzYzJ5anRNTzZXODFFWWpzcnhXUFFFNklxQlZsYUt1SzhVWHV1SS1IdjZhNnBJ?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "cc2b2ecd975b"
+  },
+  {
+   "ten": "LOTTE MART duy trì giá ưu đãi, kích cầu mua sắm cuối năm",
+   "cua": [
+    "Lotte Mart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-15",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Tin nhanh chứng khoán",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYTZGVlByWDFNdlQ1VnZxcjZGZHVHTkdPNUNNeGhwME5oTkZHTVN2N2N6OXpkTVZWbU1zUGZfUmZJeU9HUWx5b1A1b2tBdmRnMld0WUVwX3BEUUZBc3ZPbEdMdk5SeElFT3Ayb2w3VG5lbTdkQzQtMnFFOGoyazB1dmNpN3BKYlZBOUJBdmgtbGsyUGphdlVsWnQ3NEJXSVotd29hX0hqZjjSAaQBQVVfeXFMTkxheldNQzRFa1VoZWRBMTN1TU5KNk9XOEQ0dzRVT0xwLVY5TXpxYVBUZjRNeUJCWldOOXUyUk5pUTBNYWdjSHo0cjFQcmpLd3dZZ3VESklJTThoSklXSG90S0lpa2JTUnJpaXp6MjhtLVo3ZXZqUzNFRXZSUzhlTDVLMEtrREI0ZWV3Z1JxcWowMXRDOEZiOXdIMFJ2dnFUcWY5Zko?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "62cb4f934a5f"
+  },
+  {
+   "ten": "Thế Giới Di Động tung loạt ưu đãi công nghệ cho sinh viên",
+   "cua": [
+    "Thế Giới Di Động"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-15",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Laodong.vn",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZmQ0bWJZemVwVktmMWZRM3o3Z2RzRDFVdjNrUmNnb0puUVJ4STRGTGJxZExMUGVKZ052TzFMT01qb2o0MWNlTUhjVWhHc0c4TlJVWFhLWmZySUlrUFlHb2hVamxRN2E3QkRfRXRSWU9VV213X3plYlFfeURGTER5eUxObVNQeXVWcm40N2t4YXlmN0toZjMzYVBSbW9Gbi14TmdpWnNR?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "47199a6afdc0"
+  },
+  {
+   "ten": "Xếp hàng ‘check-in nhận quà’ dịp cuối tuần tại TPHCM",
+   "cua": [],
+   "nhom": "",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-15",
+   "nhan": [
+    "mien-phi",
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Báo Tiền Phong",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGxZd3dTcmxxTDBQd1hSY0tZU2M0NVFid0FnN0dhR01Vdkx5cm5QUEp4S0k2OEZnS2VKak9NcHBOMGNoX1RzT3B5THFfdnJBTWJ4aEhILWhCVml5V2RWdEVrNFI3YlhkWTE0WFdvNjB3aVZ6dVFCdWxBNTFzbE5lSEZYMEZ0b3B3ZHg0dk9scXo?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "b37b7087ff9e"
+  },
+  {
+   "ten": "Xperia 10 VIII chính thức lên kệ CellphoneS: Giá tốt, quà tặng 2.15 triệu đồng và ưu đãi thu cũ cực hời",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-16",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByaW1QNENQMDY3VzhTdnRKN2ZJaktrVXM1SEN0SmhXS2V5MDFrMlR0enZ4MGtmUGN2a01tckN0cGh6Ul9FVkE5cHZSekl1TFliMGxlOFhsM2lob2NpODVYX3FIRlBiTlNmd2RXeTdxV2FKZWM?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "dfe1254dcc3a"
+  },
+  {
+   "ten": "Khoai Lang Thang tung deal độc quyền tại CellphoneS, Content Creator nhận combo quà khủng!",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-16",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT1BSazJoUTNreDB6TmYxYjdEajNSWlJsbXJiZk9GT0J1VHl1YUNGcS1ITnZCRjV5Mm8tbjRFRzZZeDZqaW04ckZyTkhkRGl4bHpoZVdBLVlPZHlOdXFoalY5OVJJc3dvdzBYVXRzWW9Ec1dZYlFTcmR1X1EzOF9EcFZfbU5neFU?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "afddac11b99a"
+  },
+  {
+   "ten": "AEON MALL: Siêu Hội Mua Sắm “Black Friday” – 10 Ngày 10 Đêm Săn Deal & 100% Trúng Quà",
+   "cua": [
+    "AEON Mall"
+   ],
+   "nhom": "mall",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-18",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Danang Fantasticity",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmVsVmtlaXd6N2N0TkNCQUI2NjBnRnFNc1UyRmRoVDJaMWY5TGR3SzZNX2F4U0FzUUhIYjcyVHBFMjlwTGZrd3ZOaDZvMUVHX2VLZkNRbEhYaFptdVBRYzE2bG1SVzRzd0llSWF6X0UtaU1ZM1RjMjIxQ1JsWVFBdHJFOTJ1QkkxMVJ3ekRpZlRtOXVBdU5QUS01YjB5WEhKaDhQZHZPeWlmYXNNdV9BNmJKNFVkRUUyVmxv?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "7fd594249d90"
+  },
+  {
+   "ten": "Black Friday Ngày Đen Bật Đèn tại TGDĐ và ĐMX: 4 ngày sale không ngủ, săn voucher",
+   "cua": [
+    "Thế Giới Di Động"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-18",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Thế Giới Di Động",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1BkMTVhYW9sT3NJSWJqbnkxT291eUdWam9WLW9iZVFlbTVtSmk3U0gyU21WYklVYVU1VUk0bndIMkFMQldCdUIya1VPQmJ4a1lCT05sVVJDSG5NZld1ZjR2LXdfWTlubGprc1QwakdnUXZvVzhtVUVfcmQxQ3Vkd1VORGtvUFZUTG1aLXZLUkViZnBNOG9RcVhFd01FMDNMaDQtRVJB?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "e62834317bb6"
+  },
+  {
+   "ten": "CellphoneS mở bán Huawei Watch 6 Series: Giá ưu đãi chỉ từ 9.49 triệu đồng, nhận thêm quà tặng giá trị",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-19",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwcFlWYWloR0lUbElrMFo3ZG81dFZ3aUZWQXFYTXhKWm1WbW5WMEhtU0NSbVhXRURwWWp6WHdpOUhwa2FvWU03RzU5U2JkRGg2UlM4RG1PRWRoZk0xVDZuaEphT2lDSHlZbnJKYk9JU0JCaUh2Z25mLVF5amY?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "eed7dcbf1d73"
+  },
+  {
+   "ten": "CellphoneS mở bán Xiaomi Watch S5 41mm: Giá hấp dẫn, nhiều ưu đãi, mời bạn chốt đơn",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-19",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ia3JYTkwzR3NYWEZFalVKb2dPTFE3a2VSQVh5WDVtdTFMTDFRSTIxbDNQWVNrbXZlVDRIMzZZclFNaEVCLW44UG9SUkpiLVREeS14Q19iR29JcXpqNEtnR2YzUzJlcmxGd2dzcGdqUUdSTnJS?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "e54b04fabbe0"
+  },
+  {
+   "ten": "Trùm Deal Lên Live 21.11 của ShopeeFood đổ bộ: Chân ái săn deal cực hời giảm đến 50% đây rồi!",
+   "cua": [
+    "ShopeeFood"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-19",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CafeF",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWGdDRHAtc191NlV5RVNoVDdGbWtoZzc1dTZMN21yZ1lyTGcxaFFYVk1sdjdOYmlYU0phNTR0VEI1ZTNvcXh2cWJBZXplUlRnSk1CTWk5SE9TY2RlOHlFWGo0UUpPZmJmbWp1LUFoc25tS2JkZUZ1cU9fN0R0ZnJUbnZJOEkwQzlHWTR1V2R3ejBSaFh2LWo4OHBSM3gtcFlwdl9CU2tNOVVoYXRtUlVkN1JlZm1ZbUY2bGRZeDJDX2k4WlM2Qi1kRg?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "590083c9fe93"
+  },
+  {
+   "ten": "20/11 Ngàn ưu đãi - Gửi tri ân tại TGDĐ: Giảm thêm đến 2 triệu, quà đến 1 triệu",
+   "cua": [
+    "Thế Giới Di Động"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-20",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Thế Giới Di Động",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1NKdFhVR3F4LXdjaUt2dmgzUFZzUHQxRDZhem1YSEFZRS0ycGFLX1Y5WXJ0Y1R3X1dsdFZOV0hoZkxOMWo2N2ItMlB0ejNrcm5XdGZCZGFBcWdBWFRYa3ZldlN0QUVlTGkyYlRvbW5IYllpNVVDUERBRG14aVJENDgzZ18yNk1IczBB?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "a234c6356ffd"
+  },
+  {
+   "ten": "CGV, Galaxy và nhiều nhà rạp tổ chức chiếu phim miễn phí",
+   "cua": [
+    "CGV"
+   ],
+   "nhom": "rap",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-20",
+   "nhan": [
+    "mien-phi"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Znews",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXNWSnBNbTB4TGlOdnhWV21BcnItbFpuS2VhWTk1bWtpa0pRTEFhUlNvdjh6YUdTbk9aM0p6M2MxRHRjMTZnRTVpRTRPdFNobTNWOG1lNVJ6bVFPYzVna3lDUTUxdDNjQ2hZQVA2NmR5Vlp4ODd1UWhEMDYwLUJHVjJiRnl3VWZ0RjE3d1lwbXVrems?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "8db3dd84686f"
+  },
+  {
+   "ten": "CGV mang đến nhiều suất chiếu miễn phí hưởng ứng Ngày Văn hóa Việt Nam",
+   "cua": [
+    "CGV"
+   ],
+   "nhom": "rap",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-20",
+   "nhan": [
+    "mien-phi"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Thế giới điện ảnh",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU0JXZjZqU0NQLU5MR1BYQWVKWHQ3cnR0YW9mTzdvcm9hb2wwOWdlbUNmNXZ6Rm41NXdOYUl5RmlkdkVrdENLVTJoaExFNThHTG1UNEtaWHp2OXUtaVl4eVgzMDRUWFJxQ285WWk5YUtwbnhMX2JRX2VOUU5FZXkyQ2RsSDB5SHpIOVdZX1ZYLUFUc0Q5Y09URHhjTnBjMHF5c05iZFZ1TF9xdHM?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "2f19bdadb55d"
+  },
+  {
+   "ten": "Sinh nhật 18 tuổi, LOTTE MART tung siêu ưu đãi cảm ơn khách hàng",
+   "cua": [
+    "Lotte Mart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-25",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Báo Điện tử An ninh Thủ đô",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYTNJU0xTb2ZpSXlCMHQ0Rk00YTNPUWRfblBTN0lQcXVTVkxvVWFNMlc4dE1SQUs2cDN3bTdNNmlaZ19Gazl3ZXc2SU45dmQtLVpBaVcyTDdqSW1jVVpKRm5KWl9ZOEZoS2YwMG9WUzdMYTRJZ3d0OTE4WHFtTUl3WmowaGRodUdmMnhyejVyUi02TkJsZTJ1cnBJNDExT2NIQkg2Sw?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "1dfb1d69cf41"
+  },
+  {
+   "ten": "WinMart Nguyễn Chí Thanh ra mắt mô hình mới, tung hơn 1.000 quà tặng ngày khai trương",
+   "cua": [
+    "WinMart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-26",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "nguoiquansat.vn",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT1dxTUd0eGQ3dE9vVmJkdmpXckRNTVUxWjFqcTUwY1JzZ1ByUHQ2a19lekJQS3dfTHhlMWJrMHdENEk3MDlfZXJ4VlZKQzUwa3ZoS241UWdHWXlIUjg0VWdGRU5GSHZ4dDktSHFVWU1pRXV0NU1aSFF0bzNBcVVwNThkNFdRU0lWV3ZuenQzaVJDdXcxcEQxZUV2eEZONzNPY3JTRGZQYWRaV2tlQ0cwMWtrV2xMQmtfYWFmZw?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "305d60058a18"
+  },
+  {
+   "ten": "Saigon Co.op tung ưu đãi giảm giá sốc đến 100% khuấy động mùa mua sắm cuối năm",
+   "cua": [
+    "Co.opmart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-26",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Báo Công an Thành Phố Hồ Chí Minh",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYXUtTlNkLTR6c084QTcwbng3My1LN0t2RXpIZzNEdFBWNmNNeUlsU05Oc0pLX25wdjRFRWJiM2syLXFDQlZQSldxWDJqeFJ4MklXQ09FMy1ucmtwTURZMDBaa3JiRWExSjNsR0txNlBYVHBGeW1xR3Y5cXpNWEZMWXNjS3h4YWtoZElnQ1kzcXNLRzlkSU91dmhjNzNwcF8zT05hTEs3RWl6Q1FVWTNHQkh3d25QMzNkVGs0dWpXOWV4YXpkV3liQTdxdDFVRzFpV2lmbzlB?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "fa146344419d"
+  },
+  {
+   "ten": "Du khách săn sale đến 80% dịp Black Friday tại Vincom Center Đồng Khởi",
+   "cua": [
+    "Vincom"
+   ],
+   "nhom": "mall",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-27",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVdacWt1SkVSRTRLS2w5OHRDV1Q2YWlFLTRmbTFVbWpzMm84ZW9DTTBWZjVMTXhFbjBKQ1ZIU04tbUdxZkNLenVzcEE1c3h1VUFNanlZdm9KN0NySnRMcDQ0eTdVSlMtUzc1clB0ZGNBMW9BcG5GY2hndlVkV0lIdDNUR3pORDNKWHZKaGhfOF9iVFdZZEw0?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "38b5929630ad"
+  },
+  {
+   "ten": "Hé lộ loạt ưu đãi Black Friday \"khét lẹt\" tại CellphoneS, chơi mini game trúng iPhone 17",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-27",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IbmhUOUhDczlPRTd5d0ZXTW5qUDhrYU5rSmVPZlJYSTNVYUhDUW4yWExtNmVndVoxRWFHSkJkQ015NElqQm44cDNUNElGWjMwYktzVG1Kb1ZjbldtZUVWd3JnNkJINVV5ZVg4Qw?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "c0c90bae49ce"
+  },
+  {
+   "ten": "PS5 có ưu đãi gì Black Friday 2026? Cơ hội săn voucher đến 2 triệu tại CellphoneS",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-27",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3bUpHT1FzZ2N4Z3Btb3dKNzdQM0JDanlGbklLZ0toRVl5RFpqeWNyMmZmUHdCaWNoMzZfNjVhcTVTTG9jbDNRaF9fVzhWdUJzcVZmVkctd1dzTnh1bE1VVWRMY0E?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "f7530a1fa22e"
+  },
+  {
+   "ten": "Black Friday 2026 tại Cellphones có gì hot? Chi tiết lịch sale lớn!",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-27",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEdURGlidEhkdzlZNXJKcS04dTlhSnh5WHRjY3lZQXZXRHFhQzRROVE5Z09HdVRTN01Id3M4Y3F6bzl5bDhJMGtkMVg0MC0yanhOSng4SGw1TERtdW5GNzlSczduckE1ZHc4MW5UZlI4d3ZpT2lRUks5MldZWmRTSQ?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "d3611141f2b0"
+  },
+  {
+   "ten": "Sinh viên săn Black Friday 2026 tại CellphoneS, ưu đãi S-Student giảm giá cực sâu!",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-28",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UZUNrem5CZWt3VkphbDRxTWZOUG5KS3dmSmNIenFwNlprdERlNmJPMmlBdk9jUzliQ0l1cGw5MFl6R1FJVUx1LUVZelpKRjZCd25wVm04VmhGWWtDNUxST28yZ01CdlFvTDJFcjVpNA?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "9e200631e7a4"
+  },
+  {
+   "ten": "Bất ngờ cách người Việt đón Tết: 90% tham gia hoạt động tâm linh online, TikTok Shop hé lộ hai thời điểm dễ chốt deal",
+   "cua": [
+    "TikTok Shop"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-28",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CafeF",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOd1JPakY2WER2U29pdy0zaXFBV1Zna0R2Z3RRRExvRERzY0wzNzhRcmhoZVBFcjh3WVJhSHB5THZmT2JuRzhQTDlVU0J6UzBVcTNSMml6RUV5NDUtX0JrY0k0RkdPTHhwQVk2aWhicXRMeVdtLUZWX09DR2pFelBvdHZYZlZBUDd5SUFSWFNrTlA5enZYYTVXd0JkTmJHN09iMkNhWFlNakpBNENxTlVrZWp6S1BuM05VY2lkbGlBSHJWbUlmVFdlS1pxci1tbHA5WEJoLS00SjlyODJaaWJiSkhJWUpNcnR6TVE?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "23f1be1ca0bb"
+  },
+  {
+   "ten": "Flash Sale Shopee 29/11: Lịch Khung Giờ Và Mẹo Săn Deal",
+   "cua": [
+    "Shopee"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-28",
+   "nhan": [
+    "duoi-10k"
+   ],
+   "gia": 1000,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkFnTEpBZllrbEhKeU1ySGJQSFdOdHBTVHFSMWVmWXpDSmtMSnlJdnJwYUt5d01IMHJZeDhaa3hpS0xMdHhFWTRRTFcteDBuWmwyRXkwSTRaeThfeWRGNVZaNDVFaXFUWllzc2MteGhuOWpNXzRhLUtGU193T0hBV2ZrNUY2QllpODRKRlNZdXo?oc=5"
+    },
+    {
+     "nguon": "CellphoneS",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzczeklTNVlxNnBpck1TSkRfT0hWaThpZjB0dzlSQ3dSY3dQNl9YaTJoQ0ZZVUxJSTRUREVVd2pmclR6WVNnVjJ5Vkg4b3VpcE1KbnkxRFRlUHlHUDRsTmhsTjZqeVpqQzJHWDY5ZzhmVlBjdjlCeWZEelZ4ektCanRtR2NlQTZKT3puUldLVEZIN0xo?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "c41f4370032d"
+  }
+ ],
+ "sanPham": [
+  {
+   "id": "bhx_dua-leo-vi-500g",
+   "ten": "Dưa leo (1-2 trái)",
+   "cua": "Bách hóa Xanh",
+   "donVi": "200g",
+   "gia": 2000,
+   "giaGoc": 4040,
+   "giam": "-50%",
+   "ghi": "Còn 0 kg giá Flash Sale · Tối đa 1 sp/đơn",
+   "tang": false,
+   "url": "https://www.bachhoaxanh.com/cu/dua-leo-vi-500g",
+   "anh": "https://img.bhxwork.vn/imgt/bhx/f_webp,fit_outside,quality_95,s_384x384/https://cdnv2.tgdd.vn/bhx-static/bhx/production/2026/11/image/production/2026/11/image/Products/8785/230451/dua-leo-vi-500g_202611191414434337.jpg"
+  },
+  {
+   "id": "bhx_bi-do-ho-lo-tui-1kg",
+   "ten": "Bí đỏ hồ lô",
+   "cua": "Bách hóa Xanh",
+   "donVi": "500g",
+   "gia": 7000,
+   "giaGoc": 9650,
+   "giam": "-27%",
+   "ghi": "Còn 36 kg giá Flash Sale · Tối đa 10 sp/đơn",
+   "tang": false,
+   "url": "https://www.bachhoaxanh.com/cu/bi-do-ho-lo-tui-1kg",
+   "anh": "https://img.bhxwork.vn/imgt/bhx/f_webp,fit_outside,quality_95,s_384x384/https://cdnv2.tgdd.vn/bhx-static/bhx/Products/Images/8785/233887/bhx/bi-do-ho-lo-tui-1kg_202509111317287438.jpg"
+  },
+  {
+   "id": "bhx_bau-sao-tui-1kg",
+   "ten": "Bầu sao",
+   "cua": "Bách hóa Xanh",
+   "donVi": "500g",
+   "gia": 8500,
+   "giaGoc": 9300,
+   "giam": "-9%",
+   "ghi": "Còn 23 kg giá Flash Sale · Tối đa 10 sp/đơn",
+   "tang": false,
+   "url": "https://www.bachhoaxanh.com/cu/bau-sao-tui-1kg",
+   "anh": "https://img.bhxwork.vn/imgt/bhx/f_webp,fit_outside,quality_95,s_384x384/https://cdnv2.tgdd.vn/bhx-static/bhx/Products/Images/8785/233898/bhx/bau-sao-tui-1kg_202507040913130044.jpg"
+  },
+  {
+   "id": "bhx_bi-xanh-tui-1kg",
+   "ten": "Bí xanh",
+   "cua": "Bách hóa Xanh",
+   "donVi": "500g",
+   "gia": 8500,
+   "giaGoc": 9050,
+   "giam": "-6%",
+   "ghi": "Còn 41 kg giá Flash Sale · Tối đa 10 sp/đơn",
+   "tang": false,
+   "url": "https://www.bachhoaxanh.com/cu/bi-xanh-tui-1kg",
+   "anh": "https://img.bhxwork.vn/imgt/bhx/f_webp,fit_outside,quality_95,s_384x384/https://cdnv2.tgdd.vn/bhx-static/bhx/Products/Images/8785/233895/bhx/bi-xanh-tui-1kg_202507040912036256.jpg"
+  }
+ ]
+}

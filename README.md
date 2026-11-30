@@ -21,6 +21,10 @@ Trang tĩnh (HTML + CSS + JS, không cần build), chạy trên GitHub Pages:
     - Cần trình duyệt (Playwright, danh sách tải bằng JavaScript): ActiUp (`/vi/events/sports`, lật trang tới khi gặp trang toàn giải đã qua), vRace (`/su-kien`). Máy không có Playwright thì 2 nguồn này báo lỗi, giữ dữ liệu cũ, các nguồn khác vẫn chạy.
     - iRace Online, VietRace365, vRace là giải online: loại `online`, trang mặc định ẩn, chọn "Chỉ giải online" hoặc "Tất cả" để xem.
   - `.github/workflows/quet-giai.yml`: chạy script lúc 05:00 mỗi ngày và commit nếu có thay đổi (chạy tay ở tab Actions). Một trang lỗi thì giữ giải cũ của trang đó tối đa 14 ngày.
+- `qua/`: **Lịch bào quà**. Chương trình tặng quà, miễn phí, 0đ, hàng giá dưới 10.000đ ở TP.HCM. Tab Đang có (mặc định ẩn tin chỉ giảm giá), Hời dưới 10k (sản phẩm), Đã lưu (Lưu / Đã bào xong, tự ghi chương trình), Danh bạ cửa hàng (~50 chuỗi). Đồng bộ ở `habits/qua_<uid>`.
+  - `scripts/quet_qua.py`: Google News RSS (10 câu tìm gom theo nhóm chuỗi + 3 câu chung "check-in nhận quà", "khai trương tặng", "đồng giá 1.000đ"; nghỉ 6 giây giữa các lần, bị 429 thì chờ 60 giây), Co.opmart (`/tin-khuyen-mai`, đọc hạn trong bài), Circle K (ưu đãi tháng), Bách hóa Xanh (Playwright, `/khuyen-mai`, giữ sản phẩm < 10.000đ hoặc có "tặng"). Lọc bằng chữ còn dấu (bỏ dấu thì "đám tang" thành "tặng"); bỏ tin bắt bớ, từ thiện, tỉnh khác, nước ngoài, bài cẩm nang. Tin không rõ hạn giữ 21 ngày. Chạy thử: `python scripts/quet_qua.py --thu`.
+  - `.github/workflows/quet-qua.yml`: chạy lúc 05:30 mỗi ngày, commit `qua/du-lieu.json` nếu có thay đổi.
+  - Không quét được: Long Châu (Cloudflare chặn trình duyệt tự động), WinMart (phải chọn cửa hàng), Lotte Mart, Kingfoodmart (không có giá trong trang) - chỉ có link trong danh bạ và tin báo.
 - `bai-tap-data.js`: thư viện bài tập dùng chung (hình động, nội dung, buổi mẫu) cho `bai-tap-bo-tro.html` và `tap/`.
 - `ke-hoach-nha-minh.html`: kế hoạch chung của hai vợ chồng (tập luyện, lịch chung, việc nhà, bữa ăn, thói quen). Đăng nhập bằng Google, dữ liệu lưu trên Firebase Firestore nên hai người thấy cùng một dữ liệu.
 

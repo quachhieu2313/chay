@@ -2,5 +2,6 @@
 *.json
 # Dữ liệu giải chạy do scripts/quet_giai.py tạo (công khai, không phải dữ liệu cá nhân)
 !giai/du-lieu.json
+!qua/du-lieu.json
 
 __pycache__/
