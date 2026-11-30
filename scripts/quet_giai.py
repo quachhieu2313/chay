@@ -113,9 +113,15 @@ def loai_cua(*chu):
     return 'road'
 
 
+def _vung(noi, ten):
+    # Măng Đen nay thuộc Quảng Ngãi: trang ghi 'Quảng Ngãi' nhưng tên giải có 'Măng Đen' thì vẫn là Tây Nguyên
+    v, vt = vung_cua(noi), vung_cua(ten)
+    return vt if vt == 'tay-nguyen' else (v or vt)
+
+
 def _giai(nguon, url, ten, ngay, den=None, noi='', loai='', km=None, gia=None, anh='', nuoc='VN'):
     return {'ten': ten.strip(), 'ngay': ngay.isoformat(), 'den': (den or ngay).isoformat(), 'noi': noi.strip(),
-            'vung': (vung_cua(noi) or vung_cua(ten)) if nuoc == 'VN' else 'nuoc-ngoai', 'loai': loai or loai_cua(ten),
+            'vung': _vung(noi, ten) if nuoc == 'VN' else 'nuoc-ngoai', 'loai': loai or loai_cua(ten),
             'km': km or [], 'gia': gia, 'anh': anh, 'link': [{'nguon': nguon, 'url': url}]}
 
 
@@ -301,8 +307,97 @@ def quet_irace():
         mg = re.search(r'([\d.]+)\s*đ', nhan)
         gia = int(mg.group(1).replace('.', '')) if mg else None
         anh = re.search(r'data-src="([^"]+)"', t)
-        g = _giai('iRace', mu.group(1), ten, ngay[0], ngay[-1], noi, 'online', cu_ly([ten]), gia, anh.group(1) if anh else '')
+        g = _giai('iRace Online', mu.group(1), ten, ngay[0], ngay[-1], noi, 'online', cu_ly([ten]), gia, anh.group(1) if anh else '')
         ra.append(_online(g))
+    return ra
+
+
+def _cu_ly_trong(chu):
+    """Cự ly ghi trong bài giới thiệu: chỉ đọc đoạn ngay sau chữ 'cự ly' để khỏi bắt nhầm số khác."""
+    b = bo_dau(sach(re.sub(r'<!--.*?-->', ' ', chu, flags=re.S)))  # TikPik để sót lịch trình giải khác trong comment
+    return cu_ly([b[m.end():m.end() + 160] for m in re.finditer(r'cu ly', b)])
+
+
+# ---------- iRace.vn (giải chạy thật toàn quốc) ----------
+# Danh sách ở /su-kien/ tải bằng JavaScript, nên đọc sitemap sự kiện công khai (dành cho máy tìm kiếm),
+# chỉ mở các trang giải sửa trong ~10 tháng gần đây, lấy ngày từ JSON-LD Event của từng trang.
+def quet_irace_vn(so_ngay=300):
+    s = ''.join(tai(u) for u in re.findall(r'<loc>(https://irace\.vn/ajde_events-sitemap\d*\.xml)</loc>',
+                                               tai('https://irace.vn/sitemap_index.xml')))
+    moc = (HOM_NAY - timedelta(days=so_ngay)).isoformat()
+    url_ds = [u for u, m in re.findall(r'<loc>(https://irace\.vn/su-kien/[^<]+)</loc>.*?<lastmod>([^<]+)', s, re.S) if m >= moc]
+    ra, da_co = [], set()
+    for url in dict.fromkeys(url_ds):
+        time.sleep(NGHI_GIAY / 2)
+        try:
+            t = tai(url)
+        except RuntimeError as e:
+            print(f'  [irace.vn] {e}', file=sys.stderr)
+            continue
+        ev = _ld_sportsevent(t) or {}
+        def _iso(k):
+            m = re.match(r'(\d{4})-(\d{1,2})-(\d{1,2})', str(ev.get(k, '')))
+            return date(*map(int, m.groups())) if m else None
+        tu, den = _iso('startDate'), _iso('endDate')
+        chu = sach(t)
+        if not tu:
+            d = _dmy((re.search(r'Thời gian:\s*([^|]{0,40})', chu) or [None, ''])[1])
+            tu = d[0] if d else None
+        if not tu or (den or tu) < HOM_NAY or 'Online' in str(ev.get('eventAttendanceMode', '')):
+            continue
+        if den and (den - tu).days > 7:  # 'thử thách' kéo dài hàng tháng (thực chất chạy online), không phải giải
+            continue
+        ten = sach(ev.get('name', '')) or sach((re.search(r'<title>(.*?)</title>', t, re.S) or [None, ''])[1]).split(' - ')[0]
+        noi = sach((re.search(r'Địa điểm:\s*(.{0,80}?)(?:\s+Bảng giá|\s+Thông tin|\s+Giới thiệu|\s+Xem thêm|$)', chu) or [None, ''])[1])
+        if not noi:
+            loc = ev.get('location') or []
+            loc = loc[0] if isinstance(loc, list) and loc else loc
+            if isinstance(loc, dict):
+                noi = sach((loc.get('address') or {}).get('streetAddress', '') if isinstance(loc.get('address'), dict) else '') or sach(loc.get('name', ''))
+        km = cu_ly([(re.search(r'Cự ly:\s*([^:]{0,80}?)\s*Thời gian', chu) or [None, ''])[1]]) or _cu_ly_trong(t[:200000])
+        loai_txt = (re.search(r'Thể loại:\s*(\S+\s*\S*)', chu) or [None, ''])[1]
+        anh = ev.get('image') if isinstance(ev.get('image'), str) else ''
+        khoa = frozenset(_tu(ten))
+        if any(k == khoa and abs((n - tu).days) <= 7 for k, n in da_co):  # cùng 1 giải đăng 2 trang
+            continue
+        da_co.add((khoa, tu))
+        ra.append(_giai('iRace', url, ten, tu, max(den or tu, tu), noi, loai_cua(loai_txt, ten), km, None, anh))
+    return ra
+
+
+# ---------- TikPik (1 trang liệt kê mọi sự kiện; mở trang từng giải sắp tới để lấy cự ly) ----------
+def quet_tikpik():
+    s = tai('https://tikpik.vn/events/')
+    ra, da_xem = [], set()
+    for c in re.split(r'<div class="bg-white rounded-lg shadow-md', s)[1:]:
+        mu = re.search(r'href="(/events/[^"]+)"', c)
+        if not mu or mu.group(1) in da_xem:
+            continue
+        da_xem.add(mu.group(1))
+        o = [sach(x.split('>', 1)[1]) for x in re.sub(r'<svg.*?</svg>', '', c, flags=re.S).split('<') if '>' in x]
+        o = [x for x in o if x]
+        ngay = next((d for x in o if re.fullmatch(r'\d{1,2}/\d{1,2}/\d{4}.*', x) for d in _dmy(x)), None)
+        if not ngay or ngay < HOM_NAY or len(o) < 4 or o[0] not in ('Road Running', 'Trail Running'):
+            continue  # 'Training Challenge' = thử thách online của câu lạc bộ, bỏ
+        i = 2 if o[1] in ('Còn vé', 'Hết vé', 'Sắp mở bán', 'Đã kết thúc') or 'PIN' in o[1] else 1
+        if 'kết thúc' in o[1] or 'PIN' in o[1]:
+            continue
+        ten, noi = o[i], o[i + 1]
+        noi = ', '.join(dict.fromkeys(x.strip() for x in noi.split(',')))  # 'Hà Nội, Hà Nội' -> 'Hà Nội'
+        gia = next((int(o[k + 1].replace('.', '')) for k in range(len(o) - 1)
+                    if o[k] == 'Giá từ' and re.fullmatch(r'[\d.]+', o[k + 1])), None)
+        url = 'https://tikpik.vn' + mu.group(1)
+        km = []
+        time.sleep(NGHI_GIAY / 2)
+        try:
+            km = _cu_ly_trong(tai(url))
+        except RuntimeError as e:
+            print(f'  [tikpik] {e}', file=sys.stderr)
+        anh = re.search(r'<img src="([^"]+)"', c)
+        nuoc = 'NN' if NUOC_NGOAI.search(bo_dau(noi)) or re.search(r'siem reap', bo_dau(noi)) else 'VN'
+        ra.append(_giai('TikPik', url, ten, ngay, ngay, noi,
+                        'trail' if o[0] == 'Trail Running' else loai_cua(ten), km, gia,
+                        ('https://tikpik.vn' + anh.group(1)) if anh and anh.group(1).startswith('/') else (anh.group(1) if anh else ''), nuoc))
     return ra
 
 
@@ -433,18 +528,35 @@ def quet_vrace():
 NGUON = [('Pace8', 'https://pace8.vn/su-kien', quet_pace8),
          ('EnjoySport', 'https://enjoysport.vn/vi/events', quet_enjoysport),
          ('5BIB', 'https://5bib.com/giai-chay', quet_5bib),
-         ('iRace', 'https://app.irace.vn/', quet_irace),
+         ('iRace', 'https://irace.vn/su-kien/', quet_irace_vn),
+         ('TikPik', 'https://tikpik.vn/events/', quet_tikpik),
+         ('iRace Online', 'https://app.irace.vn/', quet_irace),
          ('VietRace365', 'https://vietrace365.vn/races/running-races', quet_vietrace365),
          ('ActiUp', 'https://actiup.net/vi/events/sports', quet_actiup),
          ('vRace', 'https://vrace.com.vn/su-kien', quet_vrace)]
 
 
 # ---------- Gộp giải trùng giữa các trang ----------
-BO_TU = {'giai', 'chay', 'run', 'race', 'marathon', 'the', 'va', 'and', 'vietnam', 'viet', 'nam', 'tp', 'thanh', 'pho'}
+BO_TU = {'giai', 'chay', 'run', 'race', 'marathon', 'the', 'va', 'and', 'vietnam', 'viet', 'nam', 'tp', 'thanh', 'pho',
+         'quoc', 'te', 'mua', 'thu', 'legacy', 'in', 'of'}
+# Trang tiếng Anh, trang tiếng Việt: quy về cùng 1 cách viết trước khi so tên
+# Chỉ trùng tên thành phố (vd 'Hồ Chí Minh') thì chưa đủ để coi là 1 giải
+TU_YEU = {'ho', 'chi', 'minh', 'ha', 'noi', 'sai', 'gon', 'da', 'nang', 'long', 'bay', 'hcm', 'night', 'half', 'trail', 'ultra', 'kids'}
+DONG_NGHIA = [(r'\binternational\b', 'quoc te'), (r'\bheritage\b', 'di san'), (r'\bcity\b', 'thanh pho'),
+              (r'\bdanang\b', 'da nang'), (r'\bhalong\b', 'ha long'), (r'\bhanoi\b', 'ha noi'), (r'\bdalat\b', 'da lat'),
+              (r'\bsaigon\b', 'sai gon'), (r'\bhcmc\b', 'ho chi minh')]
 
 
 def _tu(ten):
-    return {w for w in re.findall(r'[a-z0-9]+', bo_dau(ten)) if not re.fullmatch(r'20\d\d', w) and w not in BO_TU} or {bo_dau(ten)}
+    b = bo_dau(ten)
+    for a, c in DONG_NGHIA:
+        b = re.sub(a, c, b)
+    return {w for w in re.findall(r'[a-z0-9]+', b) if not re.fullmatch(r'20\d\d|\d', w) and w not in BO_TU} or {b}
+
+
+def _loi(ten):
+    """Tên chính, bỏ phụ đề sau dấu gạch: 'Nghệ An Legacy Marathon – Dấu chân quê Bác' -> {nghe, an}."""
+    return _tu(re.split(r'\s[-–—:|]\s', ten)[0])
 
 
 def ma_giai(g):
@@ -467,7 +579,10 @@ def gop(ds):
             if (h['loai'] == 'online') != (g['loai'] == 'online'):  # giải online ăn theo giải thật (vd 5KM Virtual Run ...) thì để riêng
                 continue
             th = _tu(h['ten'])
-            if len(tu & th) / len(tu | th) >= 0.5 or tu <= th or th <= tu:
+            lg, lh = _loi(g['ten']), _loi(h['ten'])
+            if tu != th and not ((tu | lg) & (th | lh)) - TU_YEU:
+                continue
+            if len(tu & th) / len(tu | th) >= 0.5 or tu <= th or th <= tu or                     (len(lg) >= 2 and lg <= th) or (len(lh) >= 2 and lh <= tu):
                 cung = h
                 break
         if not cung:
