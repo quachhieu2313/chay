@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-01T09:42+07:00",
+ "capNhat": "2026-12-01T13:48+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 21,
-   "luc": "2026-12-01T09:40+07:00"
+   "luc": "2026-12-01T13:46+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-01T09:41+07:00"
+   "luc": "2026-12-01T13:46+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 4,
-   "luc": "2026-12-01T09:41+07:00"
+   "luc": "2026-12-01T13:46+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 26,
-   "luc": "2026-12-01T09:42+07:00"
+   "luc": "2026-12-01T13:47+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 39,
-   "luc": "2026-12-01T09:42+07:00"
+   "luc": "2026-12-01T13:47+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 4,
-   "luc": "2026-12-01T09:42+07:00"
+   "luc": "2026-12-01T13:47+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-01T09:42+07:00"
+   "luc": "2026-12-01T13:47+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 26,
-   "luc": "2026-12-01T09:42+07:00"
+   "luc": "2026-12-01T13:48+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-01T09:42+07:00"
+   "luc": "2026-12-01T13:48+07:00"
   }
  ],
  "giai": [
@@ -198,7 +198,7 @@
    "vung": "online",
    "loai": "online",
    "km": [],
-   "gia": 99000,
+   "gia": 119000,
    "anh": "https://i.vrace.com.vn/2026/11/03/Thumbnail_5x3_1400x840px-179367972734.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=NZkmtzNA-PDRvihnOBu6zw",
    "link": [
     {
@@ -2199,6 +2199,79 @@
  },
  "boNho": {
   "irace": {
+   "https://irace.vn/su-kien/son-tra-city-trail/": {
+    "m": "2026-12-01T04:23:44+00:00",
+    "g": {
+     "ten": "Sơn Trà City Trail 2026",
+     "ngay": "2026-12-27",
+     "den": "2026-12-27",
+     "noi": "Sơn Trà, Đà Nẵng",
+     "vung": "trung",
+     "loai": "trail",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/08/son-tra-city-trail.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/son-tra-city-trail/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/can-tho-heritage-marathon/": {
+    "m": "2026-12-01T04:16:41+00:00",
+    "g": {
+     "ten": "Can Tho Heritage Marathon 2026",
+     "ngay": "2026-12-20",
+     "den": "2026-12-20",
+     "noi": "Cần Thơ",
+     "vung": "nam",
+     "loai": "road",
+     "km": [
+      4.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/02/gia-chay-can-tho.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/can-tho-heritage-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/run-for-the-heart/": {
+    "m": "2026-12-01T04:15:29+00:00",
+    "g": {
+     "ten": "Run For The Heart – Chạy Vì Trái Tim 2026",
+     "ngay": "2026-12-06",
+     "den": "2026-12-06",
+     "noi": "Công viên Yên Sở, Km 1.5 đường Pháp Vân, phường Yên Sở, Tp.Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      2.0,
+      5.0,
+      10.0
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/06/Banner-iRace-1.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/run-for-the-heart/"
+      }
+     ]
+    }
+   },
    "https://irace.vn/su-kien/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong/": {
     "m": "2026-11-29T07:09:03+00:00",
     "g": {
@@ -2290,30 +2363,6 @@
       {
        "nguon": "iRace",
        "url": "https://irace.vn/su-kien/samsung-galaxy-run-2026/"
-      }
-     ]
-    }
-   },
-   "https://irace.vn/su-kien/run-for-the-heart/": {
-    "m": "2026-11-09T02:28:28+00:00",
-    "g": {
-     "ten": "Run For The Heart – Chạy Vì Trái Tim 2026",
-     "ngay": "2026-12-06",
-     "den": "2026-12-06",
-     "noi": "Công viên Yên Sở, Km 1.5 đường Pháp Vân, phường Yên Sở, Tp.Hà Nội",
-     "vung": "bac",
-     "loai": "road",
-     "km": [
-      2.0,
-      5.0,
-      10.0
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2025/06/Banner-iRace-1.png",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/run-for-the-heart/"
       }
      ]
     }
@@ -2902,31 +2951,6 @@
      ]
     }
    },
-   "https://irace.vn/su-kien/son-tra-city-trail/": {
-    "m": "2026-08-27T02:54:32+00:00",
-    "g": {
-     "ten": "Sơn Trà City Trail 2026",
-     "ngay": "2026-12-27",
-     "den": "2026-12-27",
-     "noi": "Sơn Trà, Đà Nẵng",
-     "vung": "trung",
-     "loai": "trail",
-     "km": [
-      5.0,
-      10.0,
-      21.1,
-      42.2
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2026/08/son-tra-city-trail.png",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/son-tra-city-trail/"
-      }
-     ]
-    }
-   },
    "https://irace.vn/su-kien/run4real/": {
     "m": "2026-08-26T09:01:41+00:00",
     "g": null
@@ -3146,30 +3170,6 @@
       {
        "nguon": "iRace",
        "url": "https://irace.vn/su-kien/giai-chay-pocari-sweat-run/"
-      }
-     ]
-    }
-   },
-   "https://irace.vn/su-kien/can-tho-heritage-marathon/": {
-    "m": "2026-08-20T08:06:01+00:00",
-    "g": {
-     "ten": "Can Tho Heritage Marathon 2026",
-     "ngay": "2026-12-20",
-     "den": "2026-12-20",
-     "noi": "Cần Thơ",
-     "vung": "nam",
-     "loai": "road",
-     "km": [
-      4.0,
-      10.0,
-      21.1
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2021/02/gia-chay-can-tho.png",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/can-tho-heritage-marathon/"
       }
      ]
     }
@@ -5315,15 +5315,15 @@
    "https://tikpik.vn/events/giai-chay-tet-run-mien-nam-2027/": [
     21.1
    ],
-   "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": [
+   "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": [
+    1.5,
+    3.0,
     5.0,
     10.0,
     21.1,
     42.2
    ],
-   "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": [
-    1.5,
-    3.0,
+   "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": [
     5.0,
     10.0,
     21.1,
