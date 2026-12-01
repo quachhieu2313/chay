@@ -1,65 +1,103 @@
 {
- "capNhat": "2026-11-30T22:10+07:00",
+ "capNhat": "2026-12-01T09:42+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 21,
-   "luc": "2026-11-30T22:07+07:00"
+   "luc": "2026-12-01T09:40+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
-   "so": 7,
-   "luc": "2026-11-30T22:08+07:00"
+   "so": 6,
+   "luc": "2026-12-01T09:41+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 4,
-   "luc": "2026-11-30T22:08+07:00"
+   "luc": "2026-12-01T09:41+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 26,
-   "luc": "2026-11-30T22:09+07:00"
+   "luc": "2026-12-01T09:42+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 39,
-   "luc": "2026-11-30T22:10+07:00"
+   "luc": "2026-12-01T09:42+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 4,
-   "luc": "2026-11-30T22:10+07:00"
+   "luc": "2026-12-01T09:42+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-11-30T22:10+07:00"
+   "luc": "2026-12-01T09:42+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 26,
-   "luc": "2026-11-30T22:10+07:00"
+   "luc": "2026-12-01T09:42+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-11-30T22:10+07:00"
+   "luc": "2026-12-01T09:42+07:00"
   }
  ],
  "giai": [
   {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 2: CẦN THƠ",
+   "ngay": "2026-05-24",
+   "den": "2027-04-29",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/07/28/Thumbnail_5x3_1400x840px-178522342840.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=0oi1owERg6XcTro0KWqNjg",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-can-tho"
+    }
+   ],
+   "id": "2026-05-24_hanh-trinh-viet-nam-mua-3-chang-2-can-tho",
+   "lanDau": "2026-12-01T09:42+07:00"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 3: TP HỒ CHÍ MINH",
+   "ngay": "2026-06-18",
+   "den": "2027-04-29",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/07/28/Thumbnail_5x3_1400x840px-178522335770.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=AF0vg6BuYQrenRToTUXiUg",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-ho-chi-minh"
+    }
+   ],
+   "id": "2026-06-18_hanh-trinh-viet-nam-mua-3-chang-3-tp-ho-chi-minh",
+   "lanDau": "2026-12-01T09:42+07:00"
+  },
+  {
    "ten": "SẢI BƯỚC TỰ DO",
-   "ngay": "2026-07-06",
+   "ngay": "2026-07-05",
    "den": "2026-12-31",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -73,12 +111,12 @@
      "url": "https://vrace.com.vn/race/sai-buoc-tu-do"
     }
    ],
-   "id": "2026-07-06_sai-buoc-tu-do",
+   "id": "2026-07-05_sai-buoc-tu-do",
    "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH NON SÔNG - CHẶNG 1: DẤU CHÂN BÁCH VIỆT",
-   "ngay": "2026-07-10",
+   "ngay": "2026-07-09",
    "den": "2027-03-10",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -92,12 +130,12 @@
      "url": "https://vrace.com.vn/race/hanh-trinh-non-song-chang-1-dau-chan-bach-viet"
     }
    ],
-   "id": "2026-07-10_hanh-trinh-non-song-chang-1-dau-chan-bach-viet",
+   "id": "2026-07-09_hanh-trinh-non-song-chang-1-dau-chan-bach-viet",
    "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 CHẶNG 4: ĐÀ NẴNG",
-   "ngay": "2026-07-27",
+   "ngay": "2026-07-26",
    "den": "2027-04-30",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -111,12 +149,12 @@
      "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-da-nang"
     }
    ],
-   "id": "2026-07-27_hanh-trinh-viet-nam-mua-3-chang-4-da-nang",
+   "id": "2026-07-26_hanh-trinh-viet-nam-mua-3-chang-4-da-nang",
    "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 CHẶNG 5: NHA TRANG",
-   "ngay": "2026-08-11",
+   "ngay": "2026-08-10",
    "den": "2027-04-30",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -130,31 +168,12 @@
      "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-nha-trang"
     }
    ],
-   "id": "2026-08-11_hanh-trinh-viet-nam-mua-3-chang-5-nha-trang",
-   "lanDau": ""
-  },
-  {
-   "ten": "SCRG On the Move 2026",
-   "ngay": "2026-08-25",
-   "den": "2026-11-30",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/08/21/Thumbnail_5x3_1400x840px-178729555398.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=X6DNwAgByKx12_NJZcoa8A",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/scrg-on-the-move-2026"
-    }
-   ],
-   "id": "2026-08-25_scrg-on-the-move",
+   "id": "2026-08-10_hanh-trinh-viet-nam-mua-3-chang-5-nha-trang",
    "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH NON SÔNG - CHẶNG 2: NẮNG GIÓ BIỂN ĐÔNG",
-   "ngay": "2026-09-02",
+   "ngay": "2026-09-01",
    "den": "2027-03-31",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -168,7 +187,7 @@
      "url": "https://vrace.com.vn/race/hanh-trinh-non-song-chang-2-nang-gio-bien-dong"
     }
    ],
-   "id": "2026-09-02_hanh-trinh-non-song-chang-2-nang-gio-bien-dong",
+   "id": "2026-09-01_hanh-trinh-non-song-chang-2-nang-gio-bien-dong",
    "lanDau": ""
   },
   {
@@ -192,7 +211,7 @@
   },
   {
    "ten": "Yuanta Việt Nam: Bước chân Thịnh vượng 2026",
-   "ngay": "2026-09-21",
+   "ngay": "2026-09-20",
    "den": "2026-12-21",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -206,12 +225,12 @@
      "url": "https://vrace.com.vn/race/buoc-chan-thinh-vuong-2026"
     }
    ],
-   "id": "2026-09-21_yuanta-viet-nam-buoc-chan-thinh-vuong",
+   "id": "2026-09-20_yuanta-viet-nam-buoc-chan-thinh-vuong",
    "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 CHẶNG 6: VŨNG TÀU",
-   "ngay": "2026-09-28",
+   "ngay": "2026-09-27",
    "den": "2027-04-30",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -225,12 +244,12 @@
      "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-vung-tau"
     }
    ],
-   "id": "2026-09-28_hanh-trinh-viet-nam-mua-3-chang-6-vung-tau",
+   "id": "2026-09-27_hanh-trinh-viet-nam-mua-3-chang-6-vung-tau",
    "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 CHẶNG 7: QUY NHƠN",
-   "ngay": "2026-10-09",
+   "ngay": "2026-10-08",
    "den": "2027-04-30",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -244,12 +263,12 @@
      "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-quy-nhon"
     }
    ],
-   "id": "2026-10-09_hanh-trinh-viet-nam-mua-3-chang-7-quy-nhon",
+   "id": "2026-10-08_hanh-trinh-viet-nam-mua-3-chang-7-quy-nhon",
    "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH NON SÔNG - CHẶNG 3: THEO DÒNG PHÙ SA",
-   "ngay": "2026-10-29",
+   "ngay": "2026-10-28",
    "den": "2027-05-01",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -263,31 +282,12 @@
      "url": "https://vrace.com.vn/race/hanh-trinh-non-song-chang-3-theo-dong-phu-sa"
     }
    ],
-   "id": "2026-10-29_hanh-trinh-non-song-chang-3-theo-dong-phu-sa",
-   "lanDau": ""
-  },
-  {
-   "ten": "HFIC Run",
-   "ngay": "2026-10-30",
-   "den": "2026-11-30",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/10/29/Thumbnail_5x3_1400x840px-179326901861.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=tbGdOnl4Y4evt4aFsryjdw",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/hfic-run"
-    }
-   ],
-   "id": "2026-10-30_hfic-run",
+   "id": "2026-10-28_hanh-trinh-non-song-chang-3-theo-dong-phu-sa",
    "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 8: NGHỆ AN",
-   "ngay": "2026-11-11",
+   "ngay": "2026-11-10",
    "den": "2027-05-31",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -301,7 +301,7 @@
      "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-nghe-an"
     }
    ],
-   "id": "2026-11-11_hanh-trinh-viet-nam-mua-3-chang-8-nghe-an",
+   "id": "2026-11-10_hanh-trinh-viet-nam-mua-3-chang-8-nghe-an",
    "lanDau": ""
   },
   {
@@ -327,7 +327,7 @@
   },
   {
    "ten": "Giải chạy trực tuyến Herbalife - Road to VnExpress Marathon Hai Phong 2026",
-   "ngay": "2026-11-27",
+   "ngay": "2026-11-26",
    "den": "2026-12-27",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
@@ -341,7 +341,7 @@
      "url": "https://vrace.com.vn/race/giai-chay-truc-tuyen-herbalife-road-to-hai-phong-2026"
     }
    ],
-   "id": "2026-11-27_giai-chay-truc-tuyen-herbalife-road-to-vnexpress-m",
+   "id": "2026-11-26_giai-chay-truc-tuyen-herbalife-road-to-vnexpress-m",
    "lanDau": ""
   },
   {
@@ -365,8 +365,8 @@
   },
   {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-11-30",
-   "den": "2026-12-29",
+   "ngay": "2026-12-01",
+   "den": "2026-12-30",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -379,45 +379,7 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-11-30_believe-it-achieve-it",
-   "lanDau": ""
-  },
-  {
-   "ten": "Rise Again",
-   "ngay": "2026-11-30",
-   "den": "2026-12-29",
-   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": 299000,
-   "anh": "https://media.irace.com.vn/rise-again/irace_rise_again_banner_final@m.png",
-   "link": [
-    {
-     "nguon": "iRace Online",
-     "url": "https://app.irace.vn/rise-again"
-    }
-   ],
-   "id": "2026-11-30_rise-again",
-   "lanDau": ""
-  },
-  {
-   "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-11-30",
-   "den": "2026-12-29",
-   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": 199000,
-   "anh": "https://media.irace.com.vn/o/photos/race/2025/08/12/race-spin-run-together-challenge-your-limits-image@m.png",
-   "link": [
-    {
-     "nguon": "iRace Online",
-     "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
-    }
-   ],
-   "id": "2026-11-30_spin-run-together-challenge-your-limits",
+   "id": "2026-12-01_believe-it-achieve-it",
    "lanDau": ""
   },
   {
@@ -441,6 +403,44 @@
     }
    ],
    "id": "2026-12-01_gift-for-you-christmas",
+   "lanDau": ""
+  },
+  {
+   "ten": "Rise Again",
+   "ngay": "2026-12-01",
+   "den": "2026-12-30",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 299000,
+   "anh": "https://media.irace.com.vn/rise-again/irace_rise_again_banner_final@m.png",
+   "link": [
+    {
+     "nguon": "iRace Online",
+     "url": "https://app.irace.vn/rise-again"
+    }
+   ],
+   "id": "2026-12-01_rise-again",
+   "lanDau": ""
+  },
+  {
+   "ten": "Spin & Run Together - Challenge Your Limits",
+   "ngay": "2026-12-01",
+   "den": "2026-12-30",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 199000,
+   "anh": "https://media.irace.com.vn/o/photos/race/2025/08/12/race-spin-run-together-challenge-your-limits-image@m.png",
+   "link": [
+    {
+     "nguon": "iRace Online",
+     "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
+    }
+   ],
+   "id": "2026-12-01_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -685,19 +685,13 @@
     10.0,
     25.0,
     55.0,
-    75.0,
-    100.0,
     103.0,
     187.0,
     250.0
    ],
    "gia": 800000,
-   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/pshV9Sn7.png",
+   "anh": "https://irace.vn/wp-content/uploads/2024/02/prenn-trail-summit.webp",
    "link": [
-    {
-     "nguon": "EnjoySport",
-     "url": "https://enjoysport.vn/vi/event/prenn-trail-summit"
-    },
     {
      "nguon": "ActiUp",
      "url": "https://actiup.net/vi/event/prenn-trail-summit-2026"
@@ -1114,7 +1108,7 @@
     10.0,
     21.1
    ],
-   "gia": 709000,
+   "gia": 869000,
    "anh": "https://tikpik.vn/media/uploads/2026/11/27/1_AnhDaiDien_400x200_1_40f50ee1.webp",
    "link": [
     {
@@ -1461,7 +1455,7 @@
     35.0,
     50.0
    ],
-   "gia": 690000,
+   "gia": 760000,
    "anh": "https://tikpik.vn/media/uploads/2026/11/19/Banner_-_DHSpring__dfc3e957_975f964b.webp",
    "link": [
     {
@@ -2098,7 +2092,6 @@
   "https://enjoysport.vn/vi/event/kalaw-ultra-trail-run-2027": "",
   "https://enjoysport.vn/vi/event/mang-den-lala-trail-2027": "",
   "https://enjoysport.vn/vi/event/mang-den-ultra-trail-2027": "",
-  "https://enjoysport.vn/vi/event/prenn-trail-summit": "",
   "https://enjoysport.vn/vi/event/unique-vietnam-sea-sportival-2027": "",
   "https://enjoysport.vn/vi/event/unique111-vietnam-sea-sportival-2027": "",
   "https://irace.vn/su-kien/angkor-trail-2027/": "",
@@ -2193,14 +2186,14 @@
   "https://vrace.com.vn/race/hanh-trinh-non-song-chang-1-dau-chan-bach-viet": "",
   "https://vrace.com.vn/race/hanh-trinh-non-song-chang-2-nang-gio-bien-dong": "",
   "https://vrace.com.vn/race/hanh-trinh-non-song-chang-3-theo-dong-phu-sa": "",
+  "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-can-tho": "2026-12-01T09:42+07:00",
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-da-nang": "",
+  "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-ho-chi-minh": "2026-12-01T09:42+07:00",
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-nghe-an": "",
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-nha-trang": "",
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-quy-nhon": "",
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-vung-tau": "",
-  "https://vrace.com.vn/race/hfic-run": "",
   "https://vrace.com.vn/race/sai-buoc-tu-do": "",
-  "https://vrace.com.vn/race/scrg-on-the-move-2026": "",
   "https://vrace.com.vn/race/shopeefood-megafest-2026": "",
   "https://vrace.com.vn/race/siberien-wellness-run": ""
  },
@@ -5322,15 +5315,15 @@
    "https://tikpik.vn/events/giai-chay-tet-run-mien-nam-2027/": [
     21.1
    ],
-   "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": [
-    1.5,
-    3.0,
+   "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": [
     5.0,
     10.0,
     21.1,
     42.2
    ],
-   "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": [
+   "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": [
+    1.5,
+    3.0,
     5.0,
     10.0,
     21.1,
