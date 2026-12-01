@@ -60,6 +60,25 @@ details.them summary{cursor:pointer;font-weight:600}
 .lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:10px 0}
 .f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mut)}
 .note{color:var(--mut);font-size:13px}
+.fs{border:2px solid var(--warn);border-radius:14px;padding:12px 14px 6px;margin:0 0 16px}
+.fs h2{font-size:24px;margin:0 0 2px}
+.fs .note{margin:0 0 6px}
+.fsi{display:grid;grid-template-columns:70px 1fr;gap:2px 12px;padding:10px 0;border-top:1px solid var(--line)}
+.fsi .gio{text-align:center;font-family:"Barlow Condensed",sans-serif;line-height:1}
+.fsi .gio b{display:block;font-size:24px}.fsi .gio small{display:block;color:var(--mut);font:500 12px/1.3 "Be Vietnam Pro",sans-serif}
+.fsi h3{font-size:19px}
+.fsi .dg{font-weight:700;color:var(--trk);font-size:14px;margin:2px 0}
+.fsi.gan .dg{color:var(--warn)}.fsi.mo .dg{color:var(--p2)}
+.fsi .gc{color:var(--mut);font-size:14px;margin:0}
+.fsi .hd{margin-top:4px}
+.fsr{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
+.fsc{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;background:var(--bg);border:1px solid var(--warn);border-radius:999px;padding:3px 4px 3px 10px}
+.fsc.qua{opacity:.55;border-color:var(--line)}
+.fsc button{border:0;background:none;color:var(--mut);font:inherit;cursor:pointer;padding:2px 6px;border-radius:999px}
+.fsc button:hover{color:var(--ink);background:var(--pan)}
+.fsf{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px;align-items:end;background:var(--bg);border-radius:10px;padding:10px;margin-top:6px}
+.fsf .w{grid-column:1/-1}
+.fsf .nut{display:flex;gap:6px;grid-column:1/-1}
 @media (max-width:520px){.card{grid-template-columns:52px 1fr;padding:12px}.ngay b{font-size:28px}.cach{margin-left:0}.con{margin-left:0;width:100%}}
 </style>
 </head>
@@ -70,6 +89,7 @@ details.them summary{cursor:pointer;font-weight:600}
   <h1>Lịch giải chạy</h1>
   <p class="lede">Giải chạy sắp diễn ra ở Việt Nam, tự cập nhật mỗi giờ từ các trang bán vé (Pace8, iRace, TikPik, EnjoySport, 5BIB, ActiUp) và giải online (iRace Online, VietRace365, vRace). Tab Mới nhất báo giải vừa mở bán để kịp giá early bird. Đánh dấu giải quan tâm hoặc đã đăng ký, rồi thêm thẳng vào lịch tập.</p>
   <p class="src" id="src">Đang tải…</p>
+  <section class="fs" id="fs" aria-label="Lịch mở bán sắp tới" hidden></section>
   <div class="tabs" role="tablist">
     <button type="button" role="tab" data-tab="tat-ca" aria-selected="true">Sắp diễn ra <span class="n" id="n-all"></span></button>
     <button type="button" role="tab" data-tab="moi" aria-selected="false">Mới nhất <span class="n" id="n-moi"></span></button>
@@ -134,6 +154,16 @@ function tatCa(){
   return[...m.values()].sort((a,b)=>{const x=hien(a),y=hien(b);return x<y?-1:x>y?1:a.ten<b.ten?-1:1});
 }
 const tt=id=>(S.danh[id]||{}).tt||'';
+/* Lịch flash sale / mở bán do người dùng ghi: S.danh[id].fs=[{t:'YYYY-MM-DDTHH:MM',gc}] (giờ trên máy). Khung ghim đầu trang giữ tới 2 giờ sau giờ mở. */
+const fsOf=id=>((S.danh[id]||{}).fs||[]).slice().sort((a,b)=>a.t<b.t?-1:1);
+const coFs=id=>fsOf(id).length>0;
+const tDate=t=>new Date(+t.slice(0,4),+t.slice(5,7)-1,+t.slice(8,10),+t.slice(11,13),+t.slice(14,16));
+const fsGio=t=>t.slice(11,16)+' '+THU[tDate(t).getDay()]+' '+(+t.slice(8,10))+'/'+(+t.slice(5,7));
+const CON_MO=2*36e5;
+function fsDem(t){const ms=tDate(t)-Date.now();if(ms<=0)return ms>-CON_MO?'Đang mở bán':'Đã qua';
+  const p=Math.floor(ms/6e4),d=Math.floor(p/1440),h=Math.floor(p%1440/60),m=p%60;
+  return 'Còn '+(d?d+' ngày'+(h?' '+h+' giờ':''):h?h+' giờ'+(m?' '+m+' phút':''):Math.max(1,m)+' phút')}
+let FSMO='';
 function kmNhom(g,v){const k=g.km||[];if(!v)return true;if(!k.length)return false;
   if(v==='10')return k.some(x=>x<=10.5);if(v==='21')return k.some(x=>x>=20&&x<=22);if(v==='42')return k.some(x=>x>=41&&x<=43);return k.some(x=>x>43)}
 function locDs(ds){
@@ -178,13 +208,38 @@ function the(g,moi){
     <div class="hd">
       <button class="btn${t==='qt'?' on':''}" type="button" data-a="qt" data-id="${esc(g.id)}" style="--c:var(--p2)" aria-pressed="${t==='qt'}">${t==='qt'?'★ Quan tâm':'☆ Quan tâm'}</button>
       <button class="btn${t==='dk'?' on':''}" type="button" data-a="dk" data-id="${esc(g.id)}" style="--c:var(--trk)" aria-pressed="${t==='dk'}">${t==='dk'?'✓ Đã đăng ký':'Đã đăng ký'}</button>
-      ${nguon}${g.tu?`<button class="btn" type="button" data-a="xoaTu" data-id="${esc(g.id)}">Xoá</button>`:''}
+      ${nguon}${qua?'':`<button class="btn" type="button" data-a="fsMo" data-id="${esc(g.id)}" aria-expanded="${FSMO===g.id}">⚡ Flash sale</button>`}${g.tu?`<button class="btn" type="button" data-a="xoaTu" data-id="${esc(g.id)}">Xoá</button>`:''}
       ${qua?'':`<span class="con">${con<=0?(g.loai==='online'?'Đang diễn ra, còn '+(soNgay(TODAY,g.den)+1)+' ngày':'Đang diễn ra'):con===1?'Ngày mai':'Còn '+con+' ngày'}</span>`}
     </div>
     ${t==='dk'&&!qua?`<div class="ghi">Chạy cự ly <select data-a="cl" data-id="${esc(g.id)}" aria-label="Cự ly đăng ký">${(km.length?km:[clChon]).map(k=>`<option value="${k}"${k===clChon?' selected':''}>${fmtKm(k)} km</option>`).join('')}</select>
       ${g.loai==='online'?'':`<a class="btn" href="${esc(linkTap(g,clChon))}">Thêm vào lịch tập →</a>`}<button class="btn" type="button" data-a="ics1" data-id="${esc(g.id)}">Lưu vào lịch điện thoại</button></div>`:''}
+    ${qua?'':vFsThe(g)}
   </article>`;
 }
+function vFsThe(g){
+  const now=Date.now(),ds=fsOf(g.id).filter(f=>tDate(f.t)-now>-864e5),id=esc(g.id);
+  let h=`<div class="fsr">${ds.map(f=>`<span class="fsc${tDate(f.t)-now<-CON_MO?' qua':''}">⚡ ${esc(fsGio(f.t))}${f.gc?' · '+esc(f.gc):''}<button type="button" data-a="fsXoa" data-id="${id}" data-t="${esc(f.t)}" aria-label="Xoá lịch mở bán ${esc(fsGio(f.t))}">✕</button></span>`).join('')}</div>`;
+  if(!ds.length)h='';
+  if(FSMO===g.id)h+=`<div class="fsf">
+      <label class="f">Ngày mở bán<input type="date" id="fs-ngay" min="${TODAY}" max="${esc(g.ngay)}"></label>
+      <label class="f">Giờ<input type="time" id="fs-gio" value="12:00"></label>
+      <label class="f w">Ghi chú: giá, cự ly, số suất, mã giảm giá<input type="text" id="fs-gc" maxlength="80" placeholder="VD: 21 km 590k, 200 suất đầu"></label>
+      <div class="nut"><button class="btn on" type="button" data-a="fsLuu" data-id="${id}" style="--c:var(--warn)">Lưu</button><button class="btn" type="button" data-a="fsMo" data-id="${id}">Huỷ</button></div></div>`;
+  return h;
+}
+/* Khung ghim đầu trang: các đợt mở bán sắp tới của mọi giải, gần nhất trước */
+function vFs(){
+  const now=Date.now(),ds=[];
+  for(const g of tatCa())for(const f of fsOf(g.id))if(tDate(f.t)-now>-CON_MO)ds.push({g,f});
+  ds.sort((a,b)=>a.f.t<b.f.t?-1:1);
+  if(!ds.length)return '';
+  return `<h2>⚡ Lịch mở bán sắp tới</h2><p class="note">Flash sale, early bird đã ghi. Mở trang bán vé sớm vài phút, đăng nhập và điền sẵn thông tin.</p>`+ds.map(({g,f})=>{
+    const ms=tDate(f.t)-now,l=(g.link||[]).find(z=>safeUrl(z.url));
+    return `<div class="fsi${ms<=0?' mo':ms<864e5?' gan':''}"><div class="gio"><small>${THU[tDate(f.t).getDay()]}</small><b>${+f.t.slice(8,10)}/${+f.t.slice(5,7)}</b><small>${f.t.slice(11,16)}</small></div>
+      <div><h3>${esc(g.ten)}</h3><p class="dg" data-fs="${esc(f.t)}">${fsDem(f.t)}</p>${f.gc?`<p class="gc">${esc(f.gc)}</p>`:''}
+      <div class="hd">${l?`<a class="btn" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">Mua vé ở ${esc(l.nguon)} ↗</a>`:''}<button class="btn" type="button" data-a="fsIcs" data-id="${esc(g.id)}" data-t="${esc(f.t)}">Đặt nhắc trên điện thoại</button></div></div></div>`}).join('');
+}
+function veFs(){const el=$('#fs');if(!el)return;const h=vFs();el.innerHTML=h;el.hidden=!h}
 function vTatCa(){
   const all=tatCa().filter(g=>g.den>=TODAY&&!g.tu),ds=locDs(all);
   if(!DATA.giai.length)return '<p class="trong">Chưa có dữ liệu giải. Kiểm tra lại sau khi bản quét đầu tiên chạy xong.</p>';
@@ -207,7 +262,7 @@ function vMoi(){
   return h;
 }
 function vCuaToi(){
-  const ds=tatCa().filter(g=>tt(g.id)||g.tu);
+  const ds=tatCa().filter(g=>tt(g.id)||g.tu||coFs(g.id));
   if(!ds.length)return '<p class="trong">Chưa có giải nào. Bấm ☆ Quan tâm hoặc Đã đăng ký ở tab Sắp diễn ra, hoặc thêm giải ở cuối trang.</p>';
   const sap=ds.filter(g=>g.den>=TODAY),qua=ds.filter(g=>g.den<TODAY).reverse();
   let h='';
@@ -233,14 +288,15 @@ function render(){
   $('#src').innerHTML=vSrc();
   $('#n-all').textContent=tatCa().filter(g=>g.den>=TODAY&&!g.tu&&g.loai!=='online').length;
   $('#n-moi').textContent=tatCa().filter(g=>!g.tu&&g.den>=TODAY&&g.loai!=='online'&&laMoi(g,1)).length||'';
-  $('#n-me').textContent=tatCa().filter(g=>(tt(g.id)||g.tu)&&g.den>=TODAY).length;
+  $('#n-me').textContent=tatCa().filter(g=>(tt(g.id)||g.tu||coFs(g.id))&&g.den>=TODAY).length;
+  veFs();
   document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===TAB)));
   $('#ds').innerHTML=TAB==='tat-ca'?vTatCa():TAB==='moi'?vMoi():vCuaToi();
   if(fl){const e=document.querySelector(`[data-l="${fl}"]`);if(e){e.focus();if(pos!=null&&e.setSelectionRange)try{e.setSelectionRange(pos,pos)}catch(_){}}}
 }
 function danhDau(id,loai){
   const g=tatCa().find(x=>x.id===id);if(!g)return;
-  if(tt(id)===loai){delete S.danh[id]}
+  if(tt(id)===loai){const x=S.danh[id];if(x.fs&&x.fs.length)delete x.tt;else delete S.danh[id]}
   else{const{tu:_t,cu:_c,...snap}=g;S.danh[id]={...(S.danh[id]||{}),tt:loai,snap}}
   save();render();
 }
@@ -258,6 +314,16 @@ function ics(ds){
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));
   a.download=ds.length===1?'giai-'+ds[0].ngay+'.ics':'giai-da-dang-ky.ics';document.body.appendChild(a);a.click();a.remove();
 }
+/* .ics cho 1 đợt mở bán: sự kiện 30 phút đúng giờ mở, nhắc trước 1 ngày, 1 giờ và 10 phút */
+function icsFs(g,f){
+  const e=s=>String(s||'').replace(/[\\;,]/g,m=>'\\'+m).replace(/\n/g,'\\n'),z=d=>d.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+  const t=tDate(f.t),l=(g.link||[]).map(x=>safeUrl(x.url)).filter(Boolean)[0]||'',al=(tr,s)=>['BEGIN:VALARM','TRIGGER:'+tr,'ACTION:DISPLAY','DESCRIPTION:'+e(s),'END:VALARM'];
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//chay//lich-giai//VI','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:'+e(g.id+'-'+f.t)+'@chay-giai-fs','DTSTAMP:'+z(new Date()),
+    'DTSTART:'+z(t),'DTEND:'+z(new Date(+t+18e5)),'SUMMARY:'+e('⚡ Mở bán vé: '+g.ten),'DESCRIPTION:'+e([f.gc,l].filter(Boolean).join('\n')),...(l?['URL:'+l]:[]),
+    ...al('-P1D','Mai mở bán vé '+g.ten),...al('-PT1H','1 giờ nữa mở bán vé '+g.ten),...al('-PT10M','10 phút nữa mở bán vé '+g.ten),'END:VEVENT','END:VCALENDAR'];
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));
+  a.download='mo-ban-'+f.t.slice(0,10)+'.ics';document.body.appendChild(a);a.click();a.remove();
+}
 document.addEventListener('click',e=>{
   const tab=e.target.closest('[data-tab]');if(tab){TAB=tab.dataset.tab;render();return}
   const a=e.target.closest('button[data-a]');if(!a)return;
@@ -267,6 +333,16 @@ document.addEventListener('click',e=>{
     case 'dk':danhDau(id,'dk');break;
     case 'ics1':{const g=tatCa().find(x=>x.id===id);if(g)ics([g]);break}
     case 'icsAll':ics(tatCa().filter(g=>tt(g.id)==='dk'&&g.den>=TODAY));break;
+    case 'fsMo':FSMO=FSMO===id?'':id;render();if(FSMO){const n=$('#fs-ngay');if(n)n.focus()}break;
+    case 'fsLuu':{
+      const n=$('#fs-ngay').value,gio=$('#fs-gio').value||'12:00',gc=$('#fs-gc').value.trim().slice(0,80);
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(n)||!/^\d{2}:\d{2}$/.test(gio)){alert('Chọn ngày và giờ mở bán.');break}
+      const g=tatCa().find(x=>x.id===id);if(!g)break;
+      const{tu:_t,cu:_c,...snap}=g,x=S.danh[id]||(S.danh[id]={snap});if(!x.snap)x.snap=snap;
+      const t=n+'T'+gio;x.fs=[...(x.fs||[]).filter(f=>f.t!==t),{t,gc}].sort((a,b)=>a.t<b.t?-1:1);
+      FSMO='';save();render();break}
+    case 'fsXoa':{const x=S.danh[id];if(!x||!x.fs)break;x.fs=x.fs.filter(f=>f.t!==a.dataset.t);if(!x.fs.length){delete x.fs;if(!x.tt)delete S.danh[id]}save();render();break}
+    case 'fsIcs':{const g=tatCa().find(x=>x.id===id),f=fsOf(id).find(x=>x.t===a.dataset.t);if(g&&f)icsFs(g,f);break}
     case 'xoaTu':if(confirm('Xoá giải tự thêm này?')){S.tu=S.tu.filter(g=>g.id!==id);delete S.danh[id];save();render()}break;
     case 'themLuu':{
       const ten=$('#t-ten').value.trim().slice(0,80),ngay=$('#t-ngay').value;
@@ -281,6 +357,9 @@ document.addEventListener('click',e=>{
 document.addEventListener('input',e=>{const l=e.target.dataset&&e.target.dataset.l;if(!l)return;S.loc={...S.loc,[l]:e.target.type==='checkbox'?e.target.checked:e.target.value};try{localStorage.setItem(K,JSON.stringify(S))}catch(_){}render()});
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.a==='cl'){const x=S.danh[t.dataset.id];if(x){x.cl=+t.value;save();render()}}});
 
+for(const[id,x]of Object.entries(S.danh))if(x.fs){x.fs=x.fs.filter(f=>tDate(f.t)-Date.now()>-30*864e5);if(!x.fs.length){delete x.fs;if(!x.tt)delete S.danh[id]}}
+/* Đếm ngược trong khung ghim: cập nhật chữ mỗi 30 giây; qua mốc mở bán thì vẽ lại khung */
+setInterval(()=>{let ve=false;document.querySelectorAll('[data-fs]').forEach(p=>{const s=fsDem(p.dataset.fs);if(s==='Đã qua'||(s==='Đang mở bán')!==(p.textContent==='Đang mở bán'))ve=true;p.textContent=s});if(ve)veFs()},3e4);
 render();
 fetch('du-lieu.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{DATA={giai:[],nguon:[],...d};render()})
   .catch(()=>{$('#src').textContent='Không tải được danh sách giải (mất mạng?). Giải của tôi vẫn xem được.';render()});
