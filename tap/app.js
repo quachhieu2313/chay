@@ -20,7 +20,7 @@ S.log=S.log||{};S.done=S.done||{};S.sang=S.sang||{};S.giay=S.giay||[];
 let user=null,syncSt='';
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}if(SYNC)SYNC.changed()};
 const SYNC=window.DongBo?DongBo.start({key:'tap',col:'runners',rieng:true,trong,get:()=>S,local:['anim'],
-  apply:d=>{const a=S.anim;S={...trong(),...d};if(a!==undefined)S.anim=a;try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}PLAN=null;render()},
+  apply:d=>{const a=S.anim;S={...trong(),...d};if(a!==undefined)S.anim=a;try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}PLAN=null;render();setTimeout(nhanStrava,300)},
   onAuth:u=>{user=u;acct();dnUpd();if(location.hash==='#/du-lieu')render()},
   onState:s=>{syncSt=s;acct();dnUpd()}}):null;
 function dnUpd(){const e=document.getElementById('dnhint');if(e)e.innerHTML=dnHint()}
@@ -157,6 +157,7 @@ function vNgay(P,id){
   CUR=id;const d=P.byId[id];if(!d)return `<p class="msg warn">Ngày này không nằm trong lịch.</p>`+vNgay(P);
   const t=P.tuan[d.w],X=P.X;
   const warn=P.canhBao.filter(c=>c[0]!=='info').map(c=>`<p class="msg ${c[0]}">${esc(c[1])}</p>`).join('');
+  if(STRAVA_TB){note=`<p class="msg ok">${esc(STRAVA_TB)}</p>`+note;STRAVA_TB=''}
   if(S.hs.thongBao)note=`<p class="msg ok">${esc(S.hs.thongBao)} <button class="btn sm" type="button" data-a="tbXong">Đã hiểu</button></p>`+note;
   if(d.date===TODAY||!route().d){const tl=theLuc(P);if(tl.acwr>1.5)note+=`<p class="msg warn">7 ngày qua bạn chạy ${LC.fmtKm(tl.km1)} km, gấp ${String(Math.round(tl.acwr*10)/10).replace('.',',')} lần trung bình 4 tuần. Tăng tải nhanh như vậy dễ chấn thương: hôm nay chạy nhẹ hoặc nghỉ.</p>`}
   let h=note+(d.w===0&&id<=P.tuan[0].days[6].date?warn:'')+strip(P,d.w,id);
@@ -437,6 +438,22 @@ function ghiNhieu(list,nguon){
     if(P&&P.byId[date]&&P.byId[date].km)(S.done[date+':run']=S.done[date+':run']||[])[0]=1;
   }
   return {moi,capNhat,giu};
+}
+/* Buổi chạy từ Strava: Apps Script (apps-script/strava-dong-bo.gs) bỏ vào S.stravaMoi {ngày: [buổi]},
+   app ghi vào nhật ký bằng đúng cách nhập file Garmin rồi xoá hộp thư. */
+let STRAVA_TB='';
+function nhanStrava(){
+  const h=S.stravaMoi;if(!h||typeof h!=='object')return;
+  if(!Object.keys(h).length){delete S.stravaMoi;save();return}
+  if(!plan())return;                       /* chưa có hồ sơ: giữ lại, có lịch rồi ghi */
+  const list=[];for(const xs of Object.values(h))for(const x of (Array.isArray(xs)?xs:[]))if(x&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&+x.km>=0.5&&+x.giay>0)list.push({...x,km:+x.km,giay:+x.giay});
+  delete S.stravaMoi;
+  if(list.length){
+    const r=ghiNhieu(list,'Strava'),ng=[...new Set(list.map(x=>x.date))].sort();
+    for(const d of ng){const L=S.log[d];if(L&&L.nhap)L.strava=1}
+    STRAVA_TB=`Đã nhận ${list.length} buổi chạy từ Strava (${ng.map(dm).join(', ')})`+(r.giu?`; giữ nguyên ${r.giu} ngày bạn đã ghi tay`:'')+'.';
+  }
+  save();PLAN=null;render();
 }
 async function nhapNhieu(files){
   const msg=$('#nhmsg'),say=x=>{if(msg)msg.textContent=x};
@@ -835,6 +852,7 @@ function vLoTrinh(P){
     ${card('Tải tuần này / trung bình',ac?String(Math.round(ac*100)/100).replace('.',','):'–',ac?(ac>1.5?'tăng quá nhanh':ac>1.3?'hơi nhanh':ac<0.7?'đang nghỉ nhiều':'ổn'):'')}
   </div>${ac>1.5?`<p class="msg warn">7 ngày qua chạy ${LC.fmtKm(t.km1)} km, gấp ${String(Math.round(ac*10)/10).replace('.',',')} lần trung bình 4 tuần. Tải tăng quá 1,5 lần là lúc dễ chấn thương nhất; tuần tới nên chạy ít lại.</p>`:''}`;
   if(t.V&&t.Vho&&Math.abs(t.V.V-t.Vho)>=0.5)h+=`<p class="msg info">Kết quả ngày ${dm(t.V.ngay)} cho VDOT ${t.V.V}, khác hồ sơ (${t.Vho}). Khối tiếp theo sẽ tự dùng số mới; muốn dùng ngay thì cập nhật kết quả ở <a href="#/ho-so">Hồ sơ</a>.</p>`;
+  h+=vTienBo(P);
   /* Khối tập */
   const ds=[...(S.hs.khoi||[]).map(k=>[k.ten,k.tu,k.den,'xong']),[S.hs.khoiTen||'Khối hiện tại',P.batDau,P.ketThuc,'nay']];
   if(S.hs.lienTuc!==false&&!P.X.trail){const ck=chuKy(S.hs);let i=S.hs.khoiLoai?(S.hs.khoiSo||0)+1:0,bd=LC.addD(P.ketThuc,1);for(let n=0;n<3;n++){const K=KHOI[ck[(i+n)%ck.length]];const kt=LC.addD(bd,K.N*7-1);ds.push([K.ten+' (dự kiến)',bd,kt,'sau']);bd=LC.addD(kt,1)}}
@@ -864,6 +882,56 @@ function vLoTrinh(P){
   const nam={};for(const[dt,L]of Object.entries(S.log)){const k=num(L,'km');if(!k||dt>TODAY)continue;const y=dt.slice(0,4),o=nam[y]||(nam[y]={r:0,t:0,n:0,dai:0});if(dhOf(dayOf(P,dt))==='trail')o.t+=k;else o.r+=k;o.n++;o.dai=Math.max(o.dai,k)}
   const ys=Object.keys(nam).sort();
   if(ys.length>1)h+=`<h3 style="margin-top:28px">Km mỗi năm</h3><table class="zt"><thead><tr><th>Năm</th><th>Tổng</th><th>Đường bằng</th><th>Trail</th><th>Số buổi</th><th>Dài nhất</th></tr></thead><tbody>${ys.reverse().map(y=>{const o=nam[y];return `<tr><td>${y}</td><td><b>${LC.fmtKm(Math.round(o.r+o.t))}</b></td><td>${LC.fmtKm(Math.round(o.r))}</td><td>${LC.fmtKm(Math.round(o.t))}</td><td>${o.n}</td><td>${LC.fmtKm(Math.round(o.dai*10)/10)} km</td></tr>`}).join('')}</tbody></table>`;
+  return h;
+}
+
+/* ---------- Tiến bộ sức bền ----------
+   Pace của các buổi chạy nhẹ đường bằng, quy về cùng nhịp tim 150 (tốc độ tỉ lệ với nhịp tim trên nhịp nghỉ):
+   pace@150 = pace × (tim − tim nghỉ) / (150 − tim nghỉ). Chỉ lấy buổi từ 3 km, tim trung bình 135–165, không phải buổi nặng/giải. */
+const HR_MOC=150;
+function tienBoDs(P){
+  const nghi=Math.min(90,Math.max(35,+S.hs.hrNghi||60)),out=[];
+  for(const[dt,L]of Object.entries(S.log)){
+    if(dt>TODAY)continue;
+    const km=num(L,'km'),hr=num(L,'hr'),ps=paceOf(L);
+    if(!km||km<3||!hr||!ps||hr<HR_MOC-15||hr>HR_MOC+15)continue;
+    const d=dayOf(P,dt);
+    if(dhOf(d)==='trail'||!EZ.includes(d.loai)||hetSuc(d,L))continue;
+    if((+L.diBo||0)*60>tgPhut(L.tg)*60*0.15)continue;         /* đi bộ nhiều: không so được */
+    out.push({dt,km,hr,ps,p:ps*(hr-nghi)/(HR_MOC-nghi)});
+  }
+  return out.sort((a,b)=>a.dt<b.dt?-1:1);
+}
+function vTienBo(P){
+  const all=tienBoDs(P),tu=LC.addD(TODAY,-182),ds=all.filter(x=>x.dt>=tu);
+  let h=`<h3 style="margin-top:28px">Tiến bộ sức bền</h3><p class="note">Pace các buổi chạy nhẹ đường bằng, quy về cùng <b>nhịp tim ${HR_MOC}</b> để so được với nhau. Đường đi lên là cùng nhịp tim mà chạy nhanh hơn. Buổi nặng, giải, trail và buổi đi bộ nhiều không tính.</p>`;
+  if(ds.length<3)return h+`<p class="msg info">Cần ít nhất 3 buổi chạy nhẹ có nhịp tim (trung bình 135–165) trong 6 tháng qua. Nhập từ Garmin hoặc bật đồng bộ Strava.</p>`;
+  /* so 4 tuần gần nhất với 4 tuần trước đó */
+  const tb=a=>a.length?a.reduce((s,x)=>s+x.p,0)/a.length:null;
+  const g1=ds.filter(x=>x.dt>LC.addD(TODAY,-28)),g0=ds.filter(x=>x.dt>LC.addD(TODAY,-56)&&x.dt<=LC.addD(TODAY,-28));
+  const a1=tb(g1),a0=tb(g0);
+  if(a1){const d=a0?Math.round(a0-a1):0;
+    h+=`<p class="msg ${a0&&d>=5?'ok':'info'}">4 tuần gần nhất: <b>${LC.fmtP(a1)}/km</b> ở tim ${HR_MOC} (${g1.length} buổi)`+(a0?`. 4 tuần trước: ${LC.fmtP(a0)}/km (${g0.length} buổi), ${d>=5?`<b>nhanh hơn ${d} giây/km</b>`:d<=-5?`chậm hơn ${-d} giây/km (nóng, mệt hay ốm cũng làm chậm)`:'gần như không đổi'}.`:'. Chưa đủ số liệu 4 tuần trước để so.')+`</p>`}
+  /* biểu đồ: từng buổi + trung bình 5 buổi */
+  const W=520,H=250,L0=40,R0=10,T0=10,B0=26;
+  const t0=new Date(tu).getTime(),t1=new Date(TODAY).getTime(),X=dt=>L0+(W-L0-R0)*(new Date(dt).getTime()-t0)/(t1-t0);
+  const ps=ds.map(x=>x.p),lo=Math.floor((Math.min(...ps)-10)/30)*30,hi=Math.ceil((Math.max(...ps)+10)/30)*30;
+  const Y=p=>T0+(H-T0-B0)*(p-lo)/(hi-lo);                       /* pace nhanh (số nhỏ) ở trên */
+  const tick=[];for(let p=lo;p<=hi;p+=(hi-lo)>240?60:30)tick.push(p);
+  const ma=ds.map((x,i)=>{const w=ds.slice(Math.max(0,i-4),i+1);return [x.dt,w.reduce((s,y)=>s+y.p,0)/w.length]});
+  const mo=[];for(let i=5;i>=0;i--){const d=new Date(+TODAY.slice(0,4),+TODAY.slice(5,7)-1-i,1),k=LC.ymd(d);if(k>=tu)mo.push(k)}
+  h+=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Pace quy về tim ${HR_MOC} của các buổi chạy nhẹ trong 6 tháng">
+    ${tick.map(p=>`<line x1="${L0}" x2="${W-R0}" y1="${Y(p)}" y2="${Y(p)}" stroke="var(--line)"/><text x="${L0-6}" y="${Y(p)+4}" text-anchor="end">${LC.fmtP(p)}</text>`).join('')}
+    ${mo.map(k=>`<text x="${X(k)}" y="${H-8}" text-anchor="${X(k)>W-24?'end':'middle'}">T${+k.slice(5,7)}</text>`).join('')}
+    <polyline fill="none" stroke="var(--trk)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${ma.map(([dt,p])=>X(dt).toFixed(1)+','+Y(p).toFixed(1)).join(' ')}"/>
+    ${ds.map(x=>`<g><circle cx="${X(x.dt).toFixed(1)}" cy="${Y(x.p).toFixed(1)}" r="5" fill="var(--z2)" stroke="var(--bg)" stroke-width="2"/><circle cx="${X(x.dt).toFixed(1)}" cy="${Y(x.p).toFixed(1)}" r="12" fill="transparent"><title>${dmy(x.dt)}: ${LC.fmtKm(x.km)} km, pace ${LC.fmtP(x.ps)}, tim ${x.hr} → ${LC.fmtP(x.p)}/km ở tim ${HR_MOC}</title></circle></g>`).join('')}
+  </svg>
+  <div class="legend"><span><i style="background:var(--z2);border-radius:50%"></i>Từng buổi chạy nhẹ</span><span><i style="background:var(--trk);height:3px;vertical-align:3px"></i>Trung bình 5 buổi gần nhất</span></div>
+  <details class="km1"><summary>Xem bảng số liệu</summary><div style="overflow-x:auto"><table class="zt" style="max-width:none"><thead><tr><th>Ngày</th><th>Km</th><th>Pace</th><th>Tim TB</th><th>Pace ở tim ${HR_MOC}</th></tr></thead><tbody>${ds.slice().reverse().map(x=>`<tr><td>${dmy(x.dt)}</td><td>${LC.fmtKm(x.km)}</td><td>${LC.fmtP(x.ps)}</td><td>${x.hr}</td><td><b>${LC.fmtP(x.p)}</b></td></tr>`).join('')}</tbody></table></div></details>`;
+  /* tim trôi các buổi dài */
+  const dai=Object.entries(S.log).filter(([dt,L])=>dt<=TODAY&&dt>=tu&&L.troi!=null&&(num(L,'km')||0)>=8&&dhOf(dayOf(P,dt))==='road').sort((a,b)=>a[0]<b[0]?1:-1).slice(0,8);
+  if(dai.length)h+=`<h3 style="margin-top:24px">Tim trôi ở buổi dài</h3><p class="note">Nửa sau buổi chạy, nhịp tim cao hơn nửa đầu bao nhiêu % ở cùng tốc độ. Dưới 5% là nền sức bền tốt cho quãng đó; trên 8% là quá sức, nóng hoặc thiếu nước.</p>
+  <div style="overflow-x:auto"><table class="zt" style="max-width:none"><thead><tr><th>Ngày</th><th>Km</th><th>Pace</th><th>Tim TB</th><th>Tim trôi</th></tr></thead><tbody>${dai.map(([dt,L])=>{const t=+L.troi,ps=paceOf(L);return `<tr><td>${dmy(dt)}</td><td>${esc(L.km)}</td><td>${ps?LC.fmtP(ps):'–'}</td><td>${esc(L.hr||'–')}</td><td><b>${String(t).replace('.',',')}%</b> <span class="mut">${t<5?'tốt':t<=8?'hơi cao':'cao'}</span></td></tr>`}).join('')}</tbody></table></div>`;
   return h;
 }
 
@@ -1040,7 +1108,7 @@ function vDuLieu(){
   <div class="hero"><div><h3>Lưu ở đâu</h3><p>Chưa đăng nhập: chỉ trên trình duyệt này. Đăng nhập Google: thêm một bản trong tài khoản của bạn trên Firebase (Google), để mở ở máy khác.</p></div>
   <div><h3>Ai đọc được</h3><p>Chỉ bạn. Quy tắc máy chủ chỉ cho chính tài khoản đó đọc, ghi dữ liệu của mình. Người khác có link trang cũng chỉ thấy trang trống của họ.</p></div>
   <div><h3>Lưu những gì</h3><p>Hồ sơ bạn điền (tuổi, nhịp tim, mục tiêu, ngày rảnh), số liệu các buổi chạy và ô đánh dấu. Từ file đồng hồ chỉ lấy các con số của buổi chạy, không lưu vị trí hay đường chạy.</p></div></div>
-  <p class="msg info">${user?`Đang đăng nhập: <b>${esc(user.email)}</b>.`:'Chưa đăng nhập.'}</p>
+  <p class="msg info">${user?`Đang đăng nhập: <b>${esc(user.email)}</b>. Mã tài khoản (dùng cho đồng bộ Strava): <code style="user-select:all;word-break:break-all">${esc(user.uid)}</code>`:'Chưa đăng nhập.'}</p>
   <div class="row"><button class="btn" type="button" data-a="xuat">Tải dữ liệu về máy (JSON)</button><label class="btn" for="nhap">Nhập từ file<input id="nhap" type="file" accept="application/json" hidden></label>
   <button class="btn" type="button" data-a="chuyen">Chuyển từ trang Lịch tập chạy lại</button>
   <button class="btn" type="button" data-a="xoa" style="color:var(--bd)">${user?'Xoá toàn bộ dữ liệu (máy này và tài khoản)':'Xoá dữ liệu trên máy này'}</button></div>
@@ -1161,7 +1229,7 @@ function startT(b){
   },200)};
 }
 
-acct();render();
+acct();render();setTimeout(nhanStrava,800);
 if(GPRE)setTimeout(()=>{const b=$('#gpbox');if(b&&location.hash==='#/ngay/'+GPRE.date){b.open=true;b.scrollIntoView({block:'start'})}
   else alert(`Chưa điền sẵn được giải ${GPRE.ten||''} ngày ${dmy(GPRE.date)}: cần có hồ sơ và lịch tập, ngày giải nằm trong lịch và không phải ngày thi chính. Ngày thi chính thì sửa trong Hồ sơ.`)},150);
 })();
