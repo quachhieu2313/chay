@@ -20,7 +20,7 @@ S.log=S.log||{};S.done=S.done||{};S.sang=S.sang||{};S.giay=S.giay||[];
 let user=null,syncSt='';
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}if(SYNC)SYNC.changed()};
 const SYNC=window.DongBo?DongBo.start({key:'tap',col:'runners',rieng:true,trong,get:()=>S,local:['anim'],
-  apply:d=>{const a=S.anim;S={...trong(),...d};if(a!==undefined)S.anim=a;try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}PLAN=null;render();setTimeout(nhanStrava,300)},
+  apply:d=>{const a=S.anim;S={...trong(),...d};if(a!==undefined)S.anim=a;try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}PLAN=null;render()},
   onAuth:u=>{user=u;acct();dnUpd();if(location.hash==='#/du-lieu')render()},
   onState:s=>{syncSt=s;acct();dnUpd()}}):null;
 function dnUpd(){const e=document.getElementById('dnhint');if(e)e.innerHTML=dnHint()}
@@ -157,7 +157,6 @@ function vNgay(P,id){
   CUR=id;const d=P.byId[id];if(!d)return `<p class="msg warn">Ngày này không nằm trong lịch.</p>`+vNgay(P);
   const t=P.tuan[d.w],X=P.X;
   const warn=P.canhBao.filter(c=>c[0]!=='info').map(c=>`<p class="msg ${c[0]}">${esc(c[1])}</p>`).join('');
-  if(STRAVA_TB){note=`<p class="msg ok">${esc(STRAVA_TB)}</p>`+note;STRAVA_TB=''}
   if(S.hs.thongBao)note=`<p class="msg ok">${esc(S.hs.thongBao)} <button class="btn sm" type="button" data-a="tbXong">Đã hiểu</button></p>`+note;
   if(d.date===TODAY||!route().d){const tl=theLuc(P);if(tl.acwr>1.5)note+=`<p class="msg warn">7 ngày qua bạn chạy ${LC.fmtKm(tl.km1)} km, gấp ${String(Math.round(tl.acwr*10)/10).replace('.',',')} lần trung bình 4 tuần. Tăng tải nhanh như vậy dễ chấn thương: hôm nay chạy nhẹ hoặc nghỉ.</p>`}
   let h=note+(d.w===0&&id<=P.tuan[0].days[6].date?warn:'')+strip(P,d.w,id);
@@ -438,22 +437,6 @@ function ghiNhieu(list,nguon){
     if(P&&P.byId[date]&&P.byId[date].km)(S.done[date+':run']=S.done[date+':run']||[])[0]=1;
   }
   return {moi,capNhat,giu};
-}
-/* Buổi chạy từ Strava: Apps Script (apps-script/strava-dong-bo.gs) bỏ vào S.stravaMoi {ngày: [buổi]},
-   app ghi vào nhật ký bằng đúng cách nhập file Garmin rồi xoá hộp thư. */
-let STRAVA_TB='';
-function nhanStrava(){
-  const h=S.stravaMoi;if(!h||typeof h!=='object')return;
-  if(!Object.keys(h).length){delete S.stravaMoi;save();return}
-  if(!plan())return;                       /* chưa có hồ sơ: giữ lại, có lịch rồi ghi */
-  const list=[];for(const xs of Object.values(h))for(const x of (Array.isArray(xs)?xs:[]))if(x&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&+x.km>=0.5&&+x.giay>0)list.push({...x,km:+x.km,giay:+x.giay});
-  delete S.stravaMoi;
-  if(list.length){
-    const r=ghiNhieu(list,'Strava'),ng=[...new Set(list.map(x=>x.date))].sort();
-    for(const d of ng){const L=S.log[d];if(L&&L.nhap)L.strava=1}
-    STRAVA_TB=`Đã nhận ${list.length} buổi chạy từ Strava (${ng.map(dm).join(', ')})`+(r.giu?`; giữ nguyên ${r.giu} ngày bạn đã ghi tay`:'')+'.';
-  }
-  save();PLAN=null;render();
 }
 async function nhapNhieu(files){
   const msg=$('#nhmsg'),say=x=>{if(msg)msg.textContent=x};
@@ -905,7 +888,7 @@ function tienBoDs(P){
 function vTienBo(P){
   const all=tienBoDs(P),tu=LC.addD(TODAY,-182),ds=all.filter(x=>x.dt>=tu);
   let h=`<h3 style="margin-top:28px">Tiến bộ sức bền</h3><p class="note">Pace các buổi chạy nhẹ đường bằng, quy về cùng <b>nhịp tim ${HR_MOC}</b> để so được với nhau. Đường đi lên là cùng nhịp tim mà chạy nhanh hơn. Buổi nặng, giải, trail và buổi đi bộ nhiều không tính.</p>`;
-  if(ds.length<3)return h+`<p class="msg info">Cần ít nhất 3 buổi chạy nhẹ có nhịp tim (trung bình 135–165) trong 6 tháng qua. Nhập từ Garmin hoặc bật đồng bộ Strava.</p>`;
+  if(ds.length<3)return h+`<p class="msg info">Cần ít nhất 3 buổi chạy nhẹ có nhịp tim (trung bình 135–165) trong 6 tháng qua. Ghi số liệu sau mỗi buổi hoặc nhập từ Garmin.</p>`;
   /* so 4 tuần gần nhất với 4 tuần trước đó */
   const tb=a=>a.length?a.reduce((s,x)=>s+x.p,0)/a.length:null;
   const g1=ds.filter(x=>x.dt>LC.addD(TODAY,-28)),g0=ds.filter(x=>x.dt>LC.addD(TODAY,-56)&&x.dt<=LC.addD(TODAY,-28));
@@ -1108,7 +1091,7 @@ function vDuLieu(){
   <div class="hero"><div><h3>Lưu ở đâu</h3><p>Chưa đăng nhập: chỉ trên trình duyệt này. Đăng nhập Google: thêm một bản trong tài khoản của bạn trên Firebase (Google), để mở ở máy khác.</p></div>
   <div><h3>Ai đọc được</h3><p>Chỉ bạn. Quy tắc máy chủ chỉ cho chính tài khoản đó đọc, ghi dữ liệu của mình. Người khác có link trang cũng chỉ thấy trang trống của họ.</p></div>
   <div><h3>Lưu những gì</h3><p>Hồ sơ bạn điền (tuổi, nhịp tim, mục tiêu, ngày rảnh), số liệu các buổi chạy và ô đánh dấu. Từ file đồng hồ chỉ lấy các con số của buổi chạy, không lưu vị trí hay đường chạy.</p></div></div>
-  <p class="msg info">${user?`Đang đăng nhập: <b>${esc(user.email)}</b>. Mã tài khoản (dùng cho đồng bộ Strava): <code style="user-select:all;word-break:break-all">${esc(user.uid)}</code>`:'Chưa đăng nhập.'}</p>
+  <p class="msg info">${user?`Đang đăng nhập: <b>${esc(user.email)}</b>.`:'Chưa đăng nhập.'}</p>
   <div class="row"><button class="btn" type="button" data-a="xuat">Tải dữ liệu về máy (JSON)</button><label class="btn" for="nhap">Nhập từ file<input id="nhap" type="file" accept="application/json" hidden></label>
   <button class="btn" type="button" data-a="chuyen">Chuyển từ trang Lịch tập chạy lại</button>
   <button class="btn" type="button" data-a="xoa" style="color:var(--bd)">${user?'Xoá toàn bộ dữ liệu (máy này và tài khoản)':'Xoá dữ liệu trên máy này'}</button></div>
@@ -1229,7 +1212,7 @@ function startT(b){
   },200)};
 }
 
-acct();render();setTimeout(nhanStrava,800);
+acct();render();
 if(GPRE)setTimeout(()=>{const b=$('#gpbox');if(b&&location.hash==='#/ngay/'+GPRE.date){b.open=true;b.scrollIntoView({block:'start'})}
   else alert(`Chưa điền sẵn được giải ${GPRE.ten||''} ngày ${dmy(GPRE.date)}: cần có hồ sơ và lịch tập, ngày giải nằm trong lịch và không phải ngày thi chính. Ngày thi chính thì sửa trong Hồ sơ.`)},150);
 })();
