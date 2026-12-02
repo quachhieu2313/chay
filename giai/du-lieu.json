@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-01T13:48+07:00",
+ "capNhat": "2026-12-02T11:26+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 21,
-   "luc": "2026-12-01T13:46+07:00"
+   "luc": "2026-12-02T11:24+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-01T13:46+07:00"
+   "luc": "2026-12-02T11:24+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 4,
-   "luc": "2026-12-01T13:46+07:00"
+   "luc": "2026-12-02T11:24+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 26,
-   "luc": "2026-12-01T13:47+07:00"
+   "luc": "2026-12-02T11:25+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 39,
-   "luc": "2026-12-01T13:47+07:00"
+   "luc": "2026-12-02T11:25+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 4,
-   "luc": "2026-12-01T13:47+07:00"
+   "luc": "2026-12-02T11:25+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-01T13:47+07:00"
+   "luc": "2026-12-02T11:25+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 26,
-   "luc": "2026-12-01T13:48+07:00"
+   "luc": "2026-12-02T11:26+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-01T13:48+07:00"
+   "luc": "2026-12-02T11:26+07:00"
   }
  ],
  "giai": [
@@ -357,30 +357,11 @@
    "link": [
     {
      "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/siberien-wellness-run"
+     "url": "https://vrace.com.vn/race/siberian-wellness-run"
     }
    ],
    "id": "2026-11-28_siberian-wellness-run-30-nam-ben-buoc-cung-nhau-vu",
-   "lanDau": ""
-  },
-  {
-   "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-01",
-   "den": "2026-12-30",
-   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": 180000,
-   "anh": "https://media.irace.com.vn/o/photos/race/2024/01/01/race-believe-it-achieve-it-image@m.jpeg",
-   "link": [
-    {
-     "nguon": "iRace Online",
-     "url": "https://app.irace.vn/believe-it-achieve-it"
-    }
-   ],
-   "id": "2026-12-01_believe-it-achieve-it",
-   "lanDau": ""
+   "lanDau": "2026-12-02T11:26+07:00"
   },
   {
    "ten": "GIFT FOR YOU – CHRISTMAS 2026",
@@ -406,9 +387,28 @@
    "lanDau": ""
   },
   {
+   "ten": "Believe It - Achieve It",
+   "ngay": "2026-12-02",
+   "den": "2026-12-31",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 180000,
+   "anh": "https://media.irace.com.vn/o/photos/race/2024/01/01/race-believe-it-achieve-it-image@m.jpeg",
+   "link": [
+    {
+     "nguon": "iRace Online",
+     "url": "https://app.irace.vn/believe-it-achieve-it"
+    }
+   ],
+   "id": "2026-12-02_believe-it-achieve-it",
+   "lanDau": ""
+  },
+  {
    "ten": "Rise Again",
-   "ngay": "2026-12-01",
-   "den": "2026-12-30",
+   "ngay": "2026-12-02",
+   "den": "2026-12-31",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -421,13 +421,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-01_rise-again",
+   "id": "2026-12-02_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-01",
-   "den": "2026-12-30",
+   "ngay": "2026-12-02",
+   "den": "2026-12-31",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -440,7 +440,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-01_spin-run-together-challenge-your-limits",
+   "id": "2026-12-02_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -2195,7 +2195,7 @@
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-vung-tau": "",
   "https://vrace.com.vn/race/sai-buoc-tu-do": "",
   "https://vrace.com.vn/race/shopeefood-megafest-2026": "",
-  "https://vrace.com.vn/race/siberien-wellness-run": ""
+  "https://vrace.com.vn/race/siberian-wellness-run": "2026-12-02T11:26+07:00"
  },
  "boNho": {
   "irace": {
@@ -5315,15 +5315,15 @@
    "https://tikpik.vn/events/giai-chay-tet-run-mien-nam-2027/": [
     21.1
    ],
-   "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": [
-    1.5,
-    3.0,
+   "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": [
     5.0,
     10.0,
     21.1,
     42.2
    ],
-   "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": [
+   "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": [
+    1.5,
+    3.0,
     5.0,
     10.0,
     21.1,
