@@ -3,14 +3,13 @@
 Trang tĩnh (HTML + CSS + JS, không cần build), chạy trên GitHub Pages:
 
 - `index.html`: trang chủ, có link tới các trang dưới.
-- `lich-tap-chay-lai.html`: lịch tập chạy lại tuần 23–29/11/2026.
 - `bai-tap-bo-tro.html`: bài tập bổ trợ (kỹ thuật chạy, sức mạnh, tạ, core, giãn cơ) và buổi mẫu.
 - `dong-bo.js`: đồng bộ đánh dấu, ghi chép, mức tạ của 2 trang trên giữa các máy. Chưa đăng nhập thì chỉ lưu trên trình duyệt đang dùng (localStorage); bấm "Đăng nhập Google để lưu lên mạng" ở đầu trang (cùng tài khoản với trang Kế hoạch) thì lưu thêm lên Firestore ở `habits/lich-tap_<uid>` và `habits/bo-tro_<uid>`. Không cần sửa Rules. Nút tắt hình chuyển động và tab đang xem vẫn riêng từng máy.
 - `tap/`: **Lịch chạy cá nhân**, dùng cho nhiều người. Mỗi người điền hồ sơ (tuổi, nhịp tim nghỉ/tối đa, km mỗi tuần, kết quả gần đây, mục tiêu road hoặc trail, ngày rảnh), trang tự tạo lịch theo tuần và nhận xét sau mỗi buổi chạy.
   - `tap/lich.js`: bộ tạo lịch (không cần mạng). Vùng nhịp tim Karvonen, pace theo VDOT, chia giai đoạn nền/tăng cường/cao điểm/giảm tải, tăng khối lượng tối đa khoảng 10% mỗi tuần, tuần giảm tải mỗi 4 tuần, tối đa 2 bài nặng không liền nhau, trail tính số mét leo và chạy dài hai ngày liền.
   - `tap/app.js`: giao diện. Lịch không lưu mà tạo lại từ hồ sơ; chỉ lưu hồ sơ, ghi chép, ô đánh dấu, kiểm tra buổi sáng, giày.
     Sửa hồ sơ giữa chừng thì các tuần đã qua giữ theo hồ sơ cũ (`hs.cu`). Lịch tự giảm tuần sau khi có đau, tim cao, quá sức, bỏ nhiều buổi, sáng chưa hồi phục (người dùng bấm giữ nguyên được).
-    Có: kiểm tra buổi sáng, chỉnh pace theo trời nóng, kế hoạch ngày thi, thời gian mục tiêu, vùng theo LTHR, nhật ký và ghi buổi ngoài lịch, theo dõi km giày, xuất lịch .ics, chuyển dữ liệu từ `lich-tap-chay-lai.html`, trang hướng dẫn.
+    Có: kiểm tra buổi sáng, chỉnh pace theo trời nóng, kế hoạch ngày thi, thời gian mục tiêu, vùng theo LTHR, nhật ký và ghi buổi ngoài lịch, theo dõi km giày, xuất lịch .ics, trang hướng dẫn.
   - Tập nhiều năm (road): `hs.lienTuc`, `hs.daiHan`. Hết khối thì `khoiTiep()` tạo khối mới từ nhật ký (km 4 tuần, buổi dài 8 tuần, VDOT tốt nhất 90 ngày từ các buổi hết sức), chu kỳ nền → tốc độ → sức bền (→ marathon), đỉnh khối lượng +8% (`dinhMoi`). Khối cũ lưu ở `hs.khoi` để tra ngày cũ. Trang Lộ trình: thể lực, khối, dự báo 3 năm, kỷ lục, km mỗi tháng, cảnh báo tải 7 ngày/28 ngày.
   - `tap/doc-file.js`: đọc file .fit/.tcx/.gpx/.zip (Garmin Export Original) ngay trong trình duyệt; không lưu toạ độ.
   - `tap/manifest.webmanifest`, `tap/sw.js`, `tap/icon-*.png`: cài lên điện thoại như ứng dụng, mở được khi không có mạng. Đổi file của trang thì không cần đổi gì; đổi danh sách file cần lưu thì tăng `V` trong `sw.js`.

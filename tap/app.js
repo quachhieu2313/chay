@@ -1116,21 +1116,6 @@ function vHuongDan(){
   +q('Cài lên điện thoại','<ul class="steps"><li><b>Android (Chrome):</b> mở trang, bấm menu ⋮, chọn Thêm vào màn hình chính hoặc Cài đặt ứng dụng.</li><li><b>iPhone (Safari):</b> bấm nút Chia sẻ, chọn Thêm vào MH chính.</li><li>Sau khi cài, trang mở như ứng dụng và vẫn xem được lịch khi không có mạng; ghi chép sẽ gửi lên tài khoản khi có mạng lại.</li></ul>')
   +q('Giới hạn','<ul class="steps"><li>Lịch tạo theo quy tắc, không thay huấn luyện viên. Bạn hiểu cơ thể mình nhất: đau nhói, chóng mặt, tức ngực thì dừng và đi khám.</li><li>Pace từ "pace chạy nhẹ" kém chính xác hơn pace từ kết quả chạy hết sức.</li><li>Mỗi lúc chỉ theo một mục tiêu chính. Có cả giải road và trail thì chọn giải đến trước.</li></ul>');
 }
-/* Chuyển dữ liệu từ trang "Lịch tập chạy lại" cũ (cùng trình duyệt) */
-function chuyenCu(){
-  let o;try{o=JSON.parse(localStorage.getItem('lich-tap-chay-lai-v1'))}catch(e){}
-  if(!o||(!o.log&&!o.chk)){alert('Không thấy dữ liệu của trang Lịch tập chạy lại trên trình duyệt này. Mở trang đó trên máy này một lần (đăng nhập nếu có) để nó tải dữ liệu về, rồi bấm lại.');return}
-  let n=0,m=0;
-  for(const[dt,l]of Object.entries(o.log||{})){
-    if(!/^\d{4}-\d{2}-\d{2}$/.test(dt)||!l)continue;const has=['hr','hrmax','pace','cad','walk','pain','nt'].some(k=>l[k]!=null&&l[k]!=='');if(!has)continue;
-    const L=S.log[dt]||(S.log[dt]={});if(L.src&&L.src!=='Lịch tập chạy lại')continue;
-    Object.assign(L,{hr:l.hr??L.hr,hrmax:l.hrmax??L.hrmax,cad:l.cad??L.cad,pace:l.pace??L.pace,dau:l.pain??L.dau,diBo:l.walk!=null&&l.walk!==''?+l.walk:L.diBo,nt:[l.nt,l.gl?'Garmin: '+l.gl:''].filter(Boolean).join(' · ')||L.nt,src:'Lịch tập chạy lại'});
-    Object.keys(L).forEach(k=>{if(L[k]===undefined||L[k]==='')delete L[k]});n++;
-  }
-  for(const[dt,c]of Object.entries(o.chk||{})){if(!/^\d{4}-\d{2}-\d{2}$/.test(dt)||!c)continue;const x=S.sang[dt]||(S.sang[dt]={});if(c.hr!=null&&c.hr!=='')x.hr=String(c.hr);if(c.hrv!=null&&c.hrv!=='')x.hrv=String(c.hrv);m++}
-  save();alert(`Đã chuyển ${n} buổi chạy và ${m} lần kiểm tra buổi sáng. Xem trong Nhật ký.`);location.hash='#/nhat-ky';
-}
-
 /* ---------- Dữ liệu ---------- */
 function vDuLieu(){
   return `<h2>Dữ liệu và quyền riêng tư</h2>
@@ -1139,7 +1124,6 @@ function vDuLieu(){
   <div><h3>Lưu những gì</h3><p>Hồ sơ bạn điền (tuổi, nhịp tim, mục tiêu, ngày rảnh), số liệu các buổi chạy và ô đánh dấu. Từ file đồng hồ chỉ lấy các con số của buổi chạy, không lưu vị trí hay đường chạy.</p></div></div>
   <p class="msg info">${user?`Đang đăng nhập: <b>${esc(user.email)}</b>.`:'Chưa đăng nhập.'}</p>
   <div class="row"><button class="btn" type="button" data-a="baoCao">Chép báo cáo 14 ngày</button><button class="btn" type="button" data-a="xuat">Tải dữ liệu về máy (JSON)</button><label class="btn" for="nhap">Nhập từ file<input id="nhap" type="file" accept="application/json" hidden></label>
-  <button class="btn" type="button" data-a="chuyen">Chuyển từ trang Lịch tập chạy lại</button>
   <button class="btn" type="button" data-a="xoa" style="color:var(--bd)">${user?'Xoá toàn bộ dữ liệu (máy này và tài khoản)':'Xoá dữ liệu trên máy này'}</button></div>
   <h3 style="margin-top:28px">Nhập lịch sử từ Garmin</h3>${nhapBox()}
   <p class="foot">Dùng chung máy với người khác: đăng nhập tài khoản của mình, dùng xong bấm Đăng xuất. Đăng xuất sẽ xoá bản trên máy, dữ liệu vẫn còn trong tài khoản.</p>`;
@@ -1178,7 +1162,6 @@ document.addEventListener('click',async ev=>{
     case 'pilXoa':if(confirm('Xoá lịch Pilates và bơi? Các đánh dấu đã tập cũng xoá.')){S.pil=null;PD=null;Object.keys(S.done).forEach(k=>{if(/^p\d/.test(k))delete S.done[k]});save();render();window.scrollTo(0,0)}break;
     case 'ghi':{const v=($('#ghiNgay')||{}).value;if(v)go(v);break}
     case 'giayThem':{const ten=($('#gTen').value||'').trim();if(!ten){$('#gTen').focus();break}const g={id:'g'+Date.now().toString(36),ten,kmDau:+($('#gKm').value||0)||0,mac:!S.giay.some(x=>!x.nghi)};S.giay.push(g);save();keep(render);break}
-    case 'chuyen':chuyenCu();break;
     case 'gpLuu':{const dt=a.dataset.d,v=$('#gp-km').value,k=v==='k'?+String($('#gp-kmk').value).replace(',','.'):+v;
       if(!(k>=1&&k<=250)){alert('Điền số km của giải.');$('#gp-kmk').focus();break}
       const gp=S.hs.giaiPhu||(S.hs.giaiPhu={}),dh=$('#gp-dh').value;
