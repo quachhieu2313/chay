@@ -377,6 +377,15 @@ function taoLich(p,homNay){
         canhBao.push(['warn',`Giải ${fmtKm(x.km)} km ngày ${dmS(x.date)} dài hơn nhiều so với buổi chạy dài lúc đó trong lịch (khoảng ${fmtKm(Math.round(daiTruoc))} km). Chạy nhẹ, đi bộ xen kẽ, hoặc chọn cự ly ngắn hơn.`]);
       if(isRace&&GP.some(g=>g.date>=start&&g.date<=addD(start,6)&&g.date!==ngayDua)&&!canhBao.some(c=>c[1].includes('tuần thi')))canhBao.push(['warn','Có giải phụ trong tuần thi chính: lịch không đổi theo giải đó.']);
     }
+    /* Core nhẹ mỗi ngày (mặc định bật): xen kẽ A (bụng, hông ngoài) và B (lưng, mông) theo ngày để nhóm cơ được nghỉ.
+       Bỏ ngày thi, giải, kiểm tra, ngày trước giải/thi, các ngày sau thi và ngày đã có buổi sức mạnh. */
+    if(p.coreNgay!==false){
+      let tr=null;   /* buổi core trước; sau ngày sức mạnh (chân, mông đã tập) thì làm A */
+      for(const x of plan){delete x.core;
+        if(x.loai==='suc'||x.sucSau){tr='b';continue}
+        if(['thi','giai','kiem'].includes(x.loai)||x.truocThi||x.truocGiai||x.sauThi)continue;
+        x.core=tr?(tr==='a'?'b':'a'):Math.abs(soNgay('2026-01-05',x.date))%2?'b':'a';tr=x.core}
+    }
     /* Mô tả từng ngày */
     const giaiDoanSM=(quayLai&&i<4)||i<3?'kt':p.ta?'ta':'kt';
     plan.forEach(x=>moTa(x,{X,Z,pc,hr,pha,deload,diBo,i,giaiDoanSM,isRace,p,N,mt}));
@@ -507,7 +516,7 @@ function moTa(x,c){
     }
   }
   if(x.sucSau){x.bt.sm=X.trail?'trail':c.giaiDoanSM;x.buoc.push('Sau buổi chạy: tập sức mạnh (bài bên dưới).')}
-  if(x.core)x.bt.core=1;
+  if(x.core){x.bt.core=x.core;if(x.loai==='nghi')x.buoc.push('Core nhẹ 10–12 phút (bài bên dưới), lúc nào tiện trong ngày.')}
   if(x.phut)x.phut=Math.round(x.phut/5)*5;
 }
 

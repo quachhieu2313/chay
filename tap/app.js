@@ -85,7 +85,7 @@ function norm(h){
     muc:{loai:h.muc.loai,km:+h.muc.km||10,dPlus:+h.muc.dPlus||0,ngay:h.muc.coNgay?h.muc.ngay:'',soTuan:+h.muc.soTuan||12,mucTieu:h.muc.mucTieu,tgMucTieu:h.muc.mucTieu==='thanh-tich'?tgPhut(h.muc.tgMucTieu):0},
     hienTai:{kmTuan:+h.hienTai.kmTuan||0,dai:+h.hienTai.dai||0,nam:+h.hienTai.nam||0},
     thanhTich:h.tt&&h.tt.tg?{km:+h.tt.km,phut:tgPhut(h.tt.tg)}:null,paceNhe:paceGiay(h.paceNhe),
-    chanThuong:h.chanThuong,ngayRanh:h.ngayRanh,soBuoi:+h.soBuoi,ngayDai:+h.ngayDai,doc:h.doc,ta:!!h.ta,ketHop:h.muc.loai==='road'&&!!h.ketHop,kmMin:+h.kmMin||3,tienDo:h.tienDo||'',ngayBoi:h.ngayBoi===''||h.ngayBoi==null?'':+h.ngayBoi,dinhMoi:+h.dinhMoi||0,chinh:h.chinh||{}};
+    chanThuong:h.chanThuong,ngayRanh:h.ngayRanh,soBuoi:+h.soBuoi,ngayDai:+h.ngayDai,doc:h.doc,ta:!!h.ta,ketHop:h.muc.loai==='road'&&!!h.ketHop,kmMin:+h.kmMin||3,tienDo:h.tienDo||'',ngayBoi:h.ngayBoi===''||h.ngayBoi==null?'':+h.ngayBoi,coreNgay:String(h.coreNgay)!=='0',dinhMoi:+h.dinhMoi||0,chinh:h.chinh||{}};
 }
 const MAU=()=>({ten:'',tuoi:'',hrNghi:'',hrMax:'',muc:{loai:'road',km:10,dPlus:'',coNgay:false,ngay:'',soTuan:12,mucTieu:'hoan-thanh'},
   hienTai:{kmTuan:'',dai:'',nam:1},tt:{km:5,tg:''},paceNhe:'',chanThuong:'khong',ngayRanh:[1,3,5,6],soBuoi:4,kmMin:3,tienDo:'',ngayBoi:'',ngayDai:6,doc:'it',ta:false,chinh:{},lienTuc:true,daiHan:{km:10,tg:''}});
@@ -188,7 +188,7 @@ function vNgay(P,id){
   if(d.bt.kd){const ks=d.loai==='nang'?BT.KDN:BT.KD;h+=blk('kd','Trước khi chạy: khởi động',(d.loai==='nang'?'15–18 phút':'12–15 phút')+', '+ks.length+' động tác',ks,['warm'],d.date===TODAY&&!daChay(d),'Làm theo thứ tự từ trên xuống. Động tác nhẹ, biên độ tăng dần, không giữ lâu như giãn cơ.'+(d.loai==='nang'?' A-skip và gót chạm mông làm sau cùng, ngay trước phần chính.':''))}
   if(d.km&&d.loai!=='suc')h+=logForm(P,d);
   else if(d.date<=TODAY)h+=`<details class="blk"${S.log[id]?' open':''}><summary><h3>Hôm nay vẫn chạy?</h3><span class="mut">ghi buổi chạy thêm, được tính vào nhật ký và tiến bộ</span></summary><div class="blkin">${logForm(P,dayOf(P,id))}</div></details>`;
-  if(d.bt.core)h+=blk('core','Core','15 phút, sau buổi chạy hoặc buổi tối',BT.SES.find(s=>s.id==='core').ex,null,false);
+  if(d.bt.core){const x=coreSes(d.bt.core),nang=['dai','dai2','nang'].includes(d.loai);h+=blk('core',x.id==='core'?'Core':x.name,x.time+(nang?', hôm nay mỗi bài 1 hiệp':d.loai==='nghi'?', lúc nào tiện trong ngày':', sau buổi chạy hoặc buổi tối'),x.ex,null,d.loai==='nghi',x.id==='core'?null:x.when)}
   if(d.bt.sm){const ks=d.bt.sm==='trail'?['stepdown','llunge','slrdl','calf1','hike','bal']:BT.SES.find(s=>s.id===d.bt.sm).ex;
     h+=blk('sm',d.bt.sm==='ta'?'Sức mạnh với tạ':d.bt.sm==='trail'?'Sức mạnh cho trail':'Sức mạnh không tạ',d.bt.sm==='ta'?'35–40 phút':'25–30 phút',ks,null,d.loai==='suc')}
   if(d.boi){const x=BT.SES.find(s=>s.id===boiSid(P,d));h+=blk('boi',x.name,x.time,x.ex,x.mini,d.loai==='nghi',x.when+' Không bơi được thì làm bài Chạy dưới nước trong Thư viện, hoặc đạp xe 40–60 phút nhẹ.')}
@@ -350,7 +350,7 @@ const isDone=(k,i)=>!!(S.done[k]||[])[i];
 function dayKeys(d){
   const ks=[];const add=(arr)=>arr.forEach(k=>{const e=BT.E[k];ks.push([k,e.mini?1:e.sets])});
   if(d.bt.kd){add(['warm']);add(d.loai==='nang'?BT.KDN:BT.KD)}
-  if(d.bt.core)add(BT.SES.find(s=>s.id==='core').ex);
+  if(d.bt.core)add(coreSes(d.bt.core).ex);
   if(d.bt.sm)add(d.bt.sm==='trail'?['stepdown','llunge','slrdl','calf1','hike','bal']:BT.SES.find(s=>s.id===d.bt.sm).ex);
   if(d.bt.gc)add(BT.GC);
   if(d.boi){const x=BT.SES.find(s=>s.id===boiSid(PLAN,d));add([...(x.mini||[]),...x.ex])}
@@ -751,7 +751,7 @@ function vHoSo(moi){
   </fieldset>
   <fieldset><legend>Thời gian của bạn</legend>
     <div><span class="help" style="display:block;margin-bottom:6px;font-weight:600;color:var(--mut);font-size:13.5px">Ngày có thể chạy</span><div class="dows">${DOW.map((t,i)=>`<label><input type="checkbox" data-dow="${i}" ${D.ngayRanh.includes(i)?'checked':''}> ${t}</label>`).join('')}</div></div>
-    <div class="fr">${sel('soBuoi','Số buổi chạy mỗi tuần',[[2,'2 buổi'],[3,'3 buổi'],[4,'4 buổi'],[5,'5 buổi'],[6,'6 buổi']])}${sel('kmMin','Buổi chạy ngắn nhất',[[3,'3 km'],[4,'4 km'],[5,'5 km']])}${sel('tienDo','Tiến độ',[['','Bình thường'],['nhanh','Nhanh hơn']])}${sel('ngayBoi','Bơi hoặc đạp xe',[['','Không'],...DOWF.map((t,i)=>[i,t])])}${sel('ngayDai','Ngày chạy dài',DOWF.map((t,i)=>[i,t]))}${sel('doc','Gần nhà có dốc',[['khong','Không (dùng cầu, cầu thang, máy chạy hoặc đường bằng)'],['it','Có vài dốc'],['nhieu','Có đồi núi']])}</div>
+    <div class="fr">${sel('soBuoi','Số buổi chạy mỗi tuần',[[2,'2 buổi'],[3,'3 buổi'],[4,'4 buổi'],[5,'5 buổi'],[6,'6 buổi']])}${sel('kmMin','Buổi chạy ngắn nhất',[[3,'3 km'],[4,'4 km'],[5,'5 km']])}${sel('tienDo','Tiến độ',[['','Bình thường'],['nhanh','Nhanh hơn']])}${sel('ngayBoi','Bơi hoặc đạp xe',[['','Không'],...DOWF.map((t,i)=>[i,t])])}${sel('ngayDai','Ngày chạy dài',DOWF.map((t,i)=>[i,t]))}${sel('coreNgay','Core nhẹ mỗi ngày',[['1','Có, 10–12 phút (xen kẽ A, B)'],['0','Không, 1 buổi Core mỗi tuần']])}${sel('doc','Gần nhà có dốc',[['khong','Không (dùng cầu, cầu thang, máy chạy hoặc đường bằng)'],['it','Có vài dốc'],['nhieu','Có đồi núi']])}</div>
     <label class="row" style="gap:8px;font-weight:600"><input type="checkbox" data-f="ta" ${D.ta?'checked':''}> Có tạ đơn ở nhà</label>
     ${tr?'':`<label class="row" style="gap:8px;font-weight:600"><input type="checkbox" data-f="ketHop" ${D.ketHop?'checked':''}> Cuối tuần chạy dài trên trail <button type="button" class="tip tip-r" data-tip="Cho người chạy cả road lẫn trail: buổi chạy dài mỗi tuần chuyển lên đường mòn, tính theo thời gian và nhịp tim, có số mét leo. Các buổi khác vẫn trên đường bằng." aria-label="Giải thích chạy dài trên trail">?</button></label>`}
   </fieldset>
@@ -996,7 +996,9 @@ const ngayGiua=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5);
 const PHA_PIL=['Nền tảng','Tăng dần','Nâng cao'];
 /* Buổi của một ngày: tuần 1–4 Pilates cơ bản, 5–8 xen kẽ trung cấp, từ tuần 9 trung cấp + 1 buổi nâng cao. Cứ tuần thứ 4 là tuần nhẹ. */
 /* Ngày trong lịch chạy (nếu có): có core, sức mạnh chân, chạy dài/nặng không. */
-function chayNgay(date){const P=S.hs?plan():null,d=P&&P.byId[date];return {core:!!(d&&d.bt&&d.bt.core),sm:!!(d&&d.bt&&d.bt.sm),chan:!!(d&&(d.loai==='dai'||d.loai==='dai2'||d.loai==='nang'))}}
+/* Buổi core của lịch chạy: 'a'/'b' là core nhẹ mỗi ngày, 1 là Core 15 phút. */
+const coreSes=c=>BT.SES.find(s=>s.id===(c==='a'?'corea':c==='b'?'coreb':'core'));
+function chayNgay(date){const P=S.hs?plan():null,d=P&&P.byId[date];return {core:d&&d.bt&&d.bt.core||0,sm:!!(d&&d.bt&&d.bt.sm),chan:!!(d&&(d.loai==='dai'||d.loai==='dai2'||d.loai==='nang'))}}
 /* Chọn buổi A (bụng, lưng) hay B (hông, mông, xoay) cho một ngày Pilates, tránh dồn với lịch chạy:
    cùng ngày tập sức mạnh chân → A; cùng ngày có core → B; cùng ngày chạy dài/nặng, hoặc hôm sau chạy dài/nặng/tập sức mạnh → A (chân đỡ bị tập dồn);
    hôm trước/hôm sau có core → B; còn lại luân phiên A, B theo thứ tự buổi. Hôm trước cũng Pilates thì không lặp lại cùng buổi. */
@@ -1030,7 +1032,7 @@ for(const v of ['1a','1b','2a','2b','3a','3b']){PTAG['pil'+v]='Pilates '+v[1].to
 function nhomNgay(date){
   const ex=[],c=chayNgay(date),P=S.hs?plan():null,d=P&&P.byId[date];
   for(const sid of pilNgay(PX(),date).ds)if(sid.startsWith('pil'))ex.push(...BT.SES.find(s=>s.id===sid).ex);
-  if(c.core)ex.push(...BT.SES.find(s=>s.id==='core').ex);
+  if(c.core)ex.push(...coreSes(c.core).ex);
   return {r:BT.demNhom(ex),core:c.core,sm:c.sm,loai:d&&d.loai};
 }
 function bangNhomTuan(da){
@@ -1077,7 +1079,7 @@ function vPilates(){
   if(N0.nhe&&ss.some(s=>s.id!=='mohong'))h+=`<p class="msg info">Tuần nhẹ: mỗi bài làm khoảng 2/3 số lần, bơi ngắn hơn khoảng 1/3. Cơ thể cần tuần này để hấp thụ 3 tuần trước.</p>`;
   if(!ss.length)h+=`<p class="note">Ngày nghỉ hẳn. Đi bộ nhẹ thì tốt; không cần tập thêm.</p>`;
   {const sp=ss.find(s=>s.id.startsWith('pil'));if(sp){const nh=nhomNgay(PSEL),tr=nhomNgay(LC.addD(PSEL,-1)),A=sp.id.endsWith('a');
-    if(nh.core)h+=`<p class="msg warn">Hôm nay lịch chạy cũng có Core 15 phút. Làm buổi Pilates này là đủ, bỏ Core của lịch chạy.</p>`;
+    if(nh.core)h+=`<p class="msg warn">Hôm nay lịch chạy cũng có Core. Làm buổi Pilates này là đủ, bỏ Core của lịch chạy.</p>`;
     else if(tr.core&&A)h+=`<p class="msg info">Hôm qua đã tập Core. Buổi này nhiều bài bụng: mỗi bài bụng trước làm bớt 1 hiệp.</p>`;
     if(nh.sm&&!A)h+=`<p class="msg warn">Hôm nay lịch chạy có tập sức mạnh chân. Buổi B này cũng nhiều bài mông và hông: chỉ làm phần bụng sâu và giãn, hoặc dời Pilates sang hôm khác.</p>`;
     if(nh.loai==='dai'||nh.loai==='dai2'||nh.loai==='nang')h+=`<p class="msg info">Hôm nay có buổi chạy ${nh.loai==='nang'?'nặng':'dài'}. Tập Pilates cách buổi chạy vài tiếng, mỗi bài làm khoảng 2/3 số lần.</p>`}}

@@ -441,6 +441,8 @@ const SES=[
   {id:'kt',name:'Sức mạnh không tạ',time:'25 phút',when:'2 buổi mỗi tuần trong 2–3 tuần đầu chạy lại. Tập sau buổi chạy nhẹ hoặc ngày không chạy.',ex:['lunge','step','slbridge','slrdl','calf1','band']},
   {id:'ta',name:'Sức mạnh với tạ',time:'35–40 phút',when:'Thay buổi không tạ khi đã chạy 3 buổi mỗi tuần không đau 2–3 tuần. 2 buổi mỗi tuần, cách nhau ít nhất 2 ngày.',ex:['goblet','rdl','bss','thrust','calfw','row','carry']},
   {id:'core',name:'Core 15 phút',time:'15 phút',when:'2–3 lần mỗi tuần, sau buổi chạy nhẹ hoặc buổi tối.',ex:['plank','side','bug','bird','hollow','sup']},
+  {id:'corea',name:'Core nhẹ A: bụng và hông ngoài',time:'10–12 phút',when:'Core nhẹ mỗi ngày, xen kẽ với buổi B để nhóm cơ được nghỉ. Sau buổi chạy hoặc buổi tối. Mức 5–6/10: hết hiệp vẫn còn làm thêm được vài lần. Ngày chạy dài hoặc bài nặng: mỗi bài 1 hiệp.',ex:['bug','plank','side','catcow']},
+  {id:'coreb',name:'Core nhẹ B: lưng và mông',time:'10–12 phút',when:'Core nhẹ mỗi ngày, xen kẽ với buổi A. Mông và lưng giữ hông ngang, thân thẳng khi chạy mỏi. Mức 5–6/10. Ngày chạy dài hoặc bài nặng: mỗi bài 1 hiệp.',ex:['bird','bmarch','clam','child']},
   {id:'core2',name:'Core nâng cao',time:'15 phút',when:'Khi Core 15 phút đã thấy dễ: thay vào 1 trong 2–3 buổi core mỗi tuần.',ex:['bear','mclimb','tap','sideleg','bmarch','hollow']},
   {id:'ky',name:'Kỹ thuật chạy',time:'15 phút',when:'1 lần mỗi tuần, sau khởi động và trước buổi chạy nhẹ. Làm từ tuần 3, khi đã chạy lại không đau.',ex:['march','aski','butt','sll','carioca','bskip']},
   {id:'toi',name:'Giãn cơ buổi tối',time:'12–15 phút',when:'Buổi tối ngày nghỉ hoặc ngày tập chân, nhẹ nhàng trước khi ngủ.',ex:['catcow','child','lhams','fig4','butter','hug']},
