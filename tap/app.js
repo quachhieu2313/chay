@@ -239,13 +239,18 @@ function giaiBox(P,d){
 function sangNen(date,k){const v=[];for(let i=1;i<=14;i++){const x=S.sang[LC.addD(date,-i)];const n=x&&num(x,k);if(n)v.push(n)}if(v.length<3)return null;v.sort((a,b)=>a-b);return v[v.length>>1]}
 function sangKQ(date){
   const x=S.sang[date];if(!x)return['na',[]];
-  const hr=num(x,'hr'),hrv=num(x,'hrv'),ngu=num(x,'ngu'),cg=num(x,'cg');
-  if(!hr&&!hrv&&ngu==null&&cg==null)return['na',[]];
+  const hr=num(x,'hr'),hrv=num(x,'hrv'),ngu=num(x,'ngu'),cg=num(x,'cg'),hp=num(x,'hp'),dau=num(x,'dau');
+  if(!hr&&!hrv&&ngu==null&&cg==null&&hp==null&&!dau)return['na',[]];
+  let loai='';try{const P=plan(),d=P&&dayOf(P,date);loai=d?d.loai:''}catch(e){}
   const bh=sangNen(date,'hr')||(S.hs&&+S.hs.hrNghi)||null,bv=sangNen(date,'hrv'),ly=[];let lv=0;
   if(hr&&bh){if(hr>=bh+8){lv=2;ly.push(`nhịp tim nghỉ ${hr}, cao hơn mức thường (${bh}) ${hr-bh} nhịp`)}else if(hr>=bh+5){lv=Math.max(lv,1);ly.push(`nhịp tim nghỉ ${hr}, cao hơn mức thường ${hr-bh} nhịp`)}}
   if(hrv&&bv){if(hrv<bv*0.75){lv=2;ly.push(`HRV ${hrv}, thấp hơn nhiều so với mức thường (${bv})`)}else if(hrv<bv*0.88){lv=Math.max(lv,1);ly.push(`HRV ${hrv}, thấp hơn mức thường (${bv})`)}}
   if(ngu!=null&&ngu<6){lv=Math.max(lv,1);ly.push(`ngủ ${ngu} tiếng`)}
   if(cg!=null){if(cg<=1){lv=2;ly.push('cảm thấy rất mệt')}else if(cg===2){lv=Math.max(lv,1);ly.push('cảm thấy mệt')}}
+  /* Giờ hồi phục Garmin còn lại lúc sáng: bài nặng/chạy dài cần gần hết (dưới 6 giờ), chạy nhẹ chịu được tới 12 giờ */
+  if(hp!=null&&hp>0){const nang=['nang','dai','dai2','thi','giai'].includes(loai);
+    if(hp>=30){lv=2;ly.push(`Garmin còn ${hp} giờ hồi phục`)}else if(hp>=(nang?6:12)){lv=Math.max(lv,1);ly.push(`Garmin còn ${hp} giờ hồi phục`)}}
+  if(dau===1){lv=Math.max(lv,1);ly.push('cơ còn mỏi, căng')}else if(dau===2){lv=2;ly.push('đau một chỗ')}
   return[['ok','warn','bad'][lv],ly];
 }
 const SANG_NHAN={na:'kiểm tra cơ thể đã hồi phục chưa',ok:'sẵn sàng',warn:'nên tập nhẹ',bad:'nên nghỉ'};
@@ -254,17 +259,58 @@ function sangText(P,d){
   if(lv==='na')return `<p class="hint">Điền vài ô lúc mới thức dậy. Trang so với 14 ngày gần nhất của bạn, nên càng điền đều càng chính xác.</p>`;
   const why=ly.length?' ('+esc(ly.join(', '))+')':'';
   if(lv==='ok')return `<p class="msg ok">Sẵn sàng, tập theo lịch.</p>`;
+  const x=S.sang[d.date]||{},hp=num(x,'hp');
+  if(num(x,'dau')===2)return `<p class="msg bad">Không chạy hôm nay${why}. Đau đúng một điểm (ống quyển, gót, gân gót, gối, bàn chân), đau tăng khi chạy hoặc phải đổi dáng chạy là dấu hiệu chấn thương sớm. Nghỉ 2–3 ngày, đi bộ được thì đi bộ. Ấn vào xương thấy đau, hoặc sau 3 ngày vẫn đau, thì đi khám. Chạy lại bằng 20–30 phút nhẹ, không đau mới tăng dần.</p>`;
+  const nguong=['nang','dai','dai2','thi','giai'].includes(d.loai)?6:12,doi=hp>=nguong?` Hoặc dời sang chiều, khi Garmin còn dưới ${nguong} giờ hồi phục.`:'';
   if(lv==='bad')return `<p class="msg bad">Nên nghỉ hoặc chỉ đi bộ nhẹ 20–30 phút hôm nay${why}. Sáng mai đo lại. Hai ngày liền như vậy thì lịch tuần sau tự giảm.</p>`;
   const goi=d.loai==='nang'?`Đổi bài nặng thành chạy nhẹ ${LC.fmtKm(Math.max(3,Math.round(d.km*0.7)))} km ở vùng 2.`:d.loai==='dai'||d.loai==='dai2'?'Chạy dài bớt 20–30%, giữ vùng 2.':d.loai==='suc'?'Tập sức mạnh bớt một hiệp mỗi bài.':'Chạy như lịch nhưng chậm hơn, có thể bớt 1–2 km.';
-  return `<p class="msg warn">Nên tập nhẹ hôm nay${why}. ${goi}</p>`;
+  return `<p class="msg warn">Nên tập nhẹ hôm nay${why}. ${goi}${doi}</p>`;
 }
 function sangBox(P,d){
   const x=S.sang[d.date]||{},[lv]=sangKQ(d.date);
   const f=(k,lb,ph,tip)=>`<label class="f"><span class="lb">${lb}${tip?`<button type="button" class="tip" data-tip="${esc(tip)}" aria-label="${esc(tip)}">?</button>`:''}</span><input data-sang="${d.date}" data-f="${k}" type="number" inputmode="decimal" placeholder="${ph}" value="${esc(x[k])}"></label>`;
   return `<details class="blk"${d.date===TODAY?' open':''}><summary><h3>Buổi sáng</h3><span class="mut" id="sangnhan">${SANG_NHAN[lv]}</span></summary><div class="blkin">
     <div class="lg">${f('hr','Nhịp tim nghỉ','56','Đo lúc mới thức dậy, hoặc lấy số nhịp tim nghỉ hôm nay trên đồng hồ.')}${f('hrv','HRV (ms)','45','Số HRV qua đêm trên đồng hồ (Garmin: HRV Status). Không có thì bỏ trống.')}${f('ngu','Giờ ngủ','7')}
-    <label class="f"><span class="lb">Cảm giác</span><select data-sang="${d.date}" data-f="cg"><option value="">–</option>${[[5,'Rất khoẻ'],[4,'Khoẻ'],[3,'Bình thường'],[2,'Mệt'],[1,'Rất mệt']].map(([v,t])=>`<option value="${v}"${String(x.cg)===String(v)?' selected':''}>${t}</option>`).join('')}</select></label></div>
-    <div id="sangkq">${sangText(P,d)}</div></div></details>`;
+    <label class="f"><span class="lb">Cảm giác</span><select data-sang="${d.date}" data-f="cg"><option value="">–</option>${[[5,'Rất khoẻ'],[4,'Khoẻ'],[3,'Bình thường'],[2,'Mệt'],[1,'Rất mệt']].map(([v,t])=>`<option value="${v}"${String(x.cg)===String(v)?' selected':''}>${t}</option>`).join('')}</select></label>
+    ${f('hp','Hồi phục còn (giờ)','0','Số giờ hồi phục còn lại trên đồng hồ Garmin lúc mới dậy (Recovery Time). Đã hồi phục xong thì ghi 0.')}
+    <label class="f"><span class="lb">Đau, mỏi</span><select data-sang="${d.date}" data-f="dau"><option value="">–</option>${[[0,'Không'],[1,'Mỏi, căng cơ'],[2,'Đau một chỗ']].map(([v,t])=>`<option value="${v}"${String(x.dau)===String(v)?' selected':''}>${t}</option>`).join('')}</select></label></div>
+    <div id="sangkq">${sangText(P,d)}</div>
+    <div class="row" style="margin-top:8px"><button class="btn sm" type="button" data-a="baoCao">Chép báo cáo 14 ngày</button><span class="mut" style="font-size:14px">dán vào chat để Claude xem lịch, hồi phục và điều chỉnh</span></div></div></details>`;
+}
+
+/* ---------- Báo cáo 14 ngày: văn bản để dán vào chat ----------
+   Không có tên, email. Gồm hồ sơ, mục tiêu, vùng tim, 14 ngày qua (lịch, thực tế, buổi sáng) và 7 ngày tới. */
+function baoCao(){
+  const P=plan();if(!P)return 'Chưa có hồ sơ.';
+  const hs=S.hs,m=hs.muc||{},V=P.vung.hr,CG={5:'rất khoẻ',4:'khoẻ',3:'bình thường',2:'mệt',1:'rất mệt'},DAU={0:'không',1:'mỏi, căng cơ',2:'đau một chỗ'};
+  const n=v=>v===''||v==null?null:v,o=[];
+  o.push(`BÁO CÁO CHẠY BỘ, ${dmy(TODAY)}`);
+  o.push(`Mục tiêu khối này: ${m.loai==='trail'?'trail':'đường bằng'} ${m.km} km${m.tgMucTieu?' trong '+m.tgMucTieu:''}${m.coNgay&&m.ngay?', thi '+dmy(m.ngay):''}, ${P.tuan.length} tuần (${dmy(P.batDau)}–${dmy(P.ketThuc)}).`+(hs.daiHan&&hs.daiHan.km?` Dài hạn: ${hs.daiHan.km} km trong ${hs.daiHan.tg||'?'}.`:''));
+  o.push(`Nhịp tim: tối đa ${V.max}, nghỉ ${V.nghi}${V.lthr?', ngưỡng '+V.lthr:''}. Chạy nhẹ ${V.nhe[0]}–${V.nhe[1]}, trần ${V.tran}. Chạy dài ${V.dai[0]}–${V.dai[1]}.`+(P.vung.pace?` VDOT ${P.vung.pace.V}.`:''));
+  const cw=P.tuan.find(t=>t.start<=TODAY&&TODAY<=LC.addD(t.start,6));
+  if(cw)o.push(`Đang ở tuần ${cw.i+1}/${P.tuan.length} (${LC.TEN_PHA[cw.pha]}${cw.deload?', giảm tải':''}), kế hoạch ${LC.fmtKm(cw.km)} km.`);
+  const sumKm=(a,b)=>{let k=0;for(let i=a;i<b;i++){const L=S.log[LC.addD(TODAY,-i)];k+=L&&num(L,'km')||0}return Math.round(k*10)/10};
+  o.push(`Km thực tế: 7 ngày qua ${sumKm(0,7)}, 7 ngày trước đó ${sumKm(7,14)}, trung bình 4 tuần ${Math.round(sumKm(0,28)/4*10)/10}/tuần.`);
+  o.push('','14 NGÀY QUA (lịch | thực tế | buổi sáng):');
+  for(let i=13;i>=0;i--){
+    const dt=LC.addD(TODAY,-i),d=P.byId[dt]||dayOf(P,dt),L=S.log[dt]||{},x=S.sang[dt]||{};
+    const lich=d?d.ten+(d.hr?` (tim ${d.hr[0]}–${d.hr[1]})`:''):'–';
+    let th='chưa ghi';
+    if(num(L,'km')){const ps=paceOf(L);th=`${L.km} km${L.tg?' '+L.tg:''}${ps?' ('+LC.fmtP(ps)+'/km)':''}${n(L.gio)?' lúc '+L.gio:''}${n(L.hr)?', tim TB '+L.hr:''}${n(L.hrmax)?'/max '+L.hrmax:''}${L.troi!=null?', trôi '+L.troi+'%':''}${+L.diBo?', đi bộ '+L.diBo+' phút':''}${n(L.leo)&&+L.leo>=50?', leo '+L.leo+' m':''}${hetSuc(d||{},L)?', chạy hết sức':''}`}
+    else if(d&&!d.km)th=(S.done[dt+':run']||Object.keys(S.done).some(k=>k.startsWith(dt+':')))?'đã tập':'–';
+    if(n(L.nt))th+=`. Ghi chú: ${L.nt}`;
+    const sg=[n(x.hr)&&'tim nghỉ '+x.hr,n(x.hrv)&&'HRV '+x.hrv,n(x.ngu)&&'ngủ '+x.ngu+'h',n(x.cg)&&CG[x.cg],n(x.hp)!=null&&n(x.hp)!==null&&'Garmin còn '+x.hp+'h hồi phục',n(x.dau)&&DAU[x.dau]&&'đau: '+DAU[x.dau]].filter(Boolean).join(', ');
+    o.push(`${DOW[(new Date(dt).getDay()+6)%7]} ${dm(dt)} | ${lich} | ${th}${sg?' | '+sg:''}`);
+  }
+  o.push('','7 NGÀY TỚI:');
+  for(let i=1;i<=7;i++){const dt=LC.addD(TODAY,i),d=P.byId[dt];o.push(`${DOW[(new Date(dt).getDay()+6)%7]} ${dm(dt)} | ${d?d.ten+(d.hr?` (tim ${d.hr[0]}–${d.hr[1]})`:''):'–'}`)}
+  return o.join('\n');
+}
+async function chepBaoCao(){
+  const t=baoCao();
+  try{await navigator.clipboard.writeText(t);alert('Đã chép báo cáo 14 ngày. Dán vào khung chat với Claude.')}
+  catch(e){const w=document.createElement('textarea');w.value=t;w.style.cssText='position:fixed;inset:10% 5%;width:90%;height:80%;z-index:99';document.body.appendChild(w);w.select();
+    try{document.execCommand('copy');alert('Đã chép báo cáo 14 ngày. Dán vào khung chat với Claude.')}catch(e2){alert('Không chép tự động được: chọn hết chữ trong khung rồi chép tay.');return}w.remove()}
 }
 
 /* ---------- Trời nóng: chỉnh pace theo nhiệt độ + điểm sương ---------- */
@@ -431,6 +477,7 @@ function ghiNhieu(list,nguon){
     Object.assign(L,{km:String(Math.round(km*100)/100),tg:fmtGiay(gi),hr:hr?String(hr):'',hrmax:hrmax?String(hrmax):'',src:xs.length>1?xs.length+' buổi, '+nguon:(xs[0].ten||nguon),nhap:1});
     if(cad)L.cad=String(cad);if(leo!=null)L.leo=String(leo);
     if(xs.length===1&&xs[0].km1&&date>=gan)Object.assign(L,{km1:xs[0].km1,troi:xs[0].troi,diBo:xs[0].diBo});
+    const gio=xs.map(x=>x.gio).filter(Boolean).sort()[0];if(gio)L.gio=gio;
     if(!L.giay&&date>=gan&&giayMac())L.giay=giayMac().id;
     const trail=xs.some(x=>x.trail),d=P?dayOf(P,date):{dh:'road'};
     if(trail!==((d.dh||'road')==='trail'))L.dh=trail?'trail':'road';else delete L.dh;
@@ -1092,7 +1139,7 @@ function vDuLieu(){
   <div><h3>Ai đọc được</h3><p>Chỉ bạn. Quy tắc máy chủ chỉ cho chính tài khoản đó đọc, ghi dữ liệu của mình. Người khác có link trang cũng chỉ thấy trang trống của họ.</p></div>
   <div><h3>Lưu những gì</h3><p>Hồ sơ bạn điền (tuổi, nhịp tim, mục tiêu, ngày rảnh), số liệu các buổi chạy và ô đánh dấu. Từ file đồng hồ chỉ lấy các con số của buổi chạy, không lưu vị trí hay đường chạy.</p></div></div>
   <p class="msg info">${user?`Đang đăng nhập: <b>${esc(user.email)}</b>.`:'Chưa đăng nhập.'}</p>
-  <div class="row"><button class="btn" type="button" data-a="xuat">Tải dữ liệu về máy (JSON)</button><label class="btn" for="nhap">Nhập từ file<input id="nhap" type="file" accept="application/json" hidden></label>
+  <div class="row"><button class="btn" type="button" data-a="baoCao">Chép báo cáo 14 ngày</button><button class="btn" type="button" data-a="xuat">Tải dữ liệu về máy (JSON)</button><label class="btn" for="nhap">Nhập từ file<input id="nhap" type="file" accept="application/json" hidden></label>
   <button class="btn" type="button" data-a="chuyen">Chuyển từ trang Lịch tập chạy lại</button>
   <button class="btn" type="button" data-a="xoa" style="color:var(--bd)">${user?'Xoá toàn bộ dữ liệu (máy này và tài khoản)':'Xoá dữ liệu trên máy này'}</button></div>
   <h3 style="margin-top:28px">Nhập lịch sử từ Garmin</h3>${nhapBox()}
@@ -1151,6 +1198,7 @@ document.addEventListener('click',async ev=>{
     case 'gpDi':{const v=($('#gpNgay')||{}).value;if(!v){$('#gpNgay').focus();break}location.hash='#/ngay/'+v;setTimeout(()=>{const b=$('#gpbox');if(b){b.open=true;b.scrollIntoView({block:'start'})}},120);break}
     case 'tbXong':delete S.hs.thongBao;save();keep(render);break;
     case 'khoiMoi':if(confirm('Kết thúc khối đang tập và tạo khối tiếp theo từ số liệu nhật ký? Các tuần còn lại của khối này sẽ bỏ.')){khoiTiep(plan(),'Bạn đã bắt đầu khối mới sớm.');location.hash='#/lich'}break;
+    case 'baoCao':chepBaoCao();break;
     case 'xuat':taiFile(JSON.stringify({ung_dung:'lich-chay-ca-nhan',xuat_luc:new Date().toISOString(),...S,anim:undefined},null,1),'lich-chay-'+TODAY+'.json','application/json');break;
     case 'xoa':if(confirm(user?'Xoá vĩnh viễn hồ sơ, lịch và mọi ghi chép trong tài khoản và trên máy này? Không hoàn tác được.':'Xoá hồ sơ và ghi chép trên máy này?')){
       try{if(user)await SYNC.wipe()}catch(e){alert('Không xoá được trên máy chủ: '+(e.code||e.message)+'. Thử lại khi có mạng.');break}

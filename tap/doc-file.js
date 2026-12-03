@@ -159,7 +159,8 @@ function phanTich(diem,tong){
   }
   const t0s=tong.bd||diem[0].t;
   const km=m/1000;
-  return {date:ymd(new Date(t0s*1000)),km:Math.round(km*100)/100,giay:Math.round(giay),
+  const d0=new Date(t0s*1000);
+  return {date:ymd(d0),gio:pad(d0.getHours())+':'+pad(d0.getMinutes()),km:Math.round(km*100)/100,giay:Math.round(giay),
     hr:tong.hr||(hrS?Math.round(hrT/hrS):null),hrmax:tong.hrmax||(hrMax||null),
     cad:cadS>=60?Math.round(cadT/cadS):null,diBo:Math.round(diBo/60),leo:leo==null?null:Math.round(leo),troi,km1,
     goiY:leo!=null&&km>0&&leo/km>=15?'trail':'road'};
