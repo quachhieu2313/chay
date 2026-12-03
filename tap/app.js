@@ -70,7 +70,7 @@ function tuDieuChinh(P){
     const cao=ez.filter(([x,L])=>num(L,'hr')&&x.hr&&num(L,'hr')>x.hr[1]+2).length;if(cao>=2)lo(0.85,`${cao} buổi nhẹ tim cao hơn vùng`);
     const met=ez.filter(([,L])=>(num(L,'rpe')||0)>=7).length;if(met>=2)lo(0.85,`${met} buổi nhẹ thấy quá sức`);
     const troi=ez.filter(([x,L])=>L.troi>8&&dhOf(x)==='road').length;if(troi>=2)lo(0.9,`${troi} buổi tim trôi cao`);
-    const sx=t.days.filter(x=>sangKQ(x.date)[0]==='bad').length;if(sx>=2)lo(0.85,`${sx} buổi sáng cơ thể chưa hồi phục`);
+    const sx=t.days.filter(x=>sangKQ(x.date,x.loai)[0]==='bad').length;if(sx>=2)lo(0.85,`${sx} buổi sáng cơ thể chưa hồi phục`);
     if(LC.addD(t.start,6)<TODAY){const ghi=runs.filter(x=>daChay(x)||num(S.log[x.date]||{},'km')).length;if(ghi>0&&ghi/runs.length<0.5)lo(0.85,`chỉ chạy ${ghi}/${runs.length} buổi`)}
     if(f<1&&!(nx.deload&&f>0.78))out[nx.start]={f,ly,tu:t.i};
   }
@@ -237,11 +237,10 @@ function giaiBox(P,d){
 }
 /* ---------- Kiểm tra buổi sáng ---------- */
 function sangNen(date,k){const v=[];for(let i=1;i<=14;i++){const x=S.sang[LC.addD(date,-i)];const n=x&&num(x,k);if(n)v.push(n)}if(v.length<3)return null;v.sort((a,b)=>a-b);return v[v.length>>1]}
-function sangKQ(date){
+function sangKQ(date,loai=''){
   const x=S.sang[date];if(!x)return['na',[]];
   const hr=num(x,'hr'),hrv=num(x,'hrv'),ngu=num(x,'ngu'),cg=num(x,'cg'),hp=num(x,'hp'),dau=num(x,'dau');
   if(!hr&&!hrv&&ngu==null&&cg==null&&hp==null&&!dau)return['na',[]];
-  let loai='';try{const P=plan(),d=P&&dayOf(P,date);loai=d?d.loai:''}catch(e){}
   const bh=sangNen(date,'hr')||(S.hs&&+S.hs.hrNghi)||null,bv=sangNen(date,'hrv'),ly=[];let lv=0;
   if(hr&&bh){if(hr>=bh+8){lv=2;ly.push(`nhịp tim nghỉ ${hr}, cao hơn mức thường (${bh}) ${hr-bh} nhịp`)}else if(hr>=bh+5){lv=Math.max(lv,1);ly.push(`nhịp tim nghỉ ${hr}, cao hơn mức thường ${hr-bh} nhịp`)}}
   if(hrv&&bv){if(hrv<bv*0.75){lv=2;ly.push(`HRV ${hrv}, thấp hơn nhiều so với mức thường (${bv})`)}else if(hrv<bv*0.88){lv=Math.max(lv,1);ly.push(`HRV ${hrv}, thấp hơn mức thường (${bv})`)}}
@@ -255,7 +254,7 @@ function sangKQ(date){
 }
 const SANG_NHAN={na:'kiểm tra cơ thể đã hồi phục chưa',ok:'sẵn sàng',warn:'nên tập nhẹ',bad:'nên nghỉ'};
 function sangText(P,d){
-  const[lv,ly]=sangKQ(d.date);
+  const[lv,ly]=sangKQ(d.date,d.loai);
   if(lv==='na')return `<p class="hint">Điền vài ô lúc mới thức dậy. Trang so với 14 ngày gần nhất của bạn, nên càng điền đều càng chính xác.</p>`;
   const why=ly.length?' ('+esc(ly.join(', '))+')':'';
   if(lv==='ok')return `<p class="msg ok">Sẵn sàng, tập theo lịch.</p>`;
@@ -267,7 +266,7 @@ function sangText(P,d){
   return `<p class="msg warn">Nên tập nhẹ hôm nay${why}. ${goi}${doi}</p>`;
 }
 function sangBox(P,d){
-  const x=S.sang[d.date]||{},[lv]=sangKQ(d.date);
+  const x=S.sang[d.date]||{},[lv]=sangKQ(d.date,d.loai);
   const f=(k,lb,ph,tip)=>`<label class="f"><span class="lb">${lb}${tip?`<button type="button" class="tip" data-tip="${esc(tip)}" aria-label="${esc(tip)}">?</button>`:''}</span><input data-sang="${d.date}" data-f="${k}" type="number" inputmode="decimal" placeholder="${ph}" value="${esc(x[k])}"></label>`;
   return `<details class="blk"${d.date===TODAY?' open':''}><summary><h3>Buổi sáng</h3><span class="mut" id="sangnhan">${SANG_NHAN[lv]}</span></summary><div class="blkin">
     <div class="lg">${f('hr','Nhịp tim nghỉ','56','Đo lúc mới thức dậy, hoặc lấy số nhịp tim nghỉ hôm nay trên đồng hồ.')}${f('hrv','HRV (ms)','45','Số HRV qua đêm trên đồng hồ (Garmin: HRV Status). Không có thì bỏ trống.')}${f('ngu','Giờ ngủ','7')}
@@ -1235,7 +1234,7 @@ document.addEventListener('drop',ev=>{const lg=ev.target.closest&&ev.target.clos
 document.addEventListener('input',ev=>{
   const t=ev.target;
   if(t.dataset.l&&t.tagName!=='SELECT'&&t.type!=='checkbox'){luuLog(t);return}
-  if(t.dataset.sang){const x=S.sang[t.dataset.sang]||(S.sang[t.dataset.sang]={});x[t.dataset.f]=t.value;if(!Object.values(x).some(v=>v!==''&&v!=null))delete S.sang[t.dataset.sang];save();const P=plan(),d=P.byId[t.dataset.sang]||dayOf(P,t.dataset.sang),k=$('#sangkq'),n=$('#sangnhan');if(k)k.innerHTML=sangText(P,d);if(n)n.textContent=SANG_NHAN[sangKQ(d.date)[0]];clearTimeout(tTt);tTt=setTimeout(ttw,400);return}
+  if(t.dataset.sang){const x=S.sang[t.dataset.sang]||(S.sang[t.dataset.sang]={});x[t.dataset.f]=t.value;if(!Object.values(x).some(v=>v!==''&&v!=null))delete S.sang[t.dataset.sang];save();const P=plan(),d=P.byId[t.dataset.sang]||dayOf(P,t.dataset.sang),k=$('#sangkq'),n=$('#sangnhan');if(k)k.innerHTML=sangText(P,d);if(n)n.textContent=SANG_NHAN[sangKQ(d.date,d.loai)[0]];clearTimeout(tTt);tTt=setTimeout(ttw,400);return}
   if(t.dataset.troi){const w=troiLay();w[t.dataset.troi]=t.value;try{localStorage.setItem('lcn-troi',JSON.stringify(w))}catch(e){}const P=plan(),k=$('#nongkq');if(k)k.innerHTML=nongText(dayOf(P,CUR));return}
   if(t.dataset.f&&D&&t.closest('#hsf')&&t.tagName==='INPUT'&&t.type!=='checkbox'){setP(D,t.dataset.f,t.value);clearTimeout(tPrev);tPrev=setTimeout(xemTruoc,250)}
 });
