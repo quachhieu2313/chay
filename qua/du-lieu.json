@@ -1,35 +1,35 @@
 {
- "capNhat": "2026-12-04T18:17+07:00",
+ "capNhat": "2026-12-05T10:51+07:00",
  "nguon": [
   {
    "ten": "Báo chí (Google News)",
    "url": "https://news.google.com/",
-   "so": 60,
-   "luc": "2026-12-04T18:13+07:00"
+   "so": 66,
+   "luc": "2026-12-05T10:47+07:00"
   },
   {
    "ten": "Co.opmart",
    "url": "https://co-opmart.com.vn/tin-khuyen-mai",
    "so": 1,
-   "luc": "2026-12-04T18:13+07:00"
+   "luc": "2026-12-05T10:47+07:00"
   },
   {
    "ten": "Circle K",
    "url": "https://www.circlek.com.vn/vi/specials-offers/",
    "so": 1,
-   "luc": "2026-12-04T18:13+07:00"
+   "luc": "2026-12-05T10:47+07:00"
   },
   {
    "ten": "GS25",
    "url": "https://gs25.com.vn/vi/tin-tuc",
-   "so": 3,
-   "luc": "2026-12-04T18:14+07:00"
+   "so": 2,
+   "luc": "2026-12-05T10:48+07:00"
   },
   {
    "ten": "Ministop",
    "url": "https://ministop.vn/vi/campaign",
    "so": 0,
-   "luc": "2026-12-04T18:15+07:00"
+   "luc": "2026-12-05T10:49+07:00"
   },
   {
    "ten": "7-Eleven",
@@ -42,7 +42,7 @@
    "ten": "Kingfoodmart",
    "url": "https://kingfoodmart.com/",
    "so": 2,
-   "luc": "2026-12-04T18:15+07:00"
+   "luc": "2026-12-05T10:49+07:00"
   },
   {
    "ten": "Bách hóa Xanh (sản phẩm)",
@@ -61,8 +61,8 @@
   {
    "ten": "Kingfoodmart (sản phẩm)",
    "url": "https://kingfoodmart.com/kingfoodmart/campaigns/khuyen-mai-gia-tot",
-   "so": 6,
-   "luc": "2026-12-04T18:17+07:00"
+   "so": 5,
+   "luc": "2026-12-05T10:51+07:00"
   }
  ],
  "nhom": {
@@ -344,31 +344,6 @@
  ],
  "uuDai": [
   {
-   "ten": "Thể lệ chương trình minigame \"dấu hiệu 25\"",
-   "cua": [
-    "GS25"
-   ],
-   "nhom": "tien-loi",
-   "tu": "2026-11-21",
-   "den": "2026-12-04",
-   "ngayTin": "2026-12-04",
-   "nhan": [
-    "giam-gia"
-   ],
-   "gia": null,
-   "hangTuan": "",
-   "chinhThuc": true,
-   "link": [
-    {
-     "nguon": "GS25",
-     "url": "https://gs25.com.vn/vi/tin-tuc/the-le-chuong-trinh-minigame-dau-hieu-25"
-    }
-   ],
-   "tom": "Trở về 1. Tên chương trình: DẤU HIỆU 25 2. Nơi diễn ra chương trình • Fanpage Facebook GS25 VietNam: https://www.facebook.com/helloGS25 • Tài khoản TikTok chính thức của GS25 Việt Nam: https://www.tiktok.com/@gs25vietna",
-   "_nguon": "GS25",
-   "id": "5f53243d1247"
-  },
-  {
    "ten": "Vào hội 25: chốt đơn, điểm thành viên x4",
    "cua": [
     "GS25"
@@ -376,7 +351,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-01",
    "den": "2026-12-24",
-   "ngayTin": "2026-12-04",
+   "ngayTin": "2026-12-05",
    "nhan": [
     "giam-gia"
    ],
@@ -401,7 +376,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-01",
    "den": "2026-12-24",
-   "ngayTin": "2026-12-04",
+   "ngayTin": "2026-12-05",
    "nhan": [
     "giam-gia"
    ],
@@ -426,7 +401,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-04",
    "den": "2026-12-29",
-   "ngayTin": "2026-12-04",
+   "ngayTin": "2026-12-05",
    "nhan": [
     "giam-gia"
    ],
@@ -474,7 +449,7 @@
    "nhom": "sieu-thi",
    "tu": "2026-11-01",
    "den": "2027-02-05",
-   "ngayTin": "2026-12-04",
+   "ngayTin": "2026-12-05",
    "nhan": [
     "mien-phi",
     "duoi-10k"
@@ -629,11 +604,35 @@
    "link": [
     {
      "nguon": "Danang Fantasticity",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV2Ytd004cVN3Mmk5ZVVwUk9mTTNlSi0wVXNXNVdYS1M0LXJseU5fSTJQT2FCSnJJbnNVQjA1TS00S2l0MlB2YUZkN1lraWpwckQ2cjdwWGxlSEMwWU1kMlJWd0RDMmdMOTJWejl0SlpRcHIzaGVOUXpuNW4yelRURHZzR2E3dk1hZENyeWVISGQwaHdlNjFINDJ4MzMwS0J0ejFOZk5odGZ4QzZZZy1yY05uNTlyaktJc0h6UGtQWQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmVsVmtlaXd6N2N0TkNCQUI2NjBnRnFNc1UyRmRoVDJaMWY5TGR3SzZNX2F4U0FzUUhIYjcyVHBFMjlwTGZrd3ZOaDZvMUVHX2VLZkNRbEhYaFptdVBRYzE2bG1SVzRzd0llSWF6X0UtaU1ZM1RjMjIxQ1JsWVFBdHJFOTJ1QkkxMVJ3ekRpZlRtOXVBdU5QUS01YjB5WEhKaDhQZHZPeWlmYXNNdV9BNmJKNFVkRUUyVmxv?oc=5"
     }
    ],
    "_nguon": "Báo chí (Google News)",
    "id": "7fd594249d90"
+  },
+  {
+   "ten": "LOTTE MART tung loạt ưu đãi mừng sinh nhật 18 tuổi",
+   "cua": [
+    "Lotte Mart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-19",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Bnews.vn",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVWRHTG9jSVJMSVFmNEgxWkozQUczeE5taWZ5UnBJYnJDanNoZ1lpYlplSFVrcG5Qb1B2V2pBRk5jRDk1eUM1c09JVVRJVzNFX3U4dFR3S0NDdlpuZTVPd1dad1JRc2MzeUN5ZmF6NUJCNDVyd0ktT0l3RURNeENTWDdMZUViUQ?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "5c959c77ec59"
   },
   {
    "ten": "CellphoneS mở bán Huawei Watch 6 Series: Giá ưu đãi chỉ từ 9.49 triệu đồng, nhận thêm quà tặng giá trị",
@@ -730,6 +729,30 @@
    ],
    "_nguon": "Báo chí (Google News)",
    "id": "1b2c5c3b5c5e"
+  },
+  {
+   "ten": "Mừng tuổi 18, LOTTE MART tri ân khách hàng với cơ hội trúng ô tô điện VinFast và loạt ưu đãi hấp dẫn",
+   "cua": [
+    "Lotte Mart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-20",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Eva.vn",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTJsV1J2Z3lCclFSS0J6TVFrVEpwZmM5cEl0d2VkYlhUZ0JzV2tfVFZGSW1WZW1aSEI0V3BPUUNGV3lwOHdvTHBZX1NCMWthbjhvMWZOZVlVYlNvMmRTWWpUYlU2cGVYTXZjU183YWhpZkNPUlNEMURfbkQ3T0NnLUJSOWRzZWN4cTQtSzVBS1BZM2ZzUlNnSVdnemFoUkpyYmdwMHdSaHlFU19mTnE1ZWN2Y2NVMGsxZ2dha0gxalNONzd3SHVNUFdIRklwQ3RHNVBKZ2tR?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "fb33d715ff0f"
   },
   {
    "ten": "Tuần lễ khai trương FPT Shop 464 Lê Duẩn: Điện máy giảm đến 50%, săn quà công nghệ hấp dẫn",
@@ -1027,6 +1050,30 @@
    "id": "344ef4874a6b"
   },
   {
+   "ten": "Mua iPhone 18 Series bằng thẻ Nam Á Bank JCB, giảm ngay 2 triệu đồng tại FPT Shop",
+   "cua": [
+    "FPT Shop"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-11-30",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "FPT Shop",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUNCVTdZclpqMS15NXNWb2J5RGxrLW5CeEUzZlZXc2x0WlZoX2ZKLThEc2t5dGtnMkVzbEYtVGN2RnNhQ0xmUzlhdV9zdDZCM1p2NllBbVJBWTVfSmRkUnRzUEtpS3lrWE5wcVRGOTlSMFB3aVVWZUtnWG1pcngtaG1obVEzdEhmb1lkejF3WnNPZHphZHkzUlJQLVNDa0diSHNDWjVRRmV0V0FnSV96MkdDcFF4NExnVHFRby1hMnB1NTZQVGlGdk5rMGw4Zw?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "082b96c46f7d"
+  },
+  {
    "ten": "CellphoneS Flash Sale chiều 30/11: Cơ hội mua đồ công nghệ giá hời chỉ từ 199K!",
    "cua": [
     "CellphoneS"
@@ -1073,31 +1120,6 @@
    ],
    "_nguon": "Báo chí (Google News)",
    "id": "f897ac75844f"
-  },
-  {
-   "ten": "Cuối tuần Online tại Thế Giới Di Động: Sale khủng quà nhiều, quay số trúng quà 0đ",
-   "cua": [
-    "Thế Giới Di Động"
-   ],
-   "nhom": "dien-may",
-   "tu": null,
-   "den": null,
-   "ngayTin": "2026-12-01",
-   "nhan": [
-    "mien-phi",
-    "tang"
-   ],
-   "gia": null,
-   "hangTuan": "",
-   "chinhThuc": false,
-   "link": [
-    {
-     "nguon": "Thế Giới Di Động",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb05UZzc2TnVYeFdHaVVIbGl2Uk5HaXNTeWtZMGVZNmtPYW40Z0hubkp6Tl9yWXVPd1owMnZ2OWVXSWVoYlBaSkIweGQwa29yTzhpb1hvOFBBZGdqTTlsckdtSW5qYm10WGIyR2s1NWEtTkN3aXVaaFk2WmZsU1BhM3R6T29hS3k0U2dBNmhZOE9VNUc5V1E5bkxNVUtvQ1lFY0Rnb1lkcXdWaXF2MzhqaktrSWFpekh2TTM2RDVoV3BXd1E?oc=5"
-    }
-   ],
-   "_nguon": "Báo chí (Google News)",
-   "id": "5fa071a2b0b8"
   },
   {
    "ten": "Pharmacity mang \"Góc Mẹ & Bé\" chính hãng và vòng quay quà tặng đến Học viện Thai kỳ 2026",
@@ -1172,52 +1194,28 @@
    "id": "d55e256ab7e5"
   },
   {
-   "ten": "Kingfoodmart: Ưu đãi Online",
+   "ten": "LOTTE Cinema và Sunrise Pictures ra mắt BÀ CHÚA TUYẾT: Giá vé ưu đãi mùa Giáng sinh 2026",
    "cua": [
-    "Kingfoodmart"
+    "Lotte Cinema"
    ],
-   "nhom": "sieu-thi",
+   "nhom": "rap",
    "tu": null,
    "den": null,
-   "ngayTin": "2026-12-04",
+   "ngayTin": "2026-12-03",
    "nhan": [
     "giam-gia"
    ],
    "gia": null,
    "hangTuan": "",
-   "chinhThuc": true,
+   "chinhThuc": false,
    "link": [
     {
-     "nguon": "Kingfoodmart",
-     "url": "https://kingfoodmart.com/kingfoodmart/campaigns/uu-dai-online"
+     "nguon": "aFamily",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObzVsSDg2M1p6anV0SzZUWTFfT2IyV0FQQXpmZ0V4MWprSjdQRHgwZWNBSExiYkVLYmpDZnh1VFhuUUVkWkxwcjh0Q29LajdxVkRIczJzRVNSTWxnalpsY1dJdFlPbXBxMmhXNmJwRkJkakI5U2h3X00yMjZaemJlRHNiSUVvWDV6MnAzU2VLTW5PWk9qWTM0RmlIR2xqNjZsOFBwSmVwcU5jVDlVaTRLaVE2SFBRZmpCazhUd1huci1SZnNydXlPS09vSEhZNmRjT0QwVHdvR1BVZ3lfQVVfNkF0d29nbVNwTDZIQm42dzAxdUtHbjZDc3JNWFhBNjJvQlI4WnJzRVVrZw?oc=5"
     }
    ],
-   "_nguon": "Kingfoodmart",
-   "id": "84f5ef87f1d2"
-  },
-  {
-   "ten": "Kingfoodmart: Khuyến mãi giá tốt",
-   "cua": [
-    "Kingfoodmart"
-   ],
-   "nhom": "sieu-thi",
-   "tu": null,
-   "den": null,
-   "ngayTin": "2026-12-04",
-   "nhan": [
-    "giam-gia"
-   ],
-   "gia": null,
-   "hangTuan": "",
-   "chinhThuc": true,
-   "link": [
-    {
-     "nguon": "Kingfoodmart",
-     "url": "https://kingfoodmart.com/kingfoodmart/campaigns/khuyen-mai-gia-tot"
-    }
-   ],
-   "_nguon": "Kingfoodmart",
-   "id": "cf2de7e99796"
+   "_nguon": "Báo chí (Google News)",
+   "id": "7ccd45f5b568"
   },
   {
    "ten": "Bảng giá iPhone 11 cũ năm 2026 tại CellphoneS, chi tiết ưu đãi",
@@ -1244,6 +1242,30 @@
    "id": "610a923bcf57"
   },
   {
+   "ten": "Tháng Samsung tại Điện Máy XANH: Deal lớn đón Tết, ưu đãi đến 8 triệu đồng",
+   "cua": [
+    "Điện Máy Xanh"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-04",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "TechSign.in",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iczZpZE1oekQ3bkR2MngwYndjZjROclRTVFRCOERicE1KZVVLQ3FvS0NENUhxVGlTVTBkdmQtUW1VQzUyYWxaY3R6cDlZd3hhNDR6ZW1GU0E5dGJDWDRtS0ZXMENPVk00TjhSLVc3YXpoYmVz?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "3afdd58d6859"
+  },
+  {
    "ten": "12.12 Lazada sale gì?",
    "cua": [
     "Lazada"
@@ -1266,6 +1288,30 @@
    ],
    "_nguon": "Báo chí (Google News)",
    "id": "d1654d9d693b"
+  },
+  {
+   "ten": "Lazada mở đại tiệc mua sắm 12-12 với hàng triệu ưu đãi",
+   "cua": [
+    "Lazada"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-04",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "BÁO SÀI GÒN GIẢI PHÓNG",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0xtSlJTQUFwSFpQOFV3aWRHM2hHeWY3UGI5WVhvX0pIc2ZGNndEVi1hQ2JXYkdNYzZycVZnNkoyRjhrWUMwZGVsQ2U0Q1JwOXRrMFBjV3k0bEF6cG8tZDQzWHdiX2stdm1oclY3elJrM0w3eWJ6V0V2b2RyamFUX1ROa0F1QWd0NUZyaXlaWFNCNWxRanF2UkVB?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "05cfcc5aad50"
   },
   {
    "ten": "Lazada tung đại tiệc sale 12.12, ưu đãi giảm giá đến 90%",
@@ -1314,22 +1360,82 @@
    ],
    "_nguon": "Báo chí (Google News)",
    "id": "969b8dceefa3"
+  },
+  {
+   "ten": "Kingfoodmart: Ưu đãi Online",
+   "cua": [
+    "Kingfoodmart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-05",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": true,
+   "link": [
+    {
+     "nguon": "Kingfoodmart",
+     "url": "https://kingfoodmart.com/kingfoodmart/campaigns/uu-dai-online"
+    }
+   ],
+   "_nguon": "Kingfoodmart",
+   "id": "84f5ef87f1d2"
+  },
+  {
+   "ten": "Kingfoodmart: Khuyến mãi giá tốt",
+   "cua": [
+    "Kingfoodmart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-05",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": true,
+   "link": [
+    {
+     "nguon": "Kingfoodmart",
+     "url": "https://kingfoodmart.com/kingfoodmart/campaigns/khuyen-mai-gia-tot"
+    }
+   ],
+   "_nguon": "Kingfoodmart",
+   "id": "cf2de7e99796"
+  },
+  {
+   "ten": "Cuối tuần Online tại Thế Giới Di Động: Sale khủng quà nhiều, quay số trúng quà 0đ",
+   "cua": [
+    "Thế Giới Di Động"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-05",
+   "nhan": [
+    "mien-phi",
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Thế Giới Di Động",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb05UZzc2TnVYeFdHaVVIbGl2Uk5HaXNTeWtZMGVZNmtPYW40Z0hubkp6Tl9yWXVPd1owMnZ2OWVXSWVoYlBaSkIweGQwa29yTzhpb1hvOFBBZGdqTTlsckdtSW5qYm10WGIyR2s1NWEtTkN3aXVaaFk2WmZsU1BhM3R6T29hS3k0U2dBNmhZOE9VNUc5V1E5bkxNVUtvQ1lFY0Rnb1lkcXdWaXF2MzhqaktrSWFpekh2TTM2RDVoV3BXd1E?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "5fa071a2b0b8"
   }
  ],
  "sanPham": [
-  {
-   "id": "kf_chai",
-   "ten": "Nước Revive 7UP chai 500ml",
-   "cua": "Kingfoodmart",
-   "donVi": "",
-   "gia": 12000,
-   "giaGoc": null,
-   "giam": "",
-   "ghi": "Mua 2 cùng loại, tặng 1 cùng loại",
-   "tang": true,
-   "url": "https://kingfoodmart.com/nuoc-uong-the-thao/nuoc-revive-7up-500ml-1-chai",
-   "anh": "https://img.onelife.vn/uZkcHKZwYmzXQUW1g_KdpGdndYduoqF3-reigMcVb54/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9UeUU1c250THR3RzlvMkpHcXlwN2JtTXFIREtvaFY2cm13dVF0ZVY4bjk0L3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TlM4eUx6RTVMell4T0RrME1pMDRPVE0wTlRnNE9EUXpNRFV4TG5kbFluQS53ZWJw.webp"
-  },
   {
    "id": "kf_450ml",
    "ten": "Trà ô long Oolong Tea+ vị chanh Yuzu chai 450ml",
@@ -1357,6 +1463,19 @@
    "anh": "https://img.onelife.vn/5hmgqyfArwZlXuf_Yc7P5gu5NNw0KefSeUU-8ydhZlk/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9DZDd5THRIUGY4UHoydEtiUVlOQ2VaVlZMX2R1b3M1OXVNLVRKbjlGeklVL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TkM4eE1pOHhNeTgyTVRBeU9Ua3RPRGt6TlRBME9UVXdNVFV6TkMxb2FXNW9MV04xTG5kbFluQS53ZWJw.webp"
   },
   {
+   "id": "kf_chai",
+   "ten": "Nước Revive 7UP chai 500ml",
+   "cua": "Kingfoodmart",
+   "donVi": "",
+   "gia": 12000,
+   "giaGoc": null,
+   "giam": "",
+   "ghi": "Mua 2 cùng loại, tặng 1 cùng loại",
+   "tang": true,
+   "url": "https://kingfoodmart.com/nuoc-uong-the-thao/nuoc-revive-7up-500ml-1-chai",
+   "anh": "https://img.onelife.vn/uZkcHKZwYmzXQUW1g_KdpGdndYduoqF3-reigMcVb54/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9UeUU1c250THR3RzlvMkpHcXlwN2JtTXFIREtvaFY2cm13dVF0ZVY4bjk0L3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TlM4eUx6RTVMell4T0RrME1pMDRPVE0wTlRnNE9EUXpNRFV4TG5kbFluQS53ZWJw.webp"
+  },
+  {
    "id": "kf_goi",
    "ten": "Xốt nêm sẵn tiện lợi gà chiên nước mắm Chinsu gói 70g",
    "cua": "Kingfoodmart",
@@ -1370,30 +1489,17 @@
    "anh": "https://img.onelife.vn/C9FtGzEYRzFMBgHseH9mxeV_2zjmB3DQxNS6DKWcBxQ/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi8tZDVZSWxSWFdVZm12eDZHV1l5YU9qOGY4MlhvWWVCQlhmX2htS3EteWlZL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TXk4eE1pOHlOeTh4T1RNNE9TMHpOemM1T0RRdWFuQm4ud2VicA.webp"
   },
   {
-   "id": "kf_80g",
-   "ten": "Sốt ướp thịt nướng vị cay O'Food gói 80g",
+   "id": "kf_cuon",
+   "ten": "Lốc 6 cuộn giấy vệ sinh VinaRoll Premier 3 lớp không lõi",
    "cua": "Kingfoodmart",
    "donVi": "",
-   "gia": 14500,
+   "gia": 70000,
    "giaGoc": null,
    "giam": "",
-   "ghi": "Mua 2 cùng loại, tặng 1 cùng loại",
+   "ghi": "Mua 2 lốc tặng 1 khăn giấy cao cấp royale trà xanh",
    "tang": true,
-   "url": "https://kingfoodmart.com/mon-nuong/sot-uop-thit-nuong-vi-cay-ofood-goi-80g",
-   "anh": "https://img.onelife.vn/XlT_ARzQMAmzshUejDVjtnmlxH7ZeOTfZ2EMRjHFzTI/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9ZS25JZ0VCclQtOFJjdUN6aEx0bzhJQzQ4TGpJWnRhN2E4blQ3d3J5anBNL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TXk4MEx6STRMekUyTVRNdE9UY3pOakF1YW5Cbi53ZWJw.webp"
-  },
-  {
-   "id": "kf_vi",
-   "ten": "Cá trứng Canada vỉ 400g",
-   "cua": "Kingfoodmart",
-   "donVi": "",
-   "gia": 99000,
-   "giaGoc": null,
-   "giam": "",
-   "ghi": "Mua 1 vỉ, trứng tặng 1 vỉ trứng gà tươi size 60g (hộp 6 quả)",
-   "tang": true,
-   "url": "https://kingfoodmart.com/ca-dong-lanh/ca-trung-canada-denti-vi-400g-1-vi",
-   "anh": "https://img.onelife.vn/PB_xzVxRh_QvbbXXZ5Zn4xps45hcpPvV_bgXjMeCbVE/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9TUzZGdXBmRUZadm1ZN1Etc0F6OFBvX3Buem1xVDlSd0MyWnN0UERPbzFBL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TkM4Mkx6STNMelEyT0RFd055MHpOemMwT0RZdWFuQm4ud2VicA.webp"
+   "url": "https://kingfoodmart.com/khan-giay-ve-sinh/giay-ve-sinh-vinaroll-3-lopkhong-loi-premier-loc-6-cuon",
+   "anh": "https://img.onelife.vn/fM7lN36mTGHi0hodH0B2vqH3wv1caGfyvFx2gSfHK5k/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9MZlo1WHZjX290YWNGbG5TMGJpQVJSRnpJNXhEWHgtb3hlaUY2Y3g5b1BzL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5Tmk4eUx6a3ZOekE1T1RZM0xUZzVNemcxTURjM01qa3pPRGt1ZDJWaWNBLndlYnA.webp"
   }
  ]
 }
