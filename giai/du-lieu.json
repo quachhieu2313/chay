@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-06T20:21+07:00",
+ "capNhat": "2026-12-07T04:49+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 19,
-   "luc": "2026-12-06T20:19+07:00"
+   "luc": "2026-12-07T04:47+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-06T20:19+07:00"
+   "luc": "2026-12-07T04:48+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-06T20:19+07:00"
+   "luc": "2026-12-07T04:48+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
-   "so": 25,
-   "luc": "2026-12-06T20:20+07:00"
+   "so": 19,
+   "luc": "2026-12-07T04:49+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
-   "so": 40,
-   "luc": "2026-12-06T20:20+07:00"
+   "so": 35,
+   "luc": "2026-12-07T04:49+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-06T20:20+07:00"
+   "luc": "2026-12-07T04:49+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-06T20:20+07:00"
+   "luc": "2026-12-07T04:49+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
-   "so": 26,
-   "luc": "2026-12-06T20:21+07:00"
+   "so": 23,
+   "luc": "2026-12-07T04:49+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-06T20:21+07:00"
+   "luc": "2026-12-07T04:49+07:00"
   }
  ],
  "giai": [
@@ -387,41 +387,9 @@
    "lanDau": ""
   },
   {
-   "ten": "NGHỆ AN LEGACY MARATHON - VỀ MIỀN NON XANH NƯỚC BIẾC",
-   "ngay": "2026-12-05",
-   "den": "2026-12-06",
-   "noi": "Quảng trường Bình Minh, Cửa Lò, Nghệ An",
-   "vung": "trung",
-   "loai": "road",
-   "km": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "gia": 137000,
-   "anh": "https://tikpik.vn/media/uploads/2026/08/06/Ngh%E1%BB%87_An_Legacy_Marathon__D%E1%BA%A5u_ch%C3%A2n_qu%C3%AA_B%C3%A1c_2026_66afd1df.webp",
-   "link": [
-    {
-     "nguon": "ActiUp",
-     "url": "https://actiup.net/vi/event/nghe-an-legacy-marathon-ve-mien-non-xanh-nuoc-biec"
-    },
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/nghe-an-legacy-marathon/"
-    }
-   ],
-   "id": "2026-12-05_nghe-an-legacy-marathon-ve-mien-non-xanh-nuoc-biec",
-   "lanDau": ""
-  },
-  {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-06",
-   "den": "2027-01-04",
+   "ngay": "2026-12-07",
+   "den": "2027-01-05",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -434,13 +402,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-06_believe-it-achieve-it",
+   "id": "2026-12-07_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-06",
-   "den": "2027-01-04",
+   "ngay": "2026-12-07",
+   "den": "2027-01-05",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -453,148 +421,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-06_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-07_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
-   "ten": "Giải Chạy Carlympic Family Run 2026",
-   "ngay": "2026-12-06",
-   "den": "2026-12-06",
-   "noi": "Hà Nội",
-   "vung": "bac",
-   "loai": "road",
-   "km": [
-    3.0
-   ],
-   "gia": null,
-   "anh": "https://tikpik.vn/media/uploads/2026/11/23/carlympic-banner_9b3e87e5.webp",
-   "link": [
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/giai-chay-carlympic-family-run-2026/"
-    }
-   ],
-   "id": "2026-12-06_giai-chay-carlympic-family-run",
-   "lanDau": ""
-  },
-  {
-   "ten": "Giải Chạy Hành Trình Tiếp Sức 2026",
-   "ngay": "2026-12-06",
-   "den": "2026-12-06",
-   "noi": "Hà Nội",
-   "vung": "bac",
-   "loai": "road",
-   "km": [
-    3.0,
-    5.0,
-    10.0
-   ],
-   "gia": 159000,
-   "anh": "https://tikpik.vn/media/uploads/2026/08/30/H%C3%A0nh_Tr%C3%ACnh_Ti%E1%BA%BFp_S%E1%BB%A9c_2026_f4ad9791.webp",
-   "link": [
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/giai-chay-hanh-trinh-tiep-suc-2026/"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/hanh-trinh-tiep-suc/"
-    },
-    {
-     "nguon": "ActiUp",
-     "url": "https://actiup.net/vi/event/empower-run-2026"
-    }
-   ],
-   "id": "2026-12-06_giai-chay-hanh-trinh-tiep-suc",
-   "lanDau": ""
-  },
-  {
-   "ten": "Giải Chạy Run For The Heart – Chạy Vì Trái Tim 2026",
-   "ngay": "2026-12-06",
-   "den": "2026-12-06",
-   "noi": "Hà Nội",
-   "vung": "bac",
-   "loai": "road",
-   "km": [
-    2.0,
-    5.0,
-    10.0
-   ],
-   "gia": 219000,
-   "anh": "https://tikpik.vn/media/uploads/2026/08/30/Run_For_The_Heart_2026_dbd9b95a.webp",
-   "link": [
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/giai-chay-run-for-the-heart-chay-vi-trai-tim-2026/"
-    },
-    {
-     "nguon": "ActiUp",
-     "url": "https://actiup.net/vi/event/run-for-the-heart-2026"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/run-for-the-heart/"
-    }
-   ],
-   "id": "2026-12-06_giai-chay-run-for-the-heart-chay-vi-trai-tim",
-   "lanDau": ""
-  },
-  {
-   "ten": "Giải Marathon Quốc tế Thành phố Hồ Chí Minh Techcombank Mùa thứ 9",
-   "ngay": "2026-12-06",
-   "den": "2026-12-06",
-   "noi": "Thành Phố Hồ Chí Minh",
-   "vung": "nam",
-   "loai": "road",
-   "km": [
-    1.5,
-    3.0,
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "gia": null,
-   "anh": "https://tikpik.vn/media/uploads/2026/07/01/HCMM26_COVER_FB_1440x600_764b0cd8.webp",
-   "link": [
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/techcombank-ho-chi-minh-city-international-marathon/"
-    }
-   ],
-   "id": "2026-12-06_giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techco",
-   "lanDau": ""
-  },
-  {
-   "ten": "Kids RUN 2026 Hồ Chí Minh",
-   "ngay": "2026-12-06",
-   "den": "2026-12-06",
-   "noi": "Hồ Chí Minh",
-   "vung": "nam",
-   "loai": "road",
-   "km": [
-    1.5,
-    3.0
-   ],
-   "gia": null,
-   "anh": "https://irace.vn/wp-content/uploads/2024/01/KIDSRUNVIETNAM.webp",
-   "link": [
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/kids-run-ho-chi-minh/"
-    }
-   ],
-   "id": "2026-12-06_kids-run-ho-chi-minh",
-   "lanDau": ""
-  },
-  {
    "ten": "Rise Again",
-   "ngay": "2026-12-06",
-   "den": "2027-01-04",
+   "ngay": "2026-12-07",
+   "den": "2027-01-05",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -607,13 +440,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-06_rise-again",
+   "id": "2026-12-07_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-06",
-   "den": "2027-01-04",
+   "ngay": "2026-12-07",
+   "den": "2027-01-05",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -626,31 +459,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-06_spin-run-together-challenge-your-limits",
-   "lanDau": ""
-  },
-  {
-   "ten": "Thanh Hóa Marathon 2026",
-   "ngay": "2026-12-06",
-   "den": "2026-12-06",
-   "noi": "Cung Văn hóa Thiếu nhi & Trung tâm TDTT Hạc Thành, phường Hạc Thành, Thanh Hóa",
-   "vung": "trung",
-   "loai": "road",
-   "km": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "gia": null,
-   "anh": "https://irace.vn/wp-content/uploads/2025/11/thanh-hoa-marathon.jpg",
-   "link": [
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/thanh-hoa-marathon/"
-    }
-   ],
-   "id": "2026-12-06_thanh-hoa-marathon",
+   "id": "2026-12-07_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -2077,15 +1886,12 @@
   "https://actiup.net/vi/event/bac-ninh-legacy-marathon-2027": "",
   "https://actiup.net/vi/event/dalat-ultra-trail-2027": "",
   "https://actiup.net/vi/event/dat-thep-city-trail-2027": "",
-  "https://actiup.net/vi/event/empower-run-2026": "",
   "https://actiup.net/vi/event/giai-marathon-quoc-te-di-san-can-tho-quan-quan-21": "",
   "https://actiup.net/vi/event/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027": "",
   "https://actiup.net/vi/event/mang-den-lala-trail-2027": "",
   "https://actiup.net/vi/event/mang-den-ultra-trail-2027": "",
-  "https://actiup.net/vi/event/nghe-an-legacy-marathon-ve-mien-non-xanh-nuoc-biec": "",
   "https://actiup.net/vi/event/nha-trang-night-run-sanest-sanvinest-bkh-2026": "",
   "https://actiup.net/vi/event/prenn-trail-summit-2026": "",
-  "https://actiup.net/vi/event/run-for-the-heart-2026": "",
   "https://actiup.net/vi/event/run-to-live-2027": "",
   "https://actiup.net/vi/event/soho-jingle-run-2026": "",
   "https://actiup.net/vi/event/son-tra-city-trail-2026": "",
@@ -2113,17 +1919,11 @@
   "https://irace.vn/su-kien/dalat-ultra-trail/": "",
   "https://irace.vn/su-kien/dat-thep-city-trail/": "",
   "https://irace.vn/su-kien/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong/": "",
-  "https://irace.vn/su-kien/hanh-trinh-tiep-suc/": "",
   "https://irace.vn/su-kien/hcmc-marathon/": "",
-  "https://irace.vn/su-kien/kids-run-ho-chi-minh/": "",
   "https://irace.vn/su-kien/mang-den-lala-trail/": "",
   "https://irace.vn/su-kien/mang-den-ultra-trail/": "",
-  "https://irace.vn/su-kien/nghe-an-legacy-marathon/": "",
   "https://irace.vn/su-kien/nha-trang-night-run-sanest-sanvinest-bkh/": "",
-  "https://irace.vn/su-kien/run-for-the-heart/": "",
   "https://irace.vn/su-kien/son-tra-city-trail/": "",
-  "https://irace.vn/su-kien/techcombank-ho-chi-minh-city-international-marathon/": "",
-  "https://irace.vn/su-kien/thanh-hoa-marathon/": "",
   "https://irace.vn/su-kien/tien-phong-marathon/": "",
   "https://irace.vn/su-kien/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc/": "",
   "https://irace.vn/su-kien/vietnam-festrival/": "",
@@ -2160,13 +1960,10 @@
   "https://tikpik.vn/events/dinh-harvest-flowers-2027/": "",
   "https://tikpik.vn/events/dinh-harvest-spring-2027/": "",
   "https://tikpik.vn/events/giai-chay-angkor-trail-2027/": "",
-  "https://tikpik.vn/events/giai-chay-carlympic-family-run-2026/": "",
   "https://tikpik.vn/events/giai-chay-cuc-phuong-jungle-paths-2026/": "",
   "https://tikpik.vn/events/giai-chay-hai-phong-legacy-marathon-2027/": "",
-  "https://tikpik.vn/events/giai-chay-hanh-trinh-tiep-suc-2026/": "",
   "https://tikpik.vn/events/giai-chay-khoi-song-binh-minh-2027/": "",
   "https://tikpik.vn/events/giai-chay-mang-den-lala-trail-2027/": "",
-  "https://tikpik.vn/events/giai-chay-run-for-the-heart-chay-vi-trai-tim-2026/": "",
   "https://tikpik.vn/events/giai-chay-run-to-live-2027/": "",
   "https://tikpik.vn/events/giai-chay-soho-jingle-run-2026/": "",
   "https://tikpik.vn/events/giai-chay-son-tra-city-trail-2026/": "",
@@ -2178,10 +1975,8 @@
   "https://tikpik.vn/events/giai-chay-vnexpress-marathon-hai-phong-2026/": "",
   "https://tikpik.vn/events/giai-mang-den-ultra-trail-2027/": "",
   "https://tikpik.vn/events/giai-marathon-quoc-te-da-nang-2027/": "",
-  "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": "",
   "https://tikpik.vn/events/harvest-moon-breaking-2027/": "",
   "https://tikpik.vn/events/kiss-the-rain-2027/": "",
-  "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": "",
   "https://tikpik.vn/events/prenn-trail-summit-2026/": "",
   "https://tikpik.vn/events/the-explorer-trail-2027/": "",
   "https://tikpik.vn/events/ultra-asia-race-2027/": "",
@@ -5295,33 +5090,6 @@
    ],
    "https://tikpik.vn/events/giai-chay-tet-run-mien-nam-2027/": [
     21.1
-   ],
-   "https://tikpik.vn/events/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-mua-thu-9/": [
-    1.5,
-    3.0,
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "https://tikpik.vn/events/nghe-an-legacy-marathon-dau-chan-que-bac-2026/": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "https://tikpik.vn/events/giai-chay-carlympic-family-run-2026/": [
-    3.0
-   ],
-   "https://tikpik.vn/events/giai-chay-hanh-trinh-tiep-suc-2026/": [
-    3.0,
-    5.0,
-    10.0
-   ],
-   "https://tikpik.vn/events/giai-chay-run-for-the-heart-chay-vi-trai-tim-2026/": [
-    2.0,
-    5.0,
-    10.0
    ],
    "https://tikpik.vn/events/102-day-running-streak/": [],
    "https://tikpik.vn/events/prenn-trail-summit-2026/": [
