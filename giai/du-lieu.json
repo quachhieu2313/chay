@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-06T10:56+07:00",
+ "capNhat": "2026-12-06T20:21+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
-   "so": 18,
-   "luc": "2026-12-06T10:53+07:00"
+   "so": 19,
+   "luc": "2026-12-06T20:19+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-06T10:54+07:00"
+   "luc": "2026-12-06T20:19+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-06T10:54+07:00"
+   "luc": "2026-12-06T20:19+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 25,
-   "luc": "2026-12-06T10:55+07:00"
+   "luc": "2026-12-06T20:20+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
-   "so": 39,
-   "luc": "2026-12-06T10:55+07:00"
+   "so": 40,
+   "luc": "2026-12-06T20:20+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-06T10:55+07:00"
+   "luc": "2026-12-06T20:20+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-06T10:55+07:00"
+   "luc": "2026-12-06T20:20+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 26,
-   "luc": "2026-12-06T10:55+07:00"
+   "luc": "2026-12-06T20:21+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-06T10:56+07:00"
+   "luc": "2026-12-06T20:21+07:00"
   }
  ],
  "giai": [
@@ -680,6 +680,25 @@
    "lanDau": ""
   },
   {
+   "ten": "102 - Day Running Streak",
+   "ngay": "2026-12-10",
+   "den": "2026-12-10",
+   "noi": "Gia Lai",
+   "vung": "tay-nguyen",
+   "loai": "road",
+   "km": [],
+   "gia": 0,
+   "anh": "https://tikpik.vn/static/images/phong_nha_banner.jpg",
+   "link": [
+    {
+     "nguon": "TikPik",
+     "url": "https://tikpik.vn/events/102-day-running-streak/"
+    }
+   ],
+   "id": "2026-12-10_102-day-running-streak",
+   "lanDau": "2026-12-06T20:21+07:00"
+  },
+  {
    "ten": "NHA TRANG NIGHT RUN SANEST, SANVINEST - BKH 2026",
    "ngay": "2026-12-12",
    "den": "2026-12-12",
@@ -1093,6 +1112,28 @@
    ],
    "id": "2027-01-03_giai-chay-khoi-song-binh-minh",
    "lanDau": ""
+  },
+  {
+   "ten": "Giải Vô Địch Quốc Gia Việt Dã Leo Núi - Chinh Phục Đỉnh Cao Bà Rá 2027",
+   "ngay": "2027-01-03",
+   "den": "2027-01-03",
+   "noi": "Núi Bà Rá, Phường Phước Long, Thành phố Đồng Nai.",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/12/1-lgbr-e765cd7c.png?ver=1.7.11",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/chinh-phuc-dinh-cao-ba-ra-2027"
+    }
+   ],
+   "id": "2027-01-03_giai-vo-dich-quoc-gia-viet-da-leo-nui-chinh-phuc-d",
+   "lanDau": "2026-12-06T20:21+07:00"
   },
   {
    "ten": "Giải chạy Vietnam Highlands Trail 2027",
@@ -2091,6 +2132,7 @@
   "https://irace.vn/su-kien/vnexpress-marathon-hai-phong/": "",
   "https://pace8.vn/su-kien/amata-happy-run-2026": "",
   "https://pace8.vn/su-kien/cau-dat-hybrid-run-2026": "",
+  "https://pace8.vn/su-kien/chinh-phuc-dinh-cao-ba-ra-2027": "2026-12-06T20:21+07:00",
   "https://pace8.vn/su-kien/cuc-phuong-jungle-paths-2026": "",
   "https://pace8.vn/su-kien/dalat-ultra-trail-2027": "",
   "https://pace8.vn/su-kien/danang-international-marathon-2027": "",
@@ -2107,6 +2149,7 @@
   "https://pace8.vn/su-kien/vietnam-highlands-trail-by-utmb": "",
   "https://pace8.vn/su-kien/vietnam-trail-marathon-2027": "",
   "https://pace8.vn/su-kien/vnexpress-hai-phong-2026": "",
+  "https://tikpik.vn/events/102-day-running-streak/": "2026-12-06T20:21+07:00",
   "https://tikpik.vn/events/2027-ironkids-viet-nam-in-ha-long-bay/": "",
   "https://tikpik.vn/events/2027-sunrise-sprint-viet-nam-in-ha-long-bay/": "",
   "https://tikpik.vn/events/aqua-warriors-halong-bay-2027/": "",
@@ -5280,6 +5323,7 @@
     5.0,
     10.0
    ],
+   "https://tikpik.vn/events/102-day-running-streak/": [],
    "https://tikpik.vn/events/prenn-trail-summit-2026/": [
     3.0,
     250.0
