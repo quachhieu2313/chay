@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-06T05:18+07:00",
+ "capNhat": "2026-12-06T10:56+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 18,
-   "luc": "2026-12-06T05:16+07:00"
+   "luc": "2026-12-06T10:53+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-06T05:17+07:00"
+   "luc": "2026-12-06T10:54+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
-   "so": 3,
-   "luc": "2026-12-06T05:17+07:00"
+   "so": 2,
+   "luc": "2026-12-06T10:54+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 25,
-   "luc": "2026-12-06T05:18+07:00"
+   "luc": "2026-12-06T10:55+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 39,
-   "luc": "2026-12-06T05:18+07:00"
+   "luc": "2026-12-06T10:55+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-06T05:18+07:00"
+   "luc": "2026-12-06T10:55+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-06T05:18+07:00"
+   "luc": "2026-12-06T10:55+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 26,
-   "luc": "2026-12-06T05:18+07:00"
+   "luc": "2026-12-06T10:55+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-06T05:18+07:00"
+   "luc": "2026-12-06T10:56+07:00"
   }
  ],
  "giai": [
@@ -495,10 +495,6 @@
     {
      "nguon": "TikPik",
      "url": "https://tikpik.vn/events/giai-chay-hanh-trinh-tiep-suc-2026/"
-    },
-    {
-     "nguon": "5BIB",
-     "url": "https://5bib.com/giai-chay/227"
     },
     {
      "nguon": "iRace",
@@ -2030,7 +2026,6 @@
  ],
  "daThay": {
   "https://5bib.com/giai-chay/201": "",
-  "https://5bib.com/giai-chay/227": "",
   "https://5bib.com/giai-chay/228": "",
   "https://actiup.net/vi/event/2027-ironkids-viet-nam-in-da-nang": "",
   "https://actiup.net/vi/event/2027-ironkids-viet-nam-in-ha-long-bay": "",
