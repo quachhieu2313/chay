@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-07T10:25+07:00",
+ "capNhat": "2026-12-07T22:08+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
-   "so": 19,
-   "luc": "2026-12-07T10:23+07:00"
+   "so": 18,
+   "luc": "2026-12-07T22:06+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-07T10:23+07:00"
+   "luc": "2026-12-07T22:06+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-07T10:23+07:00"
+   "luc": "2026-12-07T22:06+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 19,
-   "luc": "2026-12-07T10:24+07:00"
+   "luc": "2026-12-07T22:07+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 35,
-   "luc": "2026-12-07T10:24+07:00"
+   "luc": "2026-12-07T22:07+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-07T10:24+07:00"
+   "luc": "2026-12-07T22:07+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-07T10:25+07:00"
+   "luc": "2026-12-07T22:07+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 23,
-   "luc": "2026-12-07T10:25+07:00"
+   "luc": "2026-12-07T22:07+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-07T10:25+07:00"
+   "luc": "2026-12-07T22:08+07:00"
   }
  ],
  "giai": [
@@ -609,47 +609,6 @@
    "lanDau": ""
   },
   {
-   "ten": "Giải Marathon Quốc tế Di sản Cần Thơ 2026",
-   "ngay": "2026-12-19",
-   "den": "2026-12-20",
-   "noi": "Công viên Sông Hậu, phường Cái Khế, thành phố Cần Thơ",
-   "vung": "nam",
-   "loai": "road",
-   "km": [
-    4.0,
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "gia": 295000,
-   "anh": "https://pace8.vn/uploads/2026/08/1-605856351_1384017146847843_6321791279997368448_n-1-.jpg?ver=1.7.11",
-   "link": [
-    {
-     "nguon": "Pace8",
-     "url": "https://pace8.vn/su-kien/di-san-can-tho-2026"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/can-tho-heritage-marathon/"
-    },
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/can-tho-heritage-marathon-2026/"
-    },
-    {
-     "nguon": "ActiUp",
-     "url": "https://actiup.net/vi/event/giai-marathon-quoc-te-di-san-can-tho-quan-quan-21"
-    },
-    {
-     "nguon": "5BIB",
-     "url": "https://5bib.com/giai-chay/228"
-    }
-   ],
-   "id": "2026-12-19_giai-marathon-quoc-te-di-san-can-tho",
-   "lanDau": ""
-  },
-  {
    "ten": "Giải Việt dã - Leo núi Chứa Chan",
    "ngay": "2026-12-19",
    "den": "2026-12-20",
@@ -668,6 +627,43 @@
     }
    ],
    "id": "2026-12-19_giai-viet-da-leo-nui-chua-chan",
+   "lanDau": ""
+  },
+  {
+   "ten": "Can Tho Heritage Marathon 2026",
+   "ngay": "2026-12-20",
+   "den": "2026-12-20",
+   "noi": "Cần Thơ",
+   "vung": "nam",
+   "loai": "road",
+   "km": [
+    4.0,
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "gia": 295000,
+   "anh": "https://irace.vn/wp-content/uploads/2021/02/gia-chay-can-tho.png",
+   "link": [
+    {
+     "nguon": "iRace",
+     "url": "https://irace.vn/su-kien/can-tho-heritage-marathon/"
+    },
+    {
+     "nguon": "TikPik",
+     "url": "https://tikpik.vn/events/can-tho-heritage-marathon-2026/"
+    },
+    {
+     "nguon": "ActiUp",
+     "url": "https://actiup.net/vi/event/giai-marathon-quoc-te-di-san-can-tho-quan-quan-21"
+    },
+    {
+     "nguon": "5BIB",
+     "url": "https://5bib.com/giai-chay/228"
+    }
+   ],
+   "id": "2026-12-20_can-tho-heritage-marathon",
    "lanDau": ""
   },
   {
@@ -1936,7 +1932,6 @@
   "https://pace8.vn/su-kien/cuc-phuong-jungle-paths-2026": "",
   "https://pace8.vn/su-kien/dalat-ultra-trail-2027": "",
   "https://pace8.vn/su-kien/danang-international-marathon-2027": "",
-  "https://pace8.vn/su-kien/di-san-can-tho-2026": "",
   "https://pace8.vn/su-kien/giai-viet-da-leo-nui-chua-chan": "",
   "https://pace8.vn/su-kien/hcmc-marathon-2027": "",
   "https://pace8.vn/su-kien/khoi-song-binh-minh-2027": "",
