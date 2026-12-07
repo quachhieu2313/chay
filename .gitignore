@@ -3,5 +3,7 @@
 # Dữ liệu giải chạy do scripts/quet_giai.py tạo (công khai, không phải dữ liệu cá nhân)
 !giai/du-lieu.json
 !qua/du-lieu.json
+# Kết quả giải đã diễn ra do scripts/quet_ket_qua.py tạo (chỉ thời gian, giới tính, nhóm tuổi; không tên, bib)
+!thong-tin-giai/du-lieu.json
 
 __pycache__/
