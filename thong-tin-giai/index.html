@@ -29,6 +29,7 @@ button.home[data-st]{border:1px solid var(--line);border-radius:999px;padding:3p
 .src{color:var(--mut);font-size:13px;margin:0 0 18px}
 .vidu{background:var(--p3bg);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 14px}
 .vidu[hidden]{display:none}
+.moi{border-left:4px solid var(--trk);background:var(--pan);border-radius:10px;padding:8px 12px;font-size:14px;margin:-8px 0 14px}
 .wrap{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:960px){.wrap{grid-template-columns:320px minmax(0,1fr)}.ben{position:sticky;top:10px;align-self:start;max-height:calc(100vh - 20px);overflow:auto}}
 .ben{background:var(--pan);border-radius:14px;padding:4px 14px 14px}
@@ -128,6 +129,7 @@ table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{d
   <h1>Thông tin giải</h1>
   <p class="lede">So thành tích của bạn với kết quả các giải đã diễn ra: bạn đứng top bao nhiêu phần trăm, cần bao nhiêu để lên mốc tiếp theo, giải nào dễ vào top 3 tổng hoặc nhóm tuổi, và giải sắp tới nào nên đăng ký.</p>
   <p class="src" id="src">Đang tải dữ liệu…</p>
+  <p class="moi" id="moi" hidden></p>
   <p class="vidu" id="vidu" hidden>Đang dùng số ví dụ. Nhập giới tính, năm sinh và thành tích của bạn ở khung Hồ sơ<span id="layTapBox">, hoặc <button class="btn" type="button" id="layTap">lấy từ Lịch chạy cá nhân</button></span>.</p>
 
   <div class="wrap">

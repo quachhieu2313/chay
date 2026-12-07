@@ -77,7 +77,18 @@ function nap(x){D=x;M=x.muc.map(([gi,ten,cl,km,g,t,n])=>({g:x.giai[gi],ten,cl,km
   $('#tu').innerHTML=ns.map(n=>`<option value="${n}">${n}</option>`).join('');$('#den').innerHTML=$('#tu').innerHTML;
   const nguoi=M.reduce((s,m)=>s+m.t.length,0);
   $('#src').textContent=`Dữ liệu: ${x.giai.filter(g=>g.loai!=='khac').length} giải, ${nguoi.toLocaleString('vi')} lượt về đích, từ ${(x.nguon||[]).map(n=>n.ten).join(', ')}. Cập nhật ${ngayVN(x.capNhat.slice(0,10))}.`;
+  /* Giải mới so với lần trước bạn mở trang (nhớ trên máy này) */
+  const ks=x.giai.filter(g=>g.loai==='road'||g.loai==='trail').map(g=>g.k),cu=new Set(UI.daXem||[]),moi=UI.daXem?x.giai.filter(g=>(g.loai==='road'||g.loai==='trail')&&!cu.has(g.k)):[];
+  if(moi.length){MOI=moi;UI.moiLuc=Date.now()}
+  UI.daXem=ks;luuUI();
+  if(MOI.length)$('#moi').innerHTML=`<b>Có ${MOI.length} giải mới</b> từ lần trước bạn xem: ${MOI.slice(-4).reverse().map(g=>esc(ngan(g.ten))+' ('+esc(ngayVN(g.ngay))+')').join(', ')}${MOI.length>4?'…':''}`;
+  $('#moi').hidden=!MOI.length;
   dongBo();ve()}
+let MOI=[],lanTai=0;
+function taiDuLieu(){lanTai=Date.now();
+  return fetch('du-lieu.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(x=>{if(!D||x.capNhat!==D.capNhat)nap(x)})}
+/* Trang để mở qua đêm: quay lại tab sau 30 phút thì xem có dữ liệu mới không */
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&D&&Date.now()-lanTai>30*60e3)taiDuLieu().catch(()=>{})});
 const tuoi=()=>(+S.hs.nam||NAM)-(+S.hs.sinh||0);
 let okCache={};
 function okNhom(i){const a=tuoi();const k=a+'|'+i;if(!(k in okCache))okCache[k]=+S.hs.sinh?hop(D.nhom[i],a):false;return okCache[k]}
@@ -305,6 +316,6 @@ const tuHash=()=>{const h=location.hash.replace(/^#\/?/,'');if(['vi-tri','chon-g
 addEventListener('hashchange',()=>{tuHash();ve()});
 if(innerWidth<960&&!S.viDu)$('#ben').open=false;
 tuHash();dongBo();veHoSo();
-fetch('du-lieu.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(nap)
+taiDuLieu()
   .catch(e=>{$('#src').textContent='Không tải được dữ liệu kết quả ('+e.message+').';$('#noiDung').innerHTML='<p class="trong">Không tải được du-lieu.json.</p>'});
 })();

@@ -214,8 +214,10 @@ def quet_5bib(da_co, bo):
     moi = []
     for slug in slugs:
         k = '5bib:' + slug
-        if k in da_co or k in bo:
+        if k in bo:
             continue
+        if k in da_co and da_co[k]['ngay'] < (BAY_GIO.date() - timedelta(days=7)).isoformat():
+            continue   # đã có; giải trong 7 ngày gần đây thì lấy lại vì kết quả hay được sửa sau giải
         race = (tai(f'{api}/races/slug/{urllib.parse.quote(slug)}', nghi=2) or {}).get('data') or {}
         if not race.get('id') or race.get('status') != 'ended':
             continue
@@ -318,7 +320,7 @@ def main():
             cac.append(('5BIB', quet_5bib))
         for ten, ham in cac:
             try:
-                moi, tong = ham(set(giai), bo)
+                moi, tong = ham(giai, bo)
                 for g in moi:
                     giai[g['k']] = g
                 nguon[ten] = {'ten': ten, 'luc': BAY_GIO.isoformat(timespec='minutes'), 'xem': tong}
