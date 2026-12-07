@@ -22,5 +22,14 @@ service cloud.firestore {
         && request.resource.data.s.size() < 500000
         && request.resource.data.v is int;
     }
+    // Trang Thông tin giải (thong-tin-giai/): hồ sơ, bộ lọc, lịch sử thành tích. Như runners: mỗi người chỉ tài liệu của mình.
+    match /thongtingiai/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['s', 'v', 't'])
+        && request.resource.data.s is string
+        && request.resource.data.s.size() < 200000
+        && request.resource.data.v is int;
+    }
   }
 }

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thông tin giải</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Cùng bộ màu, chữ với Lịch giải, Lịch chạy: nền trắng, vạch đường chạy đỏ, xanh p2 cho mục tiêu, xanh lá p3 cho "vào top 3". */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16171b,#eceef2);--mut:light-dark(#5b5f67,#a3a8b0);--line:light-dark(#e2e3e6,#2c2e34);--pan:light-dark(#f4f4f5,#1b1d22);--trk:light-dark(#c63f1f,#e2593b);--p2:light-dark(#0b7285,#30b6cc);--p3:light-dark(#2c7a34,#5cc165);--p3bg:light-dark(#e6f3e7,#1a2b1c);--warn:light-dark(#9a6700,#e3b341);--bar:light-dark(#c9ccd2,#3b3f47)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.lanes{height:24px;background:var(--trk) repeating-linear-gradient(to bottom,rgba(255,255,255,.42) 0 2px,transparent 2px 8px)}
+.in{max-width:1140px;margin:0 auto;padding:clamp(20px,4vw,40px) max(4vw,16px) 64px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,7vw,56px)}
+h2{font-size:28px;margin:0 0 4px}
+h3{font-size:21px}
+a{color:var(--p2)}
+.top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:14px;font-size:14px}
+.home{color:var(--mut);text-decoration:none;background:none;border:0;padding:0;font:inherit;cursor:pointer}
+.home:hover{color:var(--ink)}
+button.home[data-st]{border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.lede{color:var(--mut);margin:6px 0 4px;max-width:70ch}
+.src{color:var(--mut);font-size:13px;margin:0 0 18px}
+.vidu{background:var(--p3bg);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 14px}
+.vidu[hidden]{display:none}
+.wrap{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:960px){.wrap{grid-template-columns:320px minmax(0,1fr)}.ben{position:sticky;top:10px;align-self:start;max-height:calc(100vh - 20px);overflow:auto}}
+.ben{background:var(--pan);border-radius:14px;padding:4px 14px 14px}
+.ben summary{cursor:pointer;font-weight:600;padding:10px 0;list-style:none}
+.ben summary::-webkit-details-marker{display:none}
+.ben summary small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+@media(min-width:960px){.ben summary{pointer-events:none}.ben summary small{display:none}}
+.nhom{border-top:1px solid var(--line);padding:12px 0 2px}
+.nhom>b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:20px;margin-bottom:6px}
+.f{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mut);margin-bottom:10px}
+.hai{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
+input,select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:7px 10px;min-height:40px}
+input::placeholder{color:var(--mut);font-style:italic}
+.seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg);margin-bottom:10px}
+.seg button{flex:1 1 auto;font:600 14px "Be Vietnam Pro",sans-serif;padding:8px 6px;min-height:40px;border:0;background:none;color:var(--ink);cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.pr{display:grid;grid-template-columns:3.2em minmax(0,1fr) minmax(0,1fr);gap:6px 8px;align-items:center;font-size:14px}
+.pr .h{font-size:12px;color:var(--mut)}
+.pr b{font-family:"Barlow Condensed",sans-serif;font-size:19px}
+.goi{font-size:13px;color:var(--mut);margin:4px 0 10px}
+.goi b{color:var(--ink)}
+.chk{display:flex;gap:8px;align-items:center;font-size:14px;margin:0 0 8px;color:var(--ink)}
+.chk input{width:18px;height:18px;min-height:0}
+.btn{font:600 13px/1 "Be Vietnam Pro",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 13px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+.btn:hover{border-color:var(--ink)}
+.btn.chinh{background:var(--trk);border-color:var(--trk);color:#fff}
+.btn:focus-visible,.seg button:focus-visible,.tabs button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--p2);outline-offset:1px}
+.tabs{display:flex;flex-wrap:wrap;gap:2px 10px;margin:0 0 16px;border-bottom:1px solid var(--line)}
+.tabs button{font:600 15px/1 "Be Vietnam Pro",sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:var(--mut);padding:11px 4px;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--trk)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:12px 22px;margin:0 0 18px}
+.figs div{border-top:2px solid var(--ink);padding-top:6px}
+.figs b{display:block;font:700 clamp(28px,3.4vw,38px)/1.05 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.figs span{font-size:13px;color:var(--mut);display:block}
+.figs .ban b{color:var(--trk)}.figs .mt b{color:var(--p2)}
+.sub{color:var(--mut);font-size:14px;margin:0 0 12px;max-width:75ch}
+.fig{position:relative;height:270px;margin:0 0 6px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:13px "Be Vietnam Pro",sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.fig text.ban{fill:var(--trk);font-weight:600}.fig text.mt{fill:var(--p2);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin:0 0 8px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px;border:2px solid var(--mut)}
+.key i.w{background:var(--p3);border-color:var(--p3)}
+.key i.r{width:3px;border:0;border-radius:0;background:var(--trk);height:14px}
+.key i.m{width:3px;border:0;border-radius:0;background:var(--p2);height:14px}
+.sec{margin:28px 0 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mut);border-bottom:2px solid var(--ink);padding:6px 8px;white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.dat td{color:var(--p3)}
+tr.pod{background:var(--p3bg)}
+.hint{color:var(--mut);font-size:13px}
+.ok{color:var(--p3);font-weight:600}
+.lan{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 6.6em;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.lan.ax{border-bottom:0;padding:0}
+.lan .nm b{display:block;font-weight:600;font-size:14px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lan .nm span{font-size:13px;color:var(--mut)}
+.trk{position:relative;height:38px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.ax .trk{height:30px;background:none}
+.tick{position:absolute;bottom:2px;transform:translateX(-50%);font-size:13px;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.vach{position:absolute;top:-8px;bottom:-9px;width:2px;background:var(--trk);transform:translateX(-1px)}
+.vachlb{position:absolute;top:0;transform:translateX(-50%);background:var(--trk);color:#fff;font:700 15px "Barlow Condensed",sans-serif;padding:1px 7px;border-radius:4px;white-space:nowrap;z-index:2}
+.dot{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;border:2px solid var(--mut);background:var(--bg)}
+.dot.win{border-color:var(--p3);background:var(--p3)}
+.dot em{position:absolute;bottom:13px;left:50%;transform:translateX(-50%);font:600 12px "Be Vietnam Pro",sans-serif;font-style:normal;color:var(--mut);white-space:nowrap}
+.rs{text-align:right}
+.rs b{font:700 24px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.rs.ok b{color:var(--p3)}
+.rs span{display:block;font-size:12px;color:var(--mut);line-height:1.25;font-weight:400}
+.more{margin-top:10px;font:600 14px "Be Vietnam Pro",sans-serif;background:none;border:0;color:var(--trk);cursor:pointer;padding:6px 0}
+.trong{color:var(--mut);padding:22px 16px;border:1px dashed var(--line);border-radius:12px}
+.card{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 14px;background:var(--pan);border-radius:14px;padding:14px;margin:0 0 10px;border-left:6px solid var(--c,var(--line))}
+.card.pod{--c:var(--p3)}
+.ngay{text-align:center;font-family:"Barlow Condensed",sans-serif;line-height:1}
+.ngay b{display:block;font-size:34px}.ngay small{display:block;color:var(--mut);font:500 12px/1.3 "Be Vietnam Pro",sans-serif}
+.meta{color:var(--mut);font-size:14px;margin:2px 0 6px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);margin:0 4px 4px 0}
+.tag.xanh{background:var(--p3);border-color:var(--p3);color:#fff}
+.ckl{width:100%;font-size:13px;margin-top:4px}
+.ckl td,.ckl th{padding:4px 6px}
+.ls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.xoa{background:none;border:0;color:var(--mut);cursor:pointer;font-size:13px;text-decoration:underline}
+.note{color:var(--mut);font-size:13px;max-width:80ch;padding-left:18px}
+.note li{margin-bottom:4px}
+@media(max-width:640px){.lan{grid-template-columns:minmax(0,1fr) 5.4em;grid-template-areas:"nm rs" "trk trk";row-gap:2px}.lan .nm{grid-area:nm}.lan .trk{grid-area:trk}.lan .rs{grid-area:rs}.lan.ax{grid-template-areas:"trk trk"}.lan.ax .nm,.lan.ax .rs{display:none}.vach{top:0;bottom:0}
+table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}.stack td:first-child{display:block;text-align:left;font-weight:600}.stack td:first-child::before{content:none}}
+@media(prefers-reduced-motion:no-preference){.dot,.vach,.vachlb{transition:left .25s}}
+</style>
+</head>
+<body>
+<div class="lanes" aria-hidden="true"></div>
+<main class="in">
+  <nav class="top"><a class="home" href="../">← Trang chủ</a><a class="home" href="../giai/">Lịch giải chạy</a><a class="home" href="../tap/">Lịch chạy cá nhân</a><button class="home" id="sync" type="button" hidden></button></nav>
+  <h1>Thông tin giải</h1>
+  <p class="lede">So thành tích của bạn với kết quả các giải đã diễn ra: bạn đứng top bao nhiêu phần trăm, cần bao nhiêu để lên mốc tiếp theo, giải nào dễ vào top 3 tổng hoặc nhóm tuổi, và giải sắp tới nào nên đăng ký.</p>
+  <p class="src" id="src">Đang tải dữ liệu…</p>
+  <p class="vidu" id="vidu" hidden>Đang dùng số ví dụ. Nhập giới tính, năm sinh và thành tích của bạn ở khung Hồ sơ, hoặc <button class="btn" type="button" id="layTap">lấy từ Lịch chạy cá nhân</button></p>
+
+  <div class="wrap">
+    <details class="ben" id="ben" open>
+      <summary>Hồ sơ và bộ lọc<small id="tomTat"></small></summary>
+      <div class="nhom"><b>Hồ sơ</b>
+        <div class="seg" data-k="hs.gioi" role="group" aria-label="Giới tính"><button type="button" value="M">Nam</button><button type="button" value="F">Nữ</button></div>
+        <div class="hai">
+          <label class="f">Năm sinh<input id="sinh" type="number" inputmode="numeric" min="1930" max="2020" placeholder="1990"></label>
+          <label class="f">Năm định thi<input id="namThi" type="number" inputmode="numeric" min="2024" max="2045"></label>
+        </div>
+        <p class="goi" id="tuoi"></p>
+        <div class="seg" data-k="hs.nhap" role="group" aria-label="Nhập theo"><button type="button" value="tg">Nhập thời gian về đích</button><button type="button" value="pace">Nhập pace</button></div>
+        <div class="pr" id="prBang">
+          <span></span><span class="h">Hiện tại</span><span class="h">Mục tiêu</span>
+          <b>5K</b><input data-pr="5" aria-label="5K hiện tại" inputmode="numeric"><input data-mt="5" aria-label="5K mục tiêu" inputmode="numeric">
+          <b>10K</b><input data-pr="10" aria-label="10K hiện tại" inputmode="numeric"><input data-mt="10" aria-label="10K mục tiêu" inputmode="numeric">
+          <b>21K</b><input data-pr="21" aria-label="21K hiện tại" inputmode="numeric"><input data-mt="21" aria-label="21K mục tiêu" inputmode="numeric">
+          <b>42K</b><input data-pr="42" aria-label="42K hiện tại" inputmode="numeric"><input data-mt="42" aria-label="42K mục tiêu" inputmode="numeric">
+        </div>
+        <p class="goi" id="prGoi"></p>
+        <label class="f">Sức bền (để ước tính cự ly chưa nhập)
+          <select id="mu"><option value="auto">Tự tính từ 2 cự ly đã nhập</option><option value="1.06">Tốt, chạy dài nhiều</option><option value="1.08">Trung bình</option><option value="1.11">Mới chạy dài, hay đuối cuối giải</option></select></label>
+      </div>
+      <div class="nhom"><b>Bộ lọc</b>
+        <div class="seg" data-k="loc.cl" role="group" aria-label="Cự ly"><button type="button" value="5">5K</button><button type="button" value="10">10K</button><button type="button" value="21">21K</button><button type="button" value="42">42K</button><button type="button" value="khac">Cự ly khác</button><button type="button" value="trail">Trail</button></div>
+        <label class="f" id="kmBox" hidden>Cự ly trail<select id="km"><option value="all">Tất cả</option><option value="0-15">Đến 15 km</option><option value="15-32">16 đến 32 km</option><option value="32-60">33 đến 60 km</option><option value="60-999">Trên 60 km</option></select></label>
+        <div class="seg" data-k="loc.kieu" role="group" aria-label="Kiểu podium"><button type="button" value="tong">Podium tổng</button><button type="button" value="nhom">Podium nhóm tuổi</button></div>
+        <div class="hai">
+          <label class="f">Từ năm<select id="tu"></select></label>
+          <label class="f">Đến năm<select id="den"></select></label>
+        </div>
+        <div class="hai">
+          <label class="f">Vùng<select id="vung"><option value="">Cả nước</option><option value="bac">Miền Bắc</option><option value="trung">Miền Trung</option><option value="tay-nguyen">Tây Nguyên</option><option value="nam">Miền Nam</option></select></label>
+          <label class="f">Số người tối thiểu<select id="toiThieu"><option value="0">Không lọc</option><option value="20">20</option><option value="50">50</option><option value="100">100</option><option value="300">300</option></select></label>
+        </div>
+        <label class="chk"><input type="checkbox" id="coNhom">Chỉ giải có chia nhóm tuổi</label>
+        <label class="chk"><input type="checkbox" id="noiBo">Tính cả giải nội bộ (công ty, trường học)</label>
+        <button class="btn" type="button" id="datLai">Đặt lại bộ lọc</button>
+      </div>
+    </details>
+
+    <section aria-live="polite">
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="vi-tri" type="button">Vị trí của tôi</button>
+        <button role="tab" data-tab="chon-giai" type="button">Chọn giải podium</button>
+        <button role="tab" data-tab="sap-dien-ra" type="button">Sắp diễn ra</button>
+        <button role="tab" data-tab="lich-su" type="button">Lịch sử</button>
+      </div>
+      <div id="noiDung"><p class="trong">Đang tải dữ liệu…</p></div>
+      <ul class="note">
+        <li>Dữ liệu chỉ gồm thời gian, giới tính và nhóm tuổi, không có tên hay số bib. Mỗi ngày tự thêm giải mới.</li>
+        <li>So bằng chip time. Nhiều giải trao podium tổng theo gun time, nên hãy xuất phát ở hàng đầu.</li>
+        <li>Nhóm tuổi do từng giải tự đặt (30–39, 30–45, 46+…). Tuổi tính theo năm định thi trừ năm sinh. Nhóm dưới 3 người thì về đích là có podium.</li>
+        <li>Mốc hạng 3 đổi mạnh theo năm, độ dốc, thời tiết, và đường đo có khi thiếu hoặc thừa. Chọn giải có nhiều năm xanh.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script src="../firebase-config.js"></script>
+<script src="../dong-bo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

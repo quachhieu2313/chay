@@ -1,6 +1,6 @@
 /* Hẹn giờ quét cho trang Chạy (repo quachhieu2313/chay).
    GitHub hay bỏ hoặc trễ hàng chục tiếng các lượt chạy theo lịch (cron) của repo ít hoạt động,
-   nên để Google gọi thay: mỗi giờ quét Lịch giải, 5:30 sáng quét Lịch bào quà.
+   nên để Google gọi thay: mỗi giờ quét Lịch giải, 5:30 sáng quét Lịch bào quà, 4 giờ sáng quét Kết quả giải.
 
    Cài một lần:
    1. GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token
@@ -27,12 +27,15 @@ function chayWorkflow_(file) {
 
 function quetGiai() { chayWorkflow_('quet-giai.yml'); }
 function quetQua() { chayWorkflow_('quet-qua.yml'); }
+function quetKetQua() { chayWorkflow_('quet-ket-qua.yml'); }
 
 /* Chạy hàm này một lần: xoá hẹn giờ cũ, đặt lại, rồi quét luôn cả hai. */
 function caiHenGio() {
   for (const t of ScriptApp.getProjectTriggers()) ScriptApp.deleteTrigger(t);
   ScriptApp.newTrigger('quetGiai').timeBased().everyHours(1).create();
   ScriptApp.newTrigger('quetQua').timeBased().atHour(5).nearMinute(30).everyDays(1).inTimezone('Asia/Ho_Chi_Minh').create();
+  ScriptApp.newTrigger('quetKetQua').timeBased().atHour(4).nearMinute(15).everyDays(1).inTimezone('Asia/Ho_Chi_Minh').create();
   quetGiai();
   quetQua();
+  quetKetQua();
 }
