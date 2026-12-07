@@ -53,7 +53,7 @@ function tgBan(km,loai='pr'){const co=CL.filter(c=>giaTri(S.hs[loai][c],c));if(!
 
 /* ---------- Nhóm tuổi, khoá giải ---------- */
 function hop(g,a){g=String(g||'').toUpperCase().replace(/\s/g,'');let m;
-  if(m=g.match(/^(\d+)[_-](\d+)T?$/))return a>=+m[1]&&a<=+m[2];
+  if(m=g.match(/^(?:TỪ|TU)?(\d+)(?:[_\-–]|ĐẾN|DEN|TO)(\d+)(?:T|TUỔI|TUOI)?$/))return a>=+m[1]&&a<=+m[2];
   if(m=g.match(/^(?:U|UNDER|DUOI|DƯỚI|<)(\d+)/))return a<+m[1];
   if(m=g.match(/^(?:OVER_?|TREN|TRÊN|UP_|O)(\d+)$/)||g.match(/^(\d+)\+$/))return a>=+m[1];
   return false}

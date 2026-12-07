@@ -5,8 +5,8 @@ KHÔNG lưu tên, số bib, đường dẫn cá nhân: file này nằm công kha
 
 Nguồn:
   - accessrace.com: API công khai /api/events (trang không cấm thu thập).
-  - 5BIB: chỉ chạy khi biến môi trường NGUON_5BIB=1. Bật sau khi 5BIB đã xác nhận bằng văn bản cho đọc
-    result.5bib.com/api/race-results (robots.txt của họ chặn /api nếu không có sự đồng ý).
+  - 5BIB: khi biến môi trường NGUON_5BIB=1 (workflow đang bật). 5BIB đã đồng ý cho lấy kết quả qua
+    result.5bib.com/api/race-results; robots.txt của họ chặn /api với người chưa được phép, nên đừng bỏ nghỉ 2 giây giữa các lần gọi.
 
 Cách chạy:
   python scripts/quet_ket_qua.py                 lấy giải mới (giải đã có thì bỏ qua, trừ giải trong 7 ngày gần đây: lấy lại vì kết quả hay được sửa)
@@ -25,12 +25,13 @@ VN = timezone(timedelta(hours=7))
 BAY_GIO = datetime.now(VN)
 UA = 'Mozilla/5.0 (compatible; thong-tin-giai/1.0; +https://github.com/quachhieu2313/chay)'
 
-TRAIL = r'TRAIL|ULTRA|LEO NÚI|SKY ?RUN|CHINH PHỤC ĐỈNH|ĐỈNH|ĐÁ CỔ|PAVI|BA VÌ|NÚI CHÓP CHÀI|MOUNTAIN'
+TRAIL = (r'TRAIL|ULTRA|LEO NÚI|SKY ?RUN|CHINH PHỤC ĐỈNH|ĐỈNH|ĐÁ CỔ|PAVI|BA VÌ|NÚI CHÓP CHÀI|MOUNTAIN|MOUNT PATHS|JUNGLE|'
+         r'CRAZY TOUR|HÀM LỢN|GEOPARK|SUMMIT|DISCOVERY MARATHON')
 KHAC = r'TIẾP SỨC|EKIDEN|AQUATHLON|DUATHLON|TRIATHLON|IRONMAN|AMAZING RACE'
 NOI_BO = (r'HỘI THAO|SPORTDAY|SPORT DAY|FAMILY|COMMUNITY|CREW|JAPFA|MB 30 NĂM|SNP RUN|PVD RUN|PTSC|ACER|VICC|OPELLA|'
           r'SAIGONTOURIST|HUTECH|ĐẠI HỌC|SINH VIÊN|HỌC SINH|HOA SEN|HLU|RĂNG HÀM MẶT|TC-HICT|PET\'S SPEED|ONE PVI|HÀNH TRÌNH 25 NĂM|'
           r'TIẾN NÔNG|ROX LIVING|PARKRUN|MOVING DAY|SPEED UNMATCHED|EMERALD|CENTRAL 20|CLUB CHAMPIONSHIP|BREAKING 450|TEST RUN|'
-          r'BROOKS|ANESSA|THIỆN HẠNH|MỖI BƯỚC CHÂN|TRÁI TIM YÊU THƯƠNG|AMAZING SPORTS|MASAN')
+          r'BROOKS|ANESSA|THIỆN HẠNH|MỖI BƯỚC CHÂN|TRÁI TIM YÊU THƯƠNG|AMAZING SPORTS|MASAN|CÔNG ĐOÀN|ĐẠI HỘI THỂ THAO|TEAM BUILDING')
 BO_TU = {'GIAI', 'CHAY', 'TINH', 'THANH', 'PHO', 'NAM', 'MO', 'RONG', 'LAN', 'THU', 'HUYEN', 'XA', 'BO', 'CUP', 'VA', 'CUA'}
 NHANH = {'5': 13 * 60, '10': 27 * 60, '21': 60 * 60, '42': 125 * 60}   # nhanh hơn mức này là nhập sai hoặc đường ngắn
 
@@ -103,7 +104,7 @@ def nen(dong):
     ra = []
     for (c, g), x in sorted(nhom.items()):
         cl, km = cu_ly(c)
-        if km is None:
+        if km is None or 'NOI BO' in khong_dau(c):   # cự ly chỉ dành cho nhân viên thì bỏ
             continue
         x.sort()
         if cl in NHANH:
@@ -188,12 +189,19 @@ def quet_accessrace(da_co, bo):
 
 
 # ---------- 5BIB (chỉ khi NGUON_5BIB=1) ----------
+def _5b_ve_dich(r):
+    """Về đích: có hạng tổng là số dương và có thời gian. Giải cũ để trống TimingPoint, có giải ghi 'Finished',
+    giải chạy vòng ghi 'Lap 6'; DNF/DNS thì hạng là chữ, người chưa xong thì hạng trống."""
+    h = str(r.get('OverallRank') or '').strip()
+    return h.isdigit() and int(h) > 0 and bool(giay(r.get('ChipTime')) or giay(r.get('GunTime')))
+
+
 def _5b_giai(race, results):
     ten_cl = {c['courseId']: c.get('name') or c.get('distance') or c['courseId'] for c in race.get('courses') or []}
     dong = []
     for cid, rows in results.items():
         for r in rows:
-            if (r.get('TimingPoint') or '').lower() == 'finish':
+            if _5b_ve_dich(r):
                 dong.append((ten_cl.get(cid, cid), gioi(r.get('Gender')), giay(r.get('ChipTime')) or giay(r.get('GunTime')), r.get('Category')))
     return giai_moi('5bib', race.get('slug') or race.get('id'), race.get('title'), race.get('startDate'),
                     race.get('province') or race.get('location'), nen(dong), f'https://result.5bib.com/races/{race.get("slug")}')
@@ -238,7 +246,7 @@ def nhap(thu_muc):
     for sub, lam in (('data', lambda x: _ar_giai(x['event'], x['rows'])), ('data_5bib', lambda x: _5b_giai(x['race'], x['results']))):
         d = os.path.join(thu_muc, sub)
         if sub == 'data_5bib' and os.environ.get('NGUON_5BIB') != '1':
-            continue   # 5BIB: chỉ gộp khi đã được 5BIB đồng ý bằng văn bản (xem đầu file)
+            continue   # 5BIB: chỉ gộp khi NGUON_5BIB=1 (xem đầu file)
         if not os.path.isdir(d):
             continue
         for fn in sorted(os.listdir(d)):

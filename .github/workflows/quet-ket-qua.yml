@@ -1,6 +1,6 @@
 # Quét kết quả các giải đã diễn ra (scripts/quet_ket_qua.py) mỗi ngày cho trang Thông tin giải, commit thong-tin-giai/du-lieu.json nếu có giải mới.
 # Chỉ lưu thời gian, giới tính, nhóm tuổi; không lưu tên, bib.
-# 5BIB: tắt cho tới khi 5BIB xác nhận bằng văn bản. Khi đã có: Settings → Secrets and variables → Actions → Variables → NGUON_5BIB = 1.
+# Nguồn: accessrace và 5BIB (5BIB đã đồng ý cho lấy kết quả; muốn tắt thì đổi NGUON_5BIB thành '0').
 # Chạy tay: tab Actions → "Quét kết quả giải" → Run workflow.
 name: Quét kết quả giải
 on:
@@ -23,7 +23,7 @@ jobs:
           python-version: '3.12'
       - name: Quét
         env:
-          NGUON_5BIB: ${{ vars.NGUON_5BIB }}
+          NGUON_5BIB: '1'
         run: python scripts/quet_ket_qua.py
       - name: Commit nếu có giải mới
         run: |
