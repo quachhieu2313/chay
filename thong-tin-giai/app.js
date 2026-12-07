@@ -116,7 +116,7 @@ function veHoSo(){
     :`${pace?'Pace phút:giây mỗi km':'Thời gian phút:giây cho 5K, 10K và giờ:phút:giây cho 21K, 42K'}. Hệ số sức bền <b>${String(h.e.toFixed(2)).replace('.',',')}</b>${h.tu?' (tính từ '+h.tu+')':''}${h.e>=1.1?': bạn đuối nhiều ở cự ly dài, cần thêm chạy dài.':h.e<=1.06?': sức bền tốt.':'.'}`;
   $('#kmBox').hidden=S.loc.cl!=='trail';
   $('#tomTat').textContent=`${S.hs.gioi==='M'?'Nam':'Nữ'}${+S.hs.sinh?', '+a+' tuổi':''} · ${TEN[S.loc.cl]} · ${S.loc.kieu==='nhom'?'nhóm tuổi':'tổng'}${S.loc.vung?' · '+VUNG[S.loc.vung]:''}`;
-  $('#vidu').hidden=!S.viDu;$('#layTap').hidden=!tuTap();
+  $('#vidu').hidden=!S.viDu;$('#layTapBox').hidden=!tuTap();
   $$('.tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===UI.tab)))}
 
 /* ---------- Tab 1: Vị trí của tôi ---------- */
