@@ -1,35 +1,35 @@
 {
- "capNhat": "2026-12-07T10:50+07:00",
+ "capNhat": "2026-12-08T14:55+07:00",
  "nguon": [
   {
    "ten": "Báo chí (Google News)",
    "url": "https://news.google.com/",
-   "so": 59,
-   "luc": "2026-12-07T10:46+07:00"
+   "so": 58,
+   "luc": "2026-12-08T14:51+07:00"
   },
   {
    "ten": "Co.opmart",
    "url": "https://co-opmart.com.vn/tin-khuyen-mai",
-   "so": 1,
-   "luc": "2026-12-07T10:47+07:00"
+   "so": 2,
+   "luc": "2026-12-08T14:51+07:00"
   },
   {
    "ten": "Circle K",
    "url": "https://www.circlek.com.vn/vi/specials-offers/",
    "so": 1,
-   "luc": "2026-12-07T10:47+07:00"
+   "luc": "2026-12-08T14:51+07:00"
   },
   {
    "ten": "GS25",
    "url": "https://gs25.com.vn/vi/tin-tuc",
    "so": 2,
-   "luc": "2026-12-07T10:47+07:00"
+   "luc": "2026-12-08T14:52+07:00"
   },
   {
    "ten": "Ministop",
    "url": "https://ministop.vn/vi/campaign",
    "so": 0,
-   "luc": "2026-12-07T10:48+07:00"
+   "luc": "2026-12-08T14:53+07:00"
   },
   {
    "ten": "7-Eleven",
@@ -42,7 +42,7 @@
    "ten": "Kingfoodmart",
    "url": "https://kingfoodmart.com/",
    "so": 2,
-   "luc": "2026-12-07T10:49+07:00"
+   "luc": "2026-12-08T14:53+07:00"
   },
   {
    "ten": "Bách hóa Xanh (sản phẩm)",
@@ -62,7 +62,7 @@
    "ten": "Kingfoodmart (sản phẩm)",
    "url": "https://kingfoodmart.com/kingfoodmart/campaigns/khuyen-mai-gia-tot",
    "so": 7,
-   "luc": "2026-12-07T10:50+07:00"
+   "luc": "2026-12-08T14:55+07:00"
   }
  ],
  "nhom": {
@@ -351,7 +351,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-01",
    "den": "2026-12-24",
-   "ngayTin": "2026-12-07",
+   "ngayTin": "2026-12-08",
    "nhan": [
     "giam-gia"
    ],
@@ -376,7 +376,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-01",
    "den": "2026-12-24",
-   "ngayTin": "2026-12-07",
+   "ngayTin": "2026-12-08",
    "nhan": [
     "giam-gia"
    ],
@@ -401,7 +401,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-04",
    "den": "2026-12-29",
-   "ngayTin": "2026-12-07",
+   "ngayTin": "2026-12-08",
    "nhan": [
     "giam-gia"
    ],
@@ -442,6 +442,31 @@
    "id": "876dab6bae2c"
   },
   {
+   "ten": "Tận hưởng ưu đãi mùa lễ hội: \"thưởng mình xứng đáng - dự tiệc tỏa sáng",
+   "cua": [
+    "Co.opmart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": "2026-12-01",
+   "den": "2026-12-31",
+   "ngayTin": "2026-12-08",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": true,
+   "link": [
+    {
+     "nguon": "Co.opmart",
+     "url": "https://co-opmart.com.vn/tin-khuyen-mai/tan-huong-uu-dai-mua-le-hoi-thuong-minh-xung-dang-du-tiec-toa-sang-"
+    }
+   ],
+   "tom": "Sau một năm hết mình với những mục tiêu, đã đến lúc nàng dành tặng bản thân một món quà xứng đáng. Cùng Trang sức PNJ ghi dấu thành quả đã đạt được và điểm tô diện mạo thêm rạng rỡ, để mỗi cuộc hẹn cuối năm đều là dịp tỏ",
+   "_nguon": "Co.opmart",
+   "id": "56cb95aa1c08"
+  },
+  {
    "ten": "Saigon co.op và co.opmart đồng hành cùng shopping season 2026 in vibrant hcmc",
    "cua": [
     "Co.opmart"
@@ -449,7 +474,7 @@
    "nhom": "sieu-thi",
    "tu": "2026-11-01",
    "den": "2027-02-05",
-   "ngayTin": "2026-12-07",
+   "ngayTin": "2026-12-08",
    "nhan": [
     "mien-phi",
     "duoi-10k"
@@ -466,30 +491,6 @@
    "tom": "Mua sắm muôn nơi – Trải nghiệm muôn sắc - Ưu đãi đến 62% Hòa nhịp không khí mua sắm sôi động của TP.HCM trong chương trình khuyến mại tập trung Shopping Season 2026 in Vibrant HCMC, Saigon Co.op và Co.opmart mang đến hàn",
    "_nguon": "Co.opmart",
    "id": "8b25cde5fba3"
-  },
-  {
-   "ten": "Xperia 10 VIII chính thức lên kệ CellphoneS: Giá tốt, quà tặng 2.15 triệu đồng và ưu đãi thu cũ cực hời",
-   "cua": [
-    "CellphoneS"
-   ],
-   "nhom": "dien-may",
-   "tu": null,
-   "den": null,
-   "ngayTin": "2026-11-16",
-   "nhan": [
-    "tang"
-   ],
-   "gia": null,
-   "hangTuan": "",
-   "chinhThuc": false,
-   "link": [
-    {
-     "nguon": "CellphoneS",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByaW1QNENQMDY3VzhTdnRKN2ZJaktrVXM1SEN0SmhXS2V5MDFrMlR0enZ4MGtmUGN2a01tckN0cGh6Ul9FVkE5cHZSekl1TFliMGxlOFhsM2lob2NpODVYX3FIRlBiTlNmd2RXeTdxV2FKZWM?oc=5"
-    }
-   ],
-   "_nguon": "Báo chí (Google News)",
-   "id": "dfe1254dcc3a"
   },
   {
    "ten": "Khoai Lang Thang tung deal độc quyền tại CellphoneS, Content Creator nhận combo quà khủng!",
@@ -1025,30 +1026,6 @@
    "id": "c935be9f48ec"
   },
   {
-   "ten": "Co.opmart tặng quà tết 2027 cho khách hàng thành viên",
-   "cua": [
-    "Co.opmart"
-   ],
-   "nhom": "sieu-thi",
-   "tu": null,
-   "den": null,
-   "ngayTin": "2026-12-03",
-   "nhan": [
-    "tang"
-   ],
-   "gia": null,
-   "hangTuan": "",
-   "chinhThuc": false,
-   "link": [
-    {
-     "nguon": "BÁO SÀI GÒN GIẢI PHÓNG",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMkV0SG5pNjlKNWNxbTE5QnJRLXhLaDZkSTFsMFBKZGFYaDdpdUt1ejgteUxtd3lyVmZJNGo0TlJnZTdZU3RXY3pmZkVxN242cW1FNDFvTDM2VXRkUHNDZ3hQS1NSR1BLalRpdHpJTElBV295OEU3MnJOVktLTU9ZcVc5RXhHLWwwNXExRnMzeTRBZkxFUXI4?oc=5"
-    }
-   ],
-   "_nguon": "Báo chí (Google News)",
-   "id": "d55e256ab7e5"
-  },
-  {
    "ten": "LOTTE Cinema và Sunrise Pictures ra mắt BÀ CHÚA TUYẾT: Giá vé ưu đãi mùa Giáng sinh 2026",
    "cua": [
     "Lotte Cinema"
@@ -1071,6 +1048,28 @@
    ],
    "_nguon": "Báo chí (Google News)",
    "id": "7ccd45f5b568"
+  },
+  {
+   "ten": "Cô dâu SN 2000 ở TP.HCM tặng chồng quà 300 triệu trong đám cưới",
+   "cua": [],
+   "nhom": "",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-03",
+   "nhan": [
+    "tang"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "2SAO",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQXzhFNTR3ZFBsb0FVZUhoVVdFQ1NUcTFaWU5WVDFmWGVLeWJ5eWd3Y3BkR1JQTmFSR2gyWnhBSHB3Z1Y1SlVmZkpiVF9vQ1hKRmY2VGE3RVhUNTFaRU9zX3poOE44OENHSFdkbHo2UkhjTWZIdE1LQ2FUY2p4MHdfVUZvcEtVZXotT001bVBWVVA3ZGNILUdB?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "89c8bff055a1"
   },
   {
    "ten": "Cuối tuần Online tại Thế Giới Di Động: Sale khủng quà nhiều, quay số trúng quà 0đ",
@@ -1096,30 +1095,6 @@
    ],
    "_nguon": "Báo chí (Google News)",
    "id": "5fa071a2b0b8"
-  },
-  {
-   "ten": "Bảng giá iPhone 11 cũ năm 2026 tại CellphoneS, chi tiết ưu đãi",
-   "cua": [
-    "CellphoneS"
-   ],
-   "nhom": "dien-may",
-   "tu": null,
-   "den": null,
-   "ngayTin": "2026-12-04",
-   "nhan": [
-    "giam-gia"
-   ],
-   "gia": null,
-   "hangTuan": "",
-   "chinhThuc": false,
-   "link": [
-    {
-     "nguon": "Baolangson.vn",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVJRWU42VDB0TEI0cEZqa05FbnROM3I1RGNwU0hselpDTU9WUzBybmpmU0RVZ1pJek5xZVhqemJvWTFlaWZ6cmZTX1ZFaDdCU1J0YWlaQnJmR2FLTXFZY3dKcmg4aWZtaGtobkxXUXEyUzBvMzgxeW9oc3QxTXdHYU1mclp4UndPMm1MS0t5dGhCZTNobkpWZ3p6b0I?oc=5"
-    }
-   ],
-   "_nguon": "Báo chí (Google News)",
-   "id": "610a923bcf57"
   },
   {
    "ten": "Samsung cùng Điện Máy XANH tung ưu đãi Tết Đinh Mùi",
@@ -1218,31 +1193,7 @@
    "id": "05cfcc5aad50"
   },
   {
-   "ten": "Sale 12.12 Shopee có gì hot? Cập nhật ưu đãi 2026",
-   "cua": [
-    "Shopee"
-   ],
-   "nhom": "online",
-   "tu": null,
-   "den": null,
-   "ngayTin": "2026-12-04",
-   "nhan": [
-    "giam-gia"
-   ],
-   "gia": null,
-   "hangTuan": "",
-   "chinhThuc": false,
-   "link": [
-    {
-     "nguon": "CellphoneS",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VTTljVmpTYnZvcWhQTXZKVm9nb2ZlbUNNdWVzS3F0RVRTZDd1VHZHMzFBcDNIeURQdVg5OTI4TGctYk5mQjBjazF4cm56U19WSmRJa0stMjlRNEJqbG9v?oc=5"
-    }
-   ],
-   "_nguon": "Báo chí (Google News)",
-   "id": "e69259783120"
-  },
-  {
-   "ten": "Lazada khởi động siêu sale ngày đôi “12.12 Tiệc Sale Bùng Nổ 90%”",
+   "ten": "Lazada tung đại tiệc sale 12.12, ưu đãi giảm giá đến 90%",
    "cua": [
     "Lazada"
    ],
@@ -1258,16 +1209,12 @@
    "chinhThuc": false,
    "link": [
     {
-     "nguon": "Tech.MediaOnline",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWQzaVZnLXBPWEpzbWZzT0FPTWFIUVNpTTBxTmN0NW54Z29NTkE4YTVUaDlPZWduek9Qc1NaQUJwMU5MRmJuMTJ0dFdWWkdBaUJuajBYNEJSeTBPQkZNSkNQS1c0dm9yYnA4RUNzQzBCWTl5OHdseVE2Y2FHZXUxWkRGMmlrQkZ3Q25jSzZtYkk?oc=5"
-    },
-    {
-     "nguon": "Báo Pháp Luật Việt Nam",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTRTSEZ5c1pua2prdEhlRy1GOTVtRC00dHA0aDRvT05IZTBTcVlUZ0dlcHZvanJPN05ZdXg4ajY4aDFWVFVaTVZsR0t2eFhMX21LMlJlZXQyb0p4alpQajF4UDU4U3BBdUtnMGFmV294WFBHWDFSZlFYSU8zU0QtaU1DU0lEeVBvM1hXclo3NXV1a2lBc0FYZ01UTXVUaXBBaWNZX3ZR?oc=5"
+     "nguon": "thethaovanhoa.vn",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQlRjNUZzTHR1R01jQXVIUTZCZmZ5c194c28ydjRGRkljcm1KcVNYTUloVUFYb2NodlkwcER6bERDaGptTlplZnlSclJnNFJkTTY1Y3g2ZFk4bUUtWHRNVDNBYWNoeUh4VERZUDRIWE52UTgwdEYwaUVOUkVFSDZ6QmhOdzhudTJ6R3R2ZmVvLVVCQjhhYXdMZzhoeXhJeUZ5dFE?oc=5"
     }
    ],
    "_nguon": "Báo chí (Google News)",
-   "id": "969b8dceefa3"
+   "id": "f964a96dcdae"
   },
   {
    "ten": "Saigon Co.op dành gần 900 vé xe 0 đồng đưa người lao động về quê đón Tết",
@@ -1312,6 +1259,10 @@
     {
      "nguon": "Vietnam.vn",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbF9teExudm0tdHQxQ0UxYU14aHRJalY5UVlNR1JlRjRweUZjZGloazJ2RmxhNk5VSTg0YnFQOXd5REVfVWREQ0hjTTQ1V1BPVmtUOF85TzlXRU1IUHZqR2hHajhCSDFzaHoxNHMzRWxrSlBjTlBiaU5EZUt3d1JyMzVRbDZYOHdHRFM2Qi02Z0p2bEU?oc=5"
+    },
+    {
+     "nguon": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ncnp5RVRRYVhrTVBSMkRGekFCOW9TeG4zX040SC1XalV5X2xYTE94akgxTjEzMTRWeHJQN09VUzV4MWR1anc5ZlpydTFBRHVzNkRV?oc=5"
     }
    ],
    "_nguon": "Báo chí (Google News)",
@@ -1366,6 +1317,102 @@
    "id": "9600fd48b146"
   },
   {
+   "ten": "Lazada chính thức khởi động chương trình mua sắm \"12.12 Tiệc Sale Bùng Nổ 90%\"",
+   "cua": [
+    "Lazada"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-06",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Báo Pháp Luật Việt Nam",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTRTSEZ5c1pua2prdEhlRy1GOTVtRC00dHA0aDRvT05IZTBTcVlUZ0dlcHZvanJPN05ZdXg4ajY4aDFWVFVaTVZsR0t2eFhMX21LMlJlZXQyb0p4alpQajF4UDU4U3BBdUtnMGFmV294WFBHWDFSZlFYSU8zU0QtaU1DU0lEeVBvM1hXclo3NXV1a2lBc0FYZ01UTXVUaXBBaWNZX3ZR?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "666baef2d056"
+  },
+  {
+   "ten": "Bảng giá iPhone 11 cũ năm 2026 tại CellphoneS, chi tiết ưu đãi",
+   "cua": [
+    "CellphoneS"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-07",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Baolangson.vn",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVJRWU42VDB0TEI0cEZqa05FbnROM3I1RGNwU0hselpDTU9WUzBybmpmU0RVZ1pJek5xZVhqemJvWTFlaWZ6cmZTX1ZFaDdCU1J0YWlaQnJmR2FLTXFZY3dKcmg4aWZtaGtobkxXUXEyUzBvMzgxeW9oc3QxTXdHYU1mclp4UndPMm1MS0t5dGhCZTNobkpWZ3p6b0I?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "610a923bcf57"
+  },
+  {
+   "ten": "12.12 Ngày Đôi Sale Đại tại Thế Giới Di Động: Giảm thêm đến 2,2 triệu, quay trúng 1 triệu",
+   "cua": [
+    "Thế Giới Di Động"
+   ],
+   "nhom": "dien-may",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-07",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Thế Giới Di Động",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcDVnWGpHMUNNVVJzeDZxYVI5blRFcV9YNXQxTVJQWDZHU2NLa2s1X042cmRTMzJiQjQxbzFPN053RVRPQjZvTURjeHpLR0pibWVwME5tOXdWU3UxM1BLWDNPeEU4dlR6cXRwN093MlVId09KQXJOSHRHOHo1a09JZkltRWxoU2xpUmw1cmRMZEhFckRiM1VHd2VNVER5ZDhRWVJpYkJkYjJSSGlkdUxJQ3JBVVZqeVpUTnF1b0hUb3lCX2I3WTYtZTRBbw?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "ed01b2dce758"
+  },
+  {
+   "ten": "Sale to chốt năm 12/12: Đón xem livestream sale siêu đỉnh chỉ có tại Viettel Store-AAR trên Tiktok Shop",
+   "cua": [
+    "TikTok Shop"
+   ],
+   "nhom": "online",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-07",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Viettel Store",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVW9Yaldrdk45eFMtcVFkdmJ2QVNRbzl4OGtOM0l0M3RCZmRBRjVYd19HT3liRGJLQ0FQS2RIQVFpTUFYM0ZGU1Q0SHhPdHI0NThia1dUeVhRQURQekMxYXU4cm90ZmVpbld6eGl3X1JpMm9Sc0F4dTdMMlBscHZpMjZONURiMnNTbG1SNWtfc21DdFB5bFpTZEhpdTZkaVJjS1puNWdDUzFWUUNPQUE?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "8450be55b9be"
+  },
+  {
    "ten": "Kingfoodmart: Ưu đãi Online",
    "cua": [
     "Kingfoodmart"
@@ -1373,7 +1420,7 @@
    "nhom": "sieu-thi",
    "tu": null,
    "den": null,
-   "ngayTin": "2026-12-07",
+   "ngayTin": "2026-12-08",
    "nhan": [
     "giam-gia"
    ],
@@ -1397,7 +1444,7 @@
    "nhom": "sieu-thi",
    "tu": null,
    "den": null,
-   "ngayTin": "2026-12-07",
+   "ngayTin": "2026-12-08",
    "nhan": [
     "giam-gia"
    ],
@@ -1412,6 +1459,30 @@
    ],
    "_nguon": "Kingfoodmart",
    "id": "cf2de7e99796"
+  },
+  {
+   "ten": "Đi siêu thị WinMart được giảm giá tới 40%",
+   "cua": [
+    "WinMart"
+   ],
+   "nhom": "sieu-thi",
+   "tu": null,
+   "den": null,
+   "ngayTin": "2026-12-08",
+   "nhan": [
+    "giam-gia"
+   ],
+   "gia": null,
+   "hangTuan": "",
+   "chinhThuc": false,
+   "link": [
+    {
+     "nguon": "Báo Pháp Luật Việt Nam",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZdE95ZWxERVJqVmVkOUE0Tm9jU3BpaFhBSHlWQ2YxWFlmVVVBcGt0dHg3RDFPanZjOHpsWjZDaHJYaFh3aFp5VDBRcG5kdzJEdU12VEpxUzFUWWlFZHplZVhObmtuR2h0eTFZV0NpcERyQ0tOdHE4?oc=5"
+    }
+   ],
+   "_nguon": "Báo chí (Google News)",
+   "id": "0fe07c8def25"
   }
  ],
  "sanPham": [
@@ -1429,19 +1500,6 @@
    "anh": "https://img.onelife.vn/uZkcHKZwYmzXQUW1g_KdpGdndYduoqF3-reigMcVb54/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9UeUU1c250THR3RzlvMkpHcXlwN2JtTXFIREtvaFY2cm13dVF0ZVY4bjk0L3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TlM4eUx6RTVMell4T0RrME1pMDRPVE0wTlRnNE9EUXpNRFV4TG5kbFluQS53ZWJw.webp"
   },
   {
-   "id": "kf_450ml",
-   "ten": "Trà ô long Oolong Tea+ vị chanh Yuzu chai 450ml",
-   "cua": "Kingfoodmart",
-   "donVi": "",
-   "gia": 12000,
-   "giaGoc": null,
-   "giam": "",
-   "ghi": "Mua 2 cùng loại, tặng 1 cùng loại",
-   "tang": true,
-   "url": "https://kingfoodmart.com/tra-uong-lien-kombucha/tra-o-long-oolong-tea-vi-chanh-yuzu-chai-450ml",
-   "anh": "https://img.onelife.vn/qJO2URqPr_zHFENkEo5XF95SFJO_QYjOCLzTkkpLlg8/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9OZUJwNzJ2VUpFTHZpWEprWXhxdmJxb0JFWXpsdVJpV0gybDNoem1UbzhFL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwyOXVaV3hwWm1VdGNIVmliR2xqTHpnNU16UTFPRGc1TWpNMU5UVXVhbkJuLndlYnA.webp"
-  },
-  {
    "id": "kf_lon",
    "ten": "Nước ngọt không đường CocaCola lon 320ml",
    "cua": "Kingfoodmart",
@@ -1453,6 +1511,19 @@
    "tang": true,
    "url": "https://kingfoodmart.com/bia-nuoc-ngot/nuoc-ngot-zero-cocacola-320ml-1-lon",
    "anh": "https://img.onelife.vn/5hmgqyfArwZlXuf_Yc7P5gu5NNw0KefSeUU-8ydhZlk/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9DZDd5THRIUGY4UHoydEtiUVlOQ2VaVlZMX2R1b3M1OXVNLVRKbjlGeklVL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TkM4eE1pOHhNeTgyTVRBeU9Ua3RPRGt6TlRBME9UVXdNVFV6TkMxb2FXNW9MV04xTG5kbFluQS53ZWJw.webp"
+  },
+  {
+   "id": "kf_450ml",
+   "ten": "Trà ô long Oolong Tea+ vị chanh Yuzu chai 450ml",
+   "cua": "Kingfoodmart",
+   "donVi": "",
+   "gia": 12000,
+   "giaGoc": null,
+   "giam": "",
+   "ghi": "Mua 2 cùng loại, tặng 1 cùng loại",
+   "tang": true,
+   "url": "https://kingfoodmart.com/tra-uong-lien-kombucha/tra-o-long-oolong-tea-vi-chanh-yuzu-chai-450ml",
+   "anh": "https://img.onelife.vn/qJO2URqPr_zHFENkEo5XF95SFJO_QYjOCLzTkkpLlg8/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9OZUJwNzJ2VUpFTHZpWEprWXhxdmJxb0JFWXpsdVJpV0gybDNoem1UbzhFL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwyOXVaV3hwWm1VdGNIVmliR2xqTHpnNU16UTFPRGc1TWpNMU5UVXVhbkJuLndlYnA.webp"
   },
   {
    "id": "kf_goi",
@@ -1481,17 +1552,17 @@
    "anh": "https://img.onelife.vn/PB_xzVxRh_QvbbXXZ5Zn4xps45hcpPvV_bgXjMeCbVE/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9TUzZGdXBmRUZadm1ZN1Etc0F6OFBvX3Buem1xVDlSd0MyWnN0UERPbzFBL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TkM4Mkx6STNMelEyT0RFd055MHpOemMwT0RZdWFuQm4ud2VicA.webp"
   },
   {
-   "id": "kf_cay",
-   "ten": "Kem Melona dưa lưới Binggrae gói 80ml",
+   "id": "kf_8g",
+   "ten": "Bộ quà tặng Orion Tết An 3 hộp 174.8g",
    "cua": "Kingfoodmart",
    "donVi": "",
-   "gia": 27900,
-   "giaGoc": null,
-   "giam": "",
-   "ghi": "Mua 2 cùng loại, tặng 1 cùng loại",
+   "gia": 229000,
+   "giaGoc": 250000,
+   "giam": "-8%",
+   "ghi": "Bộ quà tặng Orion Tết An 3 hộp 174.8g",
    "tang": true,
-   "url": "https://kingfoodmart.com/kem-cay-kem-que-oc-que/kem-melona-dua-luoi-binggrae-goi-80ml-1-cay",
-   "anh": "https://img.onelife.vn/BDi-3rqtM9UBMrnBCF7wz3ON1qCJv9DzKSieJqxBpgY/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9ONEJwRlVqc1drUW50R3lkazJwZkZta0J5N2ZST0ZibHZMZ2RJTVNaN0FzL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TXk4MEx6STRMek16TkRFdE9UZ3lNVFl1YW5Cbi53ZWJw.webp"
+   "url": "https://kingfoodmart.com/banh-quy-banh-gao/bo-qua-tang-orion-tet-an-3-hop-174-8g",
+   "anh": "https://img.onelife.vn/T_KLqqFupV2JZUnd_37fVYsuGnEhd5_qgyH2E6Ls6vw/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9Yc3phbjc4QkJEM0ZNcVZ0UlY5UDlzeEY4TlhkZlF3Sk5iWkY1NU02aHU0L3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwyOXVaV3hwWm1VdGNIVmliR2xqTHpnNU16WXdNell3TWpRM05EWXVhbkJuLndlYnA.webp"
   },
   {
    "id": "kf_cuon",
