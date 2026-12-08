@@ -1,81 +1,62 @@
 {
- "capNhat": "2026-12-07T22:08+07:00",
+ "capNhat": "2026-12-08T11:22+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 18,
-   "luc": "2026-12-07T22:06+07:00"
+   "luc": "2026-12-08T11:20+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-07T22:06+07:00"
+   "luc": "2026-12-08T11:21+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-07T22:06+07:00"
+   "luc": "2026-12-08T11:21+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 19,
-   "luc": "2026-12-07T22:07+07:00"
+   "luc": "2026-12-08T11:21+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 35,
-   "luc": "2026-12-07T22:07+07:00"
+   "luc": "2026-12-08T11:22+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-07T22:07+07:00"
+   "luc": "2026-12-08T11:22+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-07T22:07+07:00"
+   "luc": "2026-12-08T11:22+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 23,
-   "luc": "2026-12-07T22:07+07:00"
+   "luc": "2026-12-08T11:22+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-07T22:08+07:00"
+   "luc": "2026-12-08T11:22+07:00"
   }
  ],
  "giai": [
-  {
-   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 2: CẦN THƠ",
-   "ngay": "2026-05-24",
-   "den": "2027-04-29",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/07/28/Thumbnail_5x3_1400x840px-178522342840.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=0oi1owERg6XcTro0KWqNjg",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-can-tho"
-    }
-   ],
-   "id": "2026-05-24_hanh-trinh-viet-nam-mua-3-chang-2-can-tho",
-   "lanDau": "2026-12-01T09:42+07:00"
-  },
   {
    "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 3: TP HỒ CHÍ MINH",
    "ngay": "2026-06-18",
@@ -364,6 +345,25 @@
    "lanDau": "2026-12-02T11:26+07:00"
   },
   {
+   "ten": "Pacer VM Hải Phòng 2026",
+   "ngay": "2026-11-30",
+   "den": "2026-12-27",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/12/04/Thumbnail_5x3_1400x840px-179635545789.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=EDo7NRRaCEJLY-p0XoqRjw",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/pacer-hai-phong-2026"
+    }
+   ],
+   "id": "2026-11-30_pacer-vm-hai-phong",
+   "lanDau": "2026-12-08T11:22+07:00"
+  },
+  {
    "ten": "GIFT FOR YOU – CHRISTMAS 2026",
    "ngay": "2026-12-01",
    "den": "2026-12-31",
@@ -388,8 +388,8 @@
   },
   {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-07",
-   "den": "2027-01-05",
+   "ngay": "2026-12-08",
+   "den": "2027-01-06",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -402,13 +402,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-07_believe-it-achieve-it",
+   "id": "2026-12-08_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-07",
-   "den": "2027-01-05",
+   "ngay": "2026-12-08",
+   "den": "2027-01-06",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -421,13 +421,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-07_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-08_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
    "ten": "Rise Again",
-   "ngay": "2026-12-07",
-   "den": "2027-01-05",
+   "ngay": "2026-12-08",
+   "den": "2027-01-06",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -440,13 +440,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-07_rise-again",
+   "id": "2026-12-08_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-07",
-   "den": "2027-01-05",
+   "ngay": "2026-12-08",
+   "den": "2027-01-06",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -459,7 +459,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-07_spin-run-together-challenge-your-limits",
+   "id": "2026-12-08_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -1993,6 +1993,7 @@
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-nha-trang": "",
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-quy-nhon": "",
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-vung-tau": "",
+  "https://vrace.com.vn/race/pacer-hai-phong-2026": "2026-12-08T11:22+07:00",
   "https://vrace.com.vn/race/sai-buoc-tu-do": "",
   "https://vrace.com.vn/race/shopeefood-megafest-2026": "",
   "https://vrace.com.vn/race/siberian-wellness-run": "2026-12-02T11:26+07:00"
