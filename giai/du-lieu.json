@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-08T11:22+07:00",
+ "capNhat": "2026-12-08T23:37+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
-   "so": 18,
-   "luc": "2026-12-08T11:20+07:00"
+   "so": 19,
+   "luc": "2026-12-08T23:36+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-08T11:21+07:00"
+   "luc": "2026-12-08T23:36+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-08T11:21+07:00"
+   "luc": "2026-12-08T23:36+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 19,
-   "luc": "2026-12-08T11:21+07:00"
+   "luc": "2026-12-08T23:37+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 35,
-   "luc": "2026-12-08T11:22+07:00"
+   "luc": "2026-12-08T23:37+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-08T11:22+07:00"
+   "luc": "2026-12-08T23:37+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-08T11:22+07:00"
+   "luc": "2026-12-08T23:37+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 23,
-   "luc": "2026-12-08T11:22+07:00"
+   "luc": "2026-12-08T23:37+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-08T11:22+07:00"
+   "luc": "2026-12-08T23:37+07:00"
   }
  ],
  "giai": [
@@ -548,7 +548,7 @@
     21.1
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/10/1-amatalg.png?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/10/1-amatalg.png?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -619,7 +619,7 @@
     14.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/49-logochuachan-a6ba779a.png?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/11/49-logochuachan-a6ba779a.png?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -705,7 +705,7 @@
     100.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2025/11/1-483511411_1192139362920305_6235499910351528178_n.jpg?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2025/11/1-483511411_1192139362920305_6235499910351528178_n.jpg?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -768,7 +768,7 @@
     30.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/1-caudatlogo-1cf31915.jpg?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/11/1-caudatlogo-1cf31915.jpg?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -849,7 +849,7 @@
     21.1
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/1-sadeclogo-ca593eac.jpg?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/11/1-sadeclogo-ca593eac.jpg?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -930,7 +930,7 @@
     10.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/12/1-lgbr-e765cd7c.png?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/12/1-lgbr-e765cd7c.png?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -1091,7 +1091,7 @@
     42.2
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/06/1-hcmclogo.jpg?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/06/1-hcmclogo.jpg?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -1348,6 +1348,32 @@
    "lanDau": ""
   },
   {
+   "ten": "Hà Giang Ultra Trail 2027",
+   "ngay": "2027-03-12",
+   "den": "2027-03-14",
+   "noi": "Mèo Vạc, Tuyên Quang, Việt Nam",
+   "vung": "bac",
+   "loai": "trail",
+   "km": [
+    6.0,
+    12.0,
+    25.0,
+    55.0,
+    75.0,
+    100.0
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/12/1-hagianglg-c32bf3cb.png?ver=1.7.13",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/ha-giang-ultra-trail-2027"
+    }
+   ],
+   "id": "2027-03-12_ha-giang-ultra-trail",
+   "lanDau": "2026-12-08T23:37+07:00"
+  },
+  {
    "ten": "Danang International Marathon 2027",
    "ngay": "2027-03-18",
    "den": "2027-03-21",
@@ -1362,7 +1388,7 @@
     42.2
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/07/1-dim27logo.jpg?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/07/1-dim27logo.jpg?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -1394,7 +1420,7 @@
     160.0
    ],
    "gia": 760000,
-   "anh": "https://pace8.vn/uploads/2026/10/1-dalatlg.png?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/10/1-dalatlg.png?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -1598,7 +1624,7 @@
     21.1
    ],
    "gia": 900000,
-   "anh": "https://pace8.vn/uploads/2026/05/1-rtl27logo.jpg?ver=1.7.11",
+   "anh": "https://pace8.vn/uploads/2026/05/1-rtl27logo.jpg?ver=1.7.13",
    "link": [
     {
      "nguon": "Pace8",
@@ -1933,6 +1959,7 @@
   "https://pace8.vn/su-kien/dalat-ultra-trail-2027": "",
   "https://pace8.vn/su-kien/danang-international-marathon-2027": "",
   "https://pace8.vn/su-kien/giai-viet-da-leo-nui-chua-chan": "",
+  "https://pace8.vn/su-kien/ha-giang-ultra-trail-2027": "2026-12-08T23:37+07:00",
   "https://pace8.vn/su-kien/hcmc-marathon-2027": "",
   "https://pace8.vn/su-kien/khoi-song-binh-minh-2027": "",
   "https://pace8.vn/su-kien/mang-den-lala-trail-2027": "",
