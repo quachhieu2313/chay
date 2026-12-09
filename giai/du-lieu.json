@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-08T23:37+07:00",
+ "capNhat": "2026-12-09T09:33+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
-   "so": 19,
-   "luc": "2026-12-08T23:36+07:00"
+   "so": 20,
+   "luc": "2026-12-09T09:32+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-08T23:36+07:00"
+   "luc": "2026-12-09T09:32+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-08T23:36+07:00"
+   "luc": "2026-12-09T09:32+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 19,
-   "luc": "2026-12-08T23:37+07:00"
+   "luc": "2026-12-09T09:33+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 35,
-   "luc": "2026-12-08T23:37+07:00"
+   "luc": "2026-12-09T09:33+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-08T23:37+07:00"
+   "luc": "2026-12-09T09:33+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-08T23:37+07:00"
+   "luc": "2026-12-09T09:33+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 23,
-   "luc": "2026-12-08T23:37+07:00"
+   "luc": "2026-12-09T09:33+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-08T23:37+07:00"
+   "luc": "2026-12-09T09:33+07:00"
   }
  ],
  "giai": [
@@ -388,8 +388,8 @@
   },
   {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-08",
-   "den": "2027-01-06",
+   "ngay": "2026-12-09",
+   "den": "2027-01-07",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -402,13 +402,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-08_believe-it-achieve-it",
+   "id": "2026-12-09_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-08",
-   "den": "2027-01-06",
+   "ngay": "2026-12-09",
+   "den": "2027-01-07",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -421,46 +421,8 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-08_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-09_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
-  },
-  {
-   "ten": "Rise Again",
-   "ngay": "2026-12-08",
-   "den": "2027-01-06",
-   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": 299000,
-   "anh": "https://media.irace.com.vn/rise-again/irace_rise_again_banner_final@m.png",
-   "link": [
-    {
-     "nguon": "iRace Online",
-     "url": "https://app.irace.vn/rise-again"
-    }
-   ],
-   "id": "2026-12-08_rise-again",
-   "lanDau": ""
-  },
-  {
-   "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-08",
-   "den": "2027-01-06",
-   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": 199000,
-   "anh": "https://media.irace.com.vn/o/photos/race/2025/08/12/race-spin-run-together-challenge-your-limits-image@m.png",
-   "link": [
-    {
-     "nguon": "iRace Online",
-     "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
-    }
-   ],
-   "id": "2026-12-08_spin-run-together-challenge-your-limits",
-   "lanDau": ""
   },
   {
    "ten": "PRENN TRAIL SUMMIT 2026",
@@ -486,6 +448,44 @@
     }
    ],
    "id": "2026-12-09_prenn-trail-summit",
+   "lanDau": ""
+  },
+  {
+   "ten": "Rise Again",
+   "ngay": "2026-12-09",
+   "den": "2027-01-07",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 299000,
+   "anh": "https://media.irace.com.vn/rise-again/irace_rise_again_banner_final@m.png",
+   "link": [
+    {
+     "nguon": "iRace Online",
+     "url": "https://app.irace.vn/rise-again"
+    }
+   ],
+   "id": "2026-12-09_rise-again",
+   "lanDau": ""
+  },
+  {
+   "ten": "Spin & Run Together - Challenge Your Limits",
+   "ngay": "2026-12-09",
+   "den": "2027-01-07",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 199000,
+   "anh": "https://media.irace.com.vn/o/photos/race/2025/08/12/race-spin-run-together-challenge-your-limits-image@m.png",
+   "link": [
+    {
+     "nguon": "iRace Online",
+     "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
+    }
+   ],
+   "id": "2026-12-09_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -1496,6 +1496,30 @@
    "lanDau": ""
   },
   {
+   "ten": "Giải Chạy Đồng Hành Hướng Đến Kỷ Lục Guinness Cùng VĐV Nguyễn Văn Long",
+   "ngay": "2027-03-21",
+   "den": "2027-03-21",
+   "noi": "Bờ Kè Hội Phú, Pleiku, Gia Lai",
+   "vung": "tay-nguyen",
+   "loai": "road",
+   "km": [
+    2.0,
+    5.0,
+    21.1,
+    42.2
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/12/1-logonvl-dd13e3b9.png?ver=1.7.13",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/giai-chay-dong-hanh-huong-den-ky-luc-guinness"
+    }
+   ],
+   "id": "2027-03-21_giai-chay-dong-hanh-huong-den-ky-luc-guinness-cung",
+   "lanDau": "2026-12-09T09:33+07:00"
+  },
+  {
    "ten": "Giải VĐQG Marathon và Cự ly dài báo Tiền Phong",
    "ngay": "2027-03-21",
    "den": "2027-03-21",
@@ -1958,6 +1982,7 @@
   "https://pace8.vn/su-kien/cuc-phuong-jungle-paths-2026": "",
   "https://pace8.vn/su-kien/dalat-ultra-trail-2027": "",
   "https://pace8.vn/su-kien/danang-international-marathon-2027": "",
+  "https://pace8.vn/su-kien/giai-chay-dong-hanh-huong-den-ky-luc-guinness": "2026-12-09T09:33+07:00",
   "https://pace8.vn/su-kien/giai-viet-da-leo-nui-chua-chan": "",
   "https://pace8.vn/su-kien/ha-giang-ultra-trail-2027": "2026-12-08T23:37+07:00",
   "https://pace8.vn/su-kien/hcmc-marathon-2027": "",
