@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-09T09:33+07:00",
+ "capNhat": "2026-12-10T13:50+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 20,
-   "luc": "2026-12-09T09:32+07:00"
+   "luc": "2026-12-10T13:48+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-09T09:32+07:00"
+   "luc": "2026-12-10T13:48+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-09T09:32+07:00"
+   "luc": "2026-12-10T13:48+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 19,
-   "luc": "2026-12-09T09:33+07:00"
+   "luc": "2026-12-10T13:49+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 35,
-   "luc": "2026-12-09T09:33+07:00"
+   "luc": "2026-12-10T13:49+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-09T09:33+07:00"
+   "luc": "2026-12-10T13:49+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-09T09:33+07:00"
+   "luc": "2026-12-10T13:49+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 23,
-   "luc": "2026-12-09T09:33+07:00"
+   "luc": "2026-12-10T13:50+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-09T09:33+07:00"
+   "luc": "2026-12-10T13:50+07:00"
   }
  ],
  "giai": [
@@ -180,7 +180,7 @@
    "loai": "online",
    "km": [],
    "gia": 119000,
-   "anh": "https://i.vrace.com.vn/2026/11/03/Thumbnail_5x3_1400x840px-179367972734.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=NZkmtzNA-PDRvihnOBu6zw",
+   "anh": "https://i.vrace.com.vn/2026/12/10/Thumbnail_5x3_1400x840px2-179687229136.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=-V6y4nssMjuXaiKL9Kl61A",
    "link": [
     {
      "nguon": "vRace",
@@ -387,44 +387,6 @@
    "lanDau": ""
   },
   {
-   "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-09",
-   "den": "2027-01-07",
-   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": 180000,
-   "anh": "https://media.irace.com.vn/o/photos/race/2024/01/01/race-believe-it-achieve-it-image@m.jpeg",
-   "link": [
-    {
-     "nguon": "iRace Online",
-     "url": "https://app.irace.vn/believe-it-achieve-it"
-    }
-   ],
-   "id": "2026-12-09_believe-it-achieve-it",
-   "lanDau": ""
-  },
-  {
-   "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-09",
-   "den": "2027-01-07",
-   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://media.irace.com.vn/vr-combo/banner-combo-manhghepcuoinam@m.jpg",
-   "link": [
-    {
-     "nguon": "iRace Online",
-     "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
-    }
-   ],
-   "id": "2026-12-09_combo-manh-ghep-cuoi-nam",
-   "lanDau": "2026-12-04T21:45+07:00"
-  },
-  {
    "ten": "PRENN TRAIL SUMMIT 2026",
    "ngay": "2026-12-09",
    "den": "2026-12-13",
@@ -451,42 +413,42 @@
    "lanDau": ""
   },
   {
-   "ten": "Rise Again",
-   "ngay": "2026-12-09",
-   "den": "2027-01-07",
+   "ten": "Believe It - Achieve It",
+   "ngay": "2026-12-10",
+   "den": "2027-01-08",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
    "km": [],
-   "gia": 299000,
-   "anh": "https://media.irace.com.vn/rise-again/irace_rise_again_banner_final@m.png",
+   "gia": 180000,
+   "anh": "https://media.irace.com.vn/o/photos/race/2024/01/01/race-believe-it-achieve-it-image@m.jpeg",
    "link": [
     {
      "nguon": "iRace Online",
-     "url": "https://app.irace.vn/rise-again"
+     "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-09_rise-again",
+   "id": "2026-12-10_believe-it-achieve-it",
    "lanDau": ""
   },
   {
-   "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-09",
-   "den": "2027-01-07",
+   "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
+   "ngay": "2026-12-10",
+   "den": "2027-01-08",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
    "km": [],
-   "gia": 199000,
-   "anh": "https://media.irace.com.vn/o/photos/race/2025/08/12/race-spin-run-together-challenge-your-limits-image@m.png",
+   "gia": null,
+   "anh": "https://media.irace.com.vn/vr-combo/banner-combo-manhghepcuoinam@m.jpg",
    "link": [
     {
      "nguon": "iRace Online",
-     "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
+     "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-09_spin-run-together-challenge-your-limits",
-   "lanDau": ""
+   "id": "2026-12-10_combo-manh-ghep-cuoi-nam",
+   "lanDau": "2026-12-04T21:45+07:00"
   },
   {
    "ten": "Chạy 102 ngày liên tục mỗi ngày 100km. Hướng đến kỷ lục Guinness",
@@ -506,6 +468,44 @@
    ],
    "id": "2026-12-10_chay-102-ngay-lien-tuc-moi-ngay-100km-huong-den-ky",
    "lanDau": "2026-12-07T10:25+07:00"
+  },
+  {
+   "ten": "Rise Again",
+   "ngay": "2026-12-10",
+   "den": "2027-01-08",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 299000,
+   "anh": "https://media.irace.com.vn/rise-again/irace_rise_again_banner_final@m.png",
+   "link": [
+    {
+     "nguon": "iRace Online",
+     "url": "https://app.irace.vn/rise-again"
+    }
+   ],
+   "id": "2026-12-10_rise-again",
+   "lanDau": ""
+  },
+  {
+   "ten": "Spin & Run Together - Challenge Your Limits",
+   "ngay": "2026-12-10",
+   "den": "2027-01-08",
+   "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 199000,
+   "anh": "https://media.irace.com.vn/o/photos/race/2025/08/12/race-spin-run-together-challenge-your-limits-image@m.png",
+   "link": [
+    {
+     "nguon": "iRace Online",
+     "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
+    }
+   ],
+   "id": "2026-12-10_spin-run-together-challenge-your-limits",
+   "lanDau": ""
   },
   {
    "ten": "NHA TRANG NIGHT RUN SANEST, SANVINEST - BKH 2026",
@@ -548,7 +548,7 @@
     21.1
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/10/1-amatalg.png?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/10/1-amatalg.png?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -619,7 +619,7 @@
     14.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/49-logochuachan-a6ba779a.png?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/11/49-logochuachan-a6ba779a.png?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -705,7 +705,7 @@
     100.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2025/11/1-483511411_1192139362920305_6235499910351528178_n.jpg?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2025/11/1-483511411_1192139362920305_6235499910351528178_n.jpg?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -768,7 +768,7 @@
     30.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/1-caudatlogo-1cf31915.jpg?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/11/1-caudatlogo-1cf31915.jpg?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -849,7 +849,7 @@
     21.1
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/1-sadeclogo-ca593eac.jpg?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/11/1-sadeclogo-ca593eac.jpg?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -930,7 +930,7 @@
     10.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/12/1-lgbr-e765cd7c.png?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/12/1-lgbr-e765cd7c.png?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -1091,7 +1091,7 @@
     42.2
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/06/1-hcmclogo.jpg?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/06/1-hcmclogo.jpg?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -1363,7 +1363,7 @@
     100.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/12/1-hagianglg-c32bf3cb.png?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/12/1-hagianglg-c32bf3cb.png?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -1388,7 +1388,7 @@
     42.2
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/07/1-dim27logo.jpg?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/07/1-dim27logo.jpg?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -1420,7 +1420,7 @@
     160.0
    ],
    "gia": 760000,
-   "anh": "https://pace8.vn/uploads/2026/10/1-dalatlg.png?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/10/1-dalatlg.png?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -1509,7 +1509,7 @@
     42.2
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/12/1-logonvl-dd13e3b9.png?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/12/1-logonvl-dd13e3b9.png?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
@@ -1648,7 +1648,7 @@
     21.1
    ],
    "gia": 900000,
-   "anh": "https://pace8.vn/uploads/2026/05/1-rtl27logo.jpg?ver=1.7.13",
+   "anh": "https://pace8.vn/uploads/2026/05/1-rtl27logo.jpg?ver=1.7.15",
    "link": [
     {
      "nguon": "Pace8",
