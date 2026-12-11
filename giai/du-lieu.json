@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-10T13:50+07:00",
+ "capNhat": "2026-12-11T07:02+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 20,
-   "luc": "2026-12-10T13:48+07:00"
+   "luc": "2026-12-11T07:00+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-10T13:48+07:00"
+   "luc": "2026-12-11T07:00+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-10T13:48+07:00"
+   "luc": "2026-12-11T07:00+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 19,
-   "luc": "2026-12-10T13:49+07:00"
+   "luc": "2026-12-11T07:01+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
-   "so": 35,
-   "luc": "2026-12-10T13:49+07:00"
+   "so": 34,
+   "luc": "2026-12-11T07:01+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-10T13:49+07:00"
+   "luc": "2026-12-11T07:01+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-10T13:49+07:00"
+   "luc": "2026-12-11T07:01+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 23,
-   "luc": "2026-12-10T13:50+07:00"
+   "luc": "2026-12-11T07:02+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-10T13:50+07:00"
+   "luc": "2026-12-11T07:02+07:00"
   }
  ],
  "giai": [
@@ -414,8 +414,8 @@
   },
   {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-10",
-   "den": "2027-01-08",
+   "ngay": "2026-12-11",
+   "den": "2027-01-09",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -428,13 +428,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-10_believe-it-achieve-it",
+   "id": "2026-12-11_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-10",
-   "den": "2027-01-08",
+   "ngay": "2026-12-11",
+   "den": "2027-01-09",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -447,32 +447,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-10_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-11_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
-   "ten": "Chạy 102 ngày liên tục mỗi ngày 100km. Hướng đến kỷ lục Guinness",
-   "ngay": "2026-12-10",
-   "den": "2026-12-10",
-   "noi": "Gia Lai",
-   "vung": "tay-nguyen",
-   "loai": "road",
-   "km": [],
-   "gia": 0,
-   "anh": "https://tikpik.vn/static/images/phong_nha_banner.jpg",
-   "link": [
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/chay-102-ngay-lien-tuc-moi-ngay-100km-huong-den-ky-luc-guinness/"
-    }
-   ],
-   "id": "2026-12-10_chay-102-ngay-lien-tuc-moi-ngay-100km-huong-den-ky",
-   "lanDau": "2026-12-07T10:25+07:00"
-  },
-  {
    "ten": "Rise Again",
-   "ngay": "2026-12-10",
-   "den": "2027-01-08",
+   "ngay": "2026-12-11",
+   "den": "2027-01-09",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -485,13 +466,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-10_rise-again",
+   "id": "2026-12-11_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-10",
-   "den": "2027-01-08",
+   "ngay": "2026-12-11",
+   "den": "2027-01-09",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -504,7 +485,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-10_spin-run-together-challenge-your-limits",
+   "id": "2026-12-11_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -5140,7 +5121,6 @@
    "https://tikpik.vn/events/giai-chay-tet-run-mien-nam-2027/": [
     21.1
    ],
-   "https://tikpik.vn/events/chay-102-ngay-lien-tuc-moi-ngay-100km-huong-den-ky-luc-guinness/": [],
    "https://tikpik.vn/events/prenn-trail-summit-2026/": [
     3.0,
     250.0
