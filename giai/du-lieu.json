@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-12T14:41+07:00",
+ "capNhat": "2026-12-13T07:01+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
-   "so": 20,
-   "luc": "2026-12-12T14:39+07:00"
+   "so": 19,
+   "luc": "2026-12-13T06:59+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-12T14:40+07:00"
+   "luc": "2026-12-13T06:59+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-12T14:40+07:00"
+   "luc": "2026-12-13T07:00+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
-   "so": 19,
-   "luc": "2026-12-12T14:41+07:00"
+   "so": 18,
+   "luc": "2026-12-13T07:00+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 34,
-   "luc": "2026-12-12T14:41+07:00"
+   "luc": "2026-12-13T07:01+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-12T14:41+07:00"
+   "luc": "2026-12-13T07:01+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 2,
-   "luc": "2026-12-12T14:41+07:00"
+   "luc": "2026-12-13T07:01+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
-   "so": 23,
-   "luc": "2026-12-12T14:41+07:00"
+   "so": 22,
+   "luc": "2026-12-13T07:01+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-12T14:41+07:00"
+   "luc": "2026-12-13T07:01+07:00"
   }
  ],
  "giai": [
@@ -452,8 +452,8 @@
   },
   {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-12",
-   "den": "2027-01-10",
+   "ngay": "2026-12-13",
+   "den": "2027-01-11",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -466,13 +466,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-12_believe-it-achieve-it",
+   "id": "2026-12-13_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-12",
-   "den": "2027-01-10",
+   "ngay": "2026-12-13",
+   "den": "2027-01-11",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -485,40 +485,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-12_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-13_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
-   "ten": "NHA TRANG NIGHT RUN SANEST, SANVINEST - BKH 2026",
-   "ngay": "2026-12-12",
-   "den": "2026-12-12",
-   "noi": "Quảng trường 2/4, Phường Nha Trang, Tỉnh Khánh Hòa",
-   "vung": "trung",
-   "loai": "road",
-   "km": [
-    5.0,
-    10.0,
-    21.1
-   ],
-   "gia": 500000,
-   "anh": "https://irace.vn/wp-content/uploads/2026/10/iRace-1.png",
-   "link": [
-    {
-     "nguon": "ActiUp",
-     "url": "https://actiup.net/vi/event/nha-trang-night-run-sanest-sanvinest-bkh-2026"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/nha-trang-night-run-sanest-sanvinest-bkh/"
-    }
-   ],
-   "id": "2026-12-12_nha-trang-night-run-sanest-sanvinest-bkh",
-   "lanDau": ""
-  },
-  {
    "ten": "Rise Again",
-   "ngay": "2026-12-12",
-   "den": "2027-01-10",
+   "ngay": "2026-12-13",
+   "den": "2027-01-11",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -531,13 +504,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-12_rise-again",
+   "id": "2026-12-13_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-12",
-   "den": "2027-01-10",
+   "ngay": "2026-12-13",
+   "den": "2027-01-11",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -550,31 +523,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-12_spin-run-together-challenge-your-limits",
-   "lanDau": ""
-  },
-  {
-   "ten": "AMATA HAPPY RUN 2026",
-   "ngay": "2026-12-13",
-   "den": "2026-12-13",
-   "noi": "KCN AMATA, Phường Long Bình, Tỉnh Đồng Nai",
-   "vung": "nam",
-   "loai": "road",
-   "km": [
-    3.0,
-    5.0,
-    10.0,
-    21.1
-   ],
-   "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/10/1-amatalg.png?ver=1.7.15",
-   "link": [
-    {
-     "nguon": "Pace8",
-     "url": "https://pace8.vn/su-kien/amata-happy-run-2026"
-    }
-   ],
-   "id": "2026-12-13_amata-happy-run",
+   "id": "2026-12-13_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -922,7 +871,7 @@
     10.0,
     21.1
    ],
-   "gia": 489000,
+   "gia": 749000,
    "anh": "https://tikpik.vn/media/uploads/2026/11/27/1_AnhDaiDien_400x200_1_40f50ee1.webp",
    "link": [
     {
@@ -1291,7 +1240,7 @@
     35.0,
     50.0
    ],
-   "gia": 690000,
+   "gia": 760000,
    "anh": "https://tikpik.vn/media/uploads/2026/11/19/Banner_-_DHSpring__dfc3e957_975f964b.webp",
    "link": [
     {
@@ -1766,7 +1715,7 @@
     25.0,
     35.0
    ],
-   "gia": 690000,
+   "gia": 760000,
    "anh": "https://tikpik.vn/media/uploads/2026/11/19/874331708_122128690293188641_3350411143541135912_n_9baad63a.webp",
    "link": [
     {
@@ -1855,7 +1804,7 @@
     25.0,
     40.0
    ],
-   "gia": 650000,
+   "gia": 690000,
    "anh": "https://tikpik.vn/media/uploads/2026/11/19/854754667_122146448768882729_1323238335810169489_n_cf4730db.webp",
    "link": [
     {
@@ -1955,7 +1904,6 @@
   "https://actiup.net/vi/event/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027": "",
   "https://actiup.net/vi/event/mang-den-lala-trail-2027": "",
   "https://actiup.net/vi/event/mang-den-ultra-trail-2027": "",
-  "https://actiup.net/vi/event/nha-trang-night-run-sanest-sanvinest-bkh-2026": "",
   "https://actiup.net/vi/event/prenn-trail-summit-2026": "",
   "https://actiup.net/vi/event/run-to-live-2027": "",
   "https://actiup.net/vi/event/soho-jingle-run-2026": "",
@@ -1987,7 +1935,6 @@
   "https://irace.vn/su-kien/hcmc-marathon/": "",
   "https://irace.vn/su-kien/mang-den-lala-trail/": "",
   "https://irace.vn/su-kien/mang-den-ultra-trail/": "",
-  "https://irace.vn/su-kien/nha-trang-night-run-sanest-sanvinest-bkh/": "",
   "https://irace.vn/su-kien/son-tra-city-trail/": "",
   "https://irace.vn/su-kien/tien-phong-marathon/": "",
   "https://irace.vn/su-kien/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc/": "",
@@ -1995,7 +1942,6 @@
   "https://irace.vn/su-kien/vietnam-highlands-trail/": "",
   "https://irace.vn/su-kien/vietnam-trail-marathon/": "",
   "https://irace.vn/su-kien/vnexpress-marathon-hai-phong/": "",
-  "https://pace8.vn/su-kien/amata-happy-run-2026": "",
   "https://pace8.vn/su-kien/cau-dat-hybrid-run-2026": "",
   "https://pace8.vn/su-kien/chinh-phuc-dinh-cao-ba-ra-2027": "2026-12-06T20:21+07:00",
   "https://pace8.vn/su-kien/cuc-phuong-jungle-paths-2026": "",
