@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-15T05:26+07:00",
+ "capNhat": "2026-12-15T23:45+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 19,
-   "luc": "2026-12-15T05:23+07:00"
+   "luc": "2026-12-15T23:43+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-15T05:24+07:00"
+   "luc": "2026-12-15T23:44+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-15T05:24+07:00"
+   "luc": "2026-12-15T23:44+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 18,
-   "luc": "2026-12-15T05:25+07:00"
+   "luc": "2026-12-15T23:45+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 33,
-   "luc": "2026-12-15T05:25+07:00"
+   "luc": "2026-12-15T23:45+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-15T05:25+07:00"
+   "luc": "2026-12-15T23:45+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 2,
-   "luc": "2026-12-15T05:25+07:00"
+   "luc": "2026-12-15T23:45+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 21,
-   "luc": "2026-12-15T05:25+07:00"
+   "luc": "2026-12-15T23:45+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-15T05:26+07:00"
+   "luc": "2026-12-15T23:45+07:00"
   }
  ],
  "giai": [
@@ -75,6 +75,25 @@
    ],
    "id": "2026-01-01_championship-year-of-the-horse",
    "lanDau": "2026-12-12T14:41+07:00"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 2: CẦN THƠ",
+   "ngay": "2026-05-24",
+   "den": "2027-04-29",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/07/28/Thumbnail_5x3_1400x840px-178522342840.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=0oi1owERg6XcTro0KWqNjg",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-can-tho"
+    }
+   ],
+   "id": "2026-05-24_hanh-trinh-viet-nam-mua-3-chang-2-can-tho",
+   "lanDau": "2026-12-01T09:42+07:00"
   },
   {
    "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 3: TP HỒ CHÍ MINH",
@@ -404,25 +423,6 @@
    ],
    "id": "2026-12-01_gift-for-you-christmas",
    "lanDau": ""
-  },
-  {
-   "ten": "Bứt Phá Mỗi Ngày 2026",
-   "ngay": "2026-12-09",
-   "den": "2026-12-30",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/12/14/Thumbnail_5x3_1400x840px-179723314815.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=Q8lJEeLyOZwMVvAy0k_tKA",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/buc-pha-moi-ngay-2026-2"
-    }
-   ],
-   "id": "2026-12-09_but-pha-moi-ngay",
-   "lanDau": "2026-12-14T12:02+07:00"
   },
   {
    "ten": "Believe It - Achieve It",
@@ -1991,12 +1991,8 @@
  },
  "boNho": {
   "irace": {
-   "https://irace.vn/su-kien/combo-irace/": {
-    "m": "2026-12-04T07:26:46+00:00",
-    "g": null
-   },
    "https://irace.vn/su-kien/son-tra-city-trail/": {
-    "m": "2026-12-01T04:23:44+00:00",
+    "m": "2026-12-15T07:32:38+00:00",
     "g": {
      "ten": "Sơn Trà City Trail 2026",
      "ngay": "2026-12-27",
@@ -2019,6 +2015,34 @@
       }
      ]
     }
+   },
+   "https://irace.vn/su-kien/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc/": {
+    "m": "2026-12-15T07:31:31+00:00",
+    "g": {
+     "ten": "TRÀ CỔ Half Marathon - Sải Bước Nơi Địa Đầu Tổ Quốc",
+     "ngay": "2026-12-19",
+     "den": "2026-12-19",
+     "noi": "Sa Vĩ – Trà Cổ – Phường Móng Cái 1, Quảng Ninh",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2026/10/Tra-Co.png",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/combo-irace/": {
+    "m": "2026-12-04T07:26:46+00:00",
+    "g": null
    },
    "https://irace.vn/su-kien/can-tho-heritage-marathon/": {
     "m": "2026-12-01T04:16:41+00:00",
@@ -2267,30 +2291,6 @@
    "https://irace.vn/su-kien/deep-c-run-royale/": {
     "m": "2026-10-28T10:13:22+00:00",
     "g": null
-   },
-   "https://irace.vn/su-kien/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc/": {
-    "m": "2026-10-28T08:36:33+00:00",
-    "g": {
-     "ten": "TRÀ CỔ Half Marathon - Sải Bước Nơi Địa Đầu Tổ Quốc",
-     "ngay": "2026-12-19",
-     "den": "2026-12-19",
-     "noi": "Sa Vĩ – Trà Cổ – Phường Móng Cái 1, Quảng Ninh",
-     "vung": "bac",
-     "loai": "road",
-     "km": [
-      5.0,
-      10.0,
-      21.1
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2026/10/Tra-Co.png",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc/"
-      }
-     ]
-    }
    },
    "https://irace.vn/su-kien/angkor-trail-2027/": {
     "m": "2026-10-28T08:36:01+00:00",
