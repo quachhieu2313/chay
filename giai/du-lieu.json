@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-15T23:45+07:00",
+ "capNhat": "2026-12-16T15:02+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 19,
-   "luc": "2026-12-15T23:43+07:00"
+   "luc": "2026-12-16T15:00+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-15T23:44+07:00"
+   "luc": "2026-12-16T15:00+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-15T23:44+07:00"
+   "luc": "2026-12-16T15:01+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 18,
-   "luc": "2026-12-15T23:45+07:00"
+   "luc": "2026-12-16T15:01+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 33,
-   "luc": "2026-12-15T23:45+07:00"
+   "luc": "2026-12-16T15:01+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-15T23:45+07:00"
+   "luc": "2026-12-16T15:02+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
-   "so": 2,
-   "luc": "2026-12-15T23:45+07:00"
+   "so": 1,
+   "luc": "2026-12-16T15:02+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 21,
-   "luc": "2026-12-15T23:45+07:00"
+   "luc": "2026-12-16T15:02+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-15T23:45+07:00"
+   "luc": "2026-12-16T15:02+07:00"
   }
  ],
  "giai": [
@@ -402,32 +402,9 @@
    "lanDau": "2026-12-08T11:22+07:00"
   },
   {
-   "ten": "GIFT FOR YOU – CHRISTMAS 2026",
-   "ngay": "2026-12-01",
-   "den": "2026-12-31",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [
-    24.12,
-    48.0,
-    72.0
-   ],
-   "gia": null,
-   "anh": "https://cdn-vietrace365.vn/uploads/f_5ce61e1be601fa1e66398287/579ecf6b0dfbfffd6f9856e59.png?w&#x3D;500",
-   "link": [
-    {
-     "nguon": "VietRace365",
-     "url": "https://vietrace365.vn/races/gift-for-you-christmas-2026"
-    }
-   ],
-   "id": "2026-12-01_gift-for-you-christmas",
-   "lanDau": ""
-  },
-  {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-15",
-   "den": "2027-01-13",
+   "ngay": "2026-12-16",
+   "den": "2027-01-14",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -440,13 +417,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-15_believe-it-achieve-it",
+   "id": "2026-12-16_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-15",
-   "den": "2027-01-13",
+   "ngay": "2026-12-16",
+   "den": "2027-01-14",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -459,13 +436,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-15_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-16_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
    "ten": "Rise Again",
-   "ngay": "2026-12-15",
-   "den": "2027-01-13",
+   "ngay": "2026-12-16",
+   "den": "2027-01-14",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -478,13 +455,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-15_rise-again",
+   "id": "2026-12-16_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-15",
-   "den": "2027-01-13",
+   "ngay": "2026-12-16",
+   "den": "2027-01-14",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -497,7 +474,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-15_spin-run-together-challenge-your-limits",
+   "id": "2026-12-16_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -561,7 +538,7 @@
     14.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/49-logochuachan-a6ba779a.png?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/11/49-logochuachan-a6ba779a.png?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -647,7 +624,7 @@
     100.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2025/11/1-483511411_1192139362920305_6235499910351528178_n.jpg?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2025/11/1-483511411_1192139362920305_6235499910351528178_n.jpg?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -710,7 +687,7 @@
     30.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/1-caudatlogo-1cf31915.jpg?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/11/1-caudatlogo-1cf31915.jpg?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -791,7 +768,7 @@
     21.1
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/11/1-sadeclogo-ca593eac.jpg?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/11/1-sadeclogo-ca593eac.jpg?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -872,7 +849,7 @@
     10.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/12/1-lgbr-e765cd7c.png?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/12/1-lgbr-e765cd7c.png?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -1033,7 +1010,7 @@
     42.2
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/06/1-hcmclogo.jpg?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/06/1-hcmclogo.jpg?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -1305,7 +1282,7 @@
     100.0
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/12/1-hagianglg-c32bf3cb.png?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/12/1-hagianglg-c32bf3cb.png?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -1330,7 +1307,7 @@
     42.2
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/07/1-dim27logo.jpg?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/07/1-dim27logo.jpg?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -1362,7 +1339,7 @@
     160.0
    ],
    "gia": 760000,
-   "anh": "https://pace8.vn/uploads/2026/10/1-dalatlg.png?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/10/1-dalatlg.png?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -1451,7 +1428,7 @@
     42.2
    ],
    "gia": null,
-   "anh": "https://pace8.vn/uploads/2026/12/1-logonvl-dd13e3b9.png?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/12/1-logonvl-dd13e3b9.png?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -1590,7 +1567,7 @@
     21.1
    ],
    "gia": 900000,
-   "anh": "https://pace8.vn/uploads/2026/05/1-rtl27logo.jpg?ver=1.7.15",
+   "anh": "https://pace8.vn/uploads/2026/05/1-rtl27logo.jpg?ver=1.7.17",
    "link": [
     {
      "nguon": "Pace8",
@@ -1653,7 +1630,6 @@
    "vung": "trung",
    "loai": "road",
    "km": [
-    3.0,
     5.0,
     10.0,
     21.1
@@ -1970,7 +1946,6 @@
   "https://tikpik.vn/events/vietnam-festrival-2027/": "",
   "https://tikpik.vn/events/vung-tau-city-trail-2026/": "",
   "https://vietrace365.vn/races/championship-2026-year-of-the-horse": "2026-12-12T14:41+07:00",
-  "https://vietrace365.vn/races/gift-for-you-christmas-2026": "",
   "https://vrace.com.vn/race/buc-pha-moi-ngay-2026-2": "2026-12-14T12:02+07:00",
   "https://vrace.com.vn/race/buoc-chan-thinh-vuong-2026": "",
   "https://vrace.com.vn/race/giai-chay-truc-tuyen-herbalife-road-to-hai-phong-2026": "",
