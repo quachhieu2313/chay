@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-17T14:13+07:00",
+ "capNhat": "2026-12-17T22:03+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 19,
-   "luc": "2026-12-17T14:11+07:00"
+   "luc": "2026-12-17T22:01+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-17T14:11+07:00"
+   "luc": "2026-12-17T22:02+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-17T14:11+07:00"
+   "luc": "2026-12-17T22:02+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 18,
-   "luc": "2026-12-17T14:12+07:00"
+   "luc": "2026-12-17T22:03+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 33,
-   "luc": "2026-12-17T14:12+07:00"
+   "luc": "2026-12-17T22:03+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 5,
-   "luc": "2026-12-17T14:12+07:00"
+   "luc": "2026-12-17T22:03+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-17T14:13+07:00"
+   "luc": "2026-12-17T22:03+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 21,
-   "luc": "2026-12-17T14:13+07:00"
+   "luc": "2026-12-17T22:03+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-17T14:13+07:00"
+   "luc": "2026-12-17T22:03+07:00"
   }
  ],
  "giai": [
@@ -75,25 +75,6 @@
    ],
    "id": "2026-01-01_championship-year-of-the-horse",
    "lanDau": "2026-12-12T14:41+07:00"
-  },
-  {
-   "ten": "SẢI BƯỚC TỰ DO",
-   "ngay": "2026-07-05",
-   "den": "2026-12-31",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/07/27/FShop1-178512982465.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=bAS7M8de0tIHx5fuQ-Sauw",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/sai-buoc-tu-do"
-    }
-   ],
-   "id": "2026-07-05_sai-buoc-tu-do",
-   "lanDau": ""
   },
   {
    "ten": "HÀNH TRÌNH NON SÔNG - CHẶNG 1: DẤU CHÂN BÁCH VIỆT",
@@ -364,7 +345,7 @@
    "lanDau": "2026-12-08T11:22+07:00"
   },
   {
-   "ten": "Anta Vietnam: Keep Moving - 15 năm hành trình lan toả",
+   "ten": "ANTA Vietnam: Keep Moving - 15 năm hành trình lan toả",
    "ngay": "2026-12-16",
    "den": "2026-12-28",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
@@ -476,6 +457,25 @@
    ],
    "id": "2026-12-17_spin-run-together-challenge-your-limits",
    "lanDau": ""
+  },
+  {
+   "ten": "Sơn dương hành",
+   "ngay": "2026-12-17",
+   "den": "2028-04-29",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/12/17/Thumbnail_5x3_1400x840px-179748251579.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=cD3XUIRQpsKBupMuvK40Ww",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/son-duong-hanh"
+    }
+   ],
+   "id": "2026-12-17_son-duong-hanh",
+   "lanDau": "2026-12-17T22:03+07:00"
   },
   {
    "ten": "Giải Chạy SOHO Jingle Run 2026",
@@ -1962,9 +1962,9 @@
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-quy-nhon": "",
   "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-vung-tau": "",
   "https://vrace.com.vn/race/pacer-hai-phong-2026": "2026-12-08T11:22+07:00",
-  "https://vrace.com.vn/race/sai-buoc-tu-do": "",
   "https://vrace.com.vn/race/shopeefood-megafest-2026": "",
-  "https://vrace.com.vn/race/siberian-wellness-run": "2026-12-02T11:26+07:00"
+  "https://vrace.com.vn/race/siberian-wellness-run": "2026-12-02T11:26+07:00",
+  "https://vrace.com.vn/race/son-duong-hanh": "2026-12-17T22:03+07:00"
  },
  "boNho": {
   "irace": {
