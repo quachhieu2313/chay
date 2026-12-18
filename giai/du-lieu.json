@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-18T02:45+07:00",
+ "capNhat": "2026-12-18T12:10+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 19,
-   "luc": "2026-12-18T02:42+07:00"
+   "luc": "2026-12-18T12:08+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-18T02:43+07:00"
+   "luc": "2026-12-18T12:09+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-18T02:43+07:00"
+   "luc": "2026-12-18T12:09+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 18,
-   "luc": "2026-12-18T02:44+07:00"
+   "luc": "2026-12-18T12:10+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 33,
-   "luc": "2026-12-18T02:44+07:00"
+   "luc": "2026-12-18T12:10+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
-   "so": 5,
-   "luc": "2026-12-18T02:44+07:00"
+   "so": 6,
+   "luc": "2026-12-18T12:10+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-18T02:45+07:00"
+   "luc": "2026-12-18T12:10+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 21,
-   "luc": "2026-12-18T02:45+07:00"
+   "luc": "2026-12-18T12:10+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-18T02:45+07:00"
+   "luc": "2026-12-18T12:10+07:00"
   }
  ],
  "giai": [
@@ -345,25 +345,6 @@
    "lanDau": "2026-12-08T11:22+07:00"
   },
   {
-   "ten": "ANTA Vietnam: Keep Moving - 15 năm hành trình lan toả",
-   "ngay": "2026-12-16",
-   "den": "2026-12-28",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/12/17/Thumbnail_5x3_1400x840px-179747984063.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=VE7SOn61_Aw2q80i5Lgg8g",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/Anta-viet-nam-keep-moving-15-nam"
-    }
-   ],
-   "id": "2026-12-16_anta-vietnam-keep-moving-15-nam-hanh-trinh-lan-toa",
-   "lanDau": "2026-12-17T14:13+07:00"
-  },
-  {
    "ten": "Giải chạy bước chân sinh viên 2027",
    "ngay": "2026-12-16",
    "den": "2027-01-09",
@@ -400,6 +381,25 @@
    ],
    "id": "2026-12-17_son-duong-hanh",
    "lanDau": "2026-12-17T22:03+07:00"
+  },
+  {
+   "ten": "ANTA Vietnam: Keep Moving - 15 năm hành trình lan toả",
+   "ngay": "2026-12-18",
+   "den": "2026-12-28",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/12/17/Thumbnail_5x3_1400x840px-179747984063.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=VE7SOn61_Aw2q80i5Lgg8g",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/Anta-viet-nam-keep-moving-15-nam"
+    }
+   ],
+   "id": "2026-12-18_anta-vietnam-keep-moving-15-nam-hanh-trinh-lan-toa",
+   "lanDau": "2026-12-17T14:13+07:00"
   },
   {
    "ten": "Believe It - Achieve It",
@@ -584,6 +584,25 @@
    ],
    "id": "2026-12-20_can-tho-heritage-marathon",
    "lanDau": ""
+  },
+  {
+   "ten": "Giải chạy trực tuyến \"PACE YOUR WAY 2026: NHỊP BƯỚC SỨC TRẺ\"",
+   "ngay": "2026-12-20",
+   "den": "2027-01-03",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": 30000,
+   "anh": "https://media.irace.com.vn/enterprise/pace-your-way-2026-nhip-buoc-suc-tre/kv-giai-chay-online-2026-10@m.png",
+   "link": [
+    {
+     "nguon": "iRace Online",
+     "url": "https://app.irace.vn/pace-your-way-2026-nhip-buoc-suc-tre"
+    }
+   ],
+   "id": "2026-12-20_giai-chay-truc-tuyen-pace-your-way-nhip-buoc-suc-t",
+   "lanDau": "2026-12-18T12:10+07:00"
   },
   {
    "ten": "Vung Tau City Trail 2026",
@@ -1865,6 +1884,7 @@
   "https://app.irace.vn/5km-virtual-run-eximbank-hcmc-marathon-2027": "",
   "https://app.irace.vn/believe-it-achieve-it": "",
   "https://app.irace.vn/manh-ghep-cuoi-nam": "2026-12-04T21:45+07:00",
+  "https://app.irace.vn/pace-your-way-2026-nhip-buoc-suc-tre": "2026-12-18T12:10+07:00",
   "https://app.irace.vn/rise-again": "",
   "https://app.irace.vn/spin-run-together-challenge-your-limits": "",
   "https://enjoysport.vn/vi/event/dalat-ultra-trail-2027": "",
