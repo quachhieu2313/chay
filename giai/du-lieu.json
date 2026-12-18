@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-18T12:10+07:00",
+ "capNhat": "2026-12-18T19:34+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 19,
-   "luc": "2026-12-18T12:08+07:00"
+   "luc": "2026-12-18T19:32+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-18T12:09+07:00"
+   "luc": "2026-12-18T19:33+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 2,
-   "luc": "2026-12-18T12:09+07:00"
+   "luc": "2026-12-18T19:33+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 18,
-   "luc": "2026-12-18T12:10+07:00"
+   "luc": "2026-12-18T19:33+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 33,
-   "luc": "2026-12-18T12:10+07:00"
+   "luc": "2026-12-18T19:33+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-18T12:10+07:00"
+   "luc": "2026-12-18T19:33+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-18T12:10+07:00"
+   "luc": "2026-12-18T19:34+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 21,
-   "luc": "2026-12-18T12:10+07:00"
+   "luc": "2026-12-18T19:34+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-18T12:10+07:00"
+   "luc": "2026-12-18T19:34+07:00"
   }
  ],
  "giai": [
@@ -588,7 +588,7 @@
   {
    "ten": "Giải chạy trực tuyến \"PACE YOUR WAY 2026: NHỊP BƯỚC SỨC TRẺ\"",
    "ngay": "2026-12-20",
-   "den": "2027-01-03",
+   "den": "2027-01-02",
    "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
