@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-20T01:22+07:00",
+ "capNhat": "2026-12-20T05:05+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 18,
-   "luc": "2026-12-20T01:20+07:00"
+   "luc": "2026-12-20T05:03+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 6,
-   "luc": "2026-12-20T01:21+07:00"
+   "luc": "2026-12-20T05:03+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
-   "so": 2,
-   "luc": "2026-12-20T01:21+07:00"
+   "so": 1,
+   "luc": "2026-12-20T05:04+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 17,
-   "luc": "2026-12-20T01:21+07:00"
+   "luc": "2026-12-20T05:04+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 31,
-   "luc": "2026-12-20T01:21+07:00"
+   "luc": "2026-12-20T05:04+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-20T01:21+07:00"
+   "luc": "2026-12-20T05:04+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-20T01:22+07:00"
+   "luc": "2026-12-20T05:04+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 21,
-   "luc": "2026-12-20T01:22+07:00"
+   "luc": "2026-12-20T05:05+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-20T01:22+07:00"
+   "luc": "2026-12-20T05:05+07:00"
   }
  ],
  "giai": [
@@ -486,10 +486,6 @@
     {
      "nguon": "ActiUp",
      "url": "https://actiup.net/vi/event/giai-marathon-quoc-te-di-san-can-tho-quan-quan-21"
-    },
-    {
-     "nguon": "5BIB",
-     "url": "https://5bib.com/giai-chay/228"
     }
    ],
    "id": "2026-12-20_can-tho-heritage-marathon",
@@ -1822,7 +1818,6 @@
  ],
  "daThay": {
   "https://5bib.com/giai-chay/201": "",
-  "https://5bib.com/giai-chay/228": "",
   "https://actiup.net/vi/event/2027-ironkids-viet-nam-in-da-nang": "",
   "https://actiup.net/vi/event/2027-ironkids-viet-nam-in-ha-long-bay": "",
   "https://actiup.net/vi/event/2027-sunrise-sprint-viet-nam-in-da-nang": "",
