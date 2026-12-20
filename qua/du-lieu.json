@@ -1,36 +1,36 @@
 {
- "capNhat": "2026-12-19T08:35+07:00",
+ "capNhat": "2026-12-20T08:23+07:00",
  "nguon": [
   {
    "ten": "Báo chí (Google News)",
    "url": "https://news.google.com/",
-   "so": 68,
-   "luc": "2026-12-19T08:32+07:00"
+   "so": 47,
+   "luc": "2026-12-19T08:32+07:00",
+   "loi": "https://news.google.com/rss/search?q=%28%22B%C3%A1ch+h%C3%B3a+Xanh%22+OR+%22WinMart%22+OR+%22Co.opmart%22+OR+%22Co.opXtr: HTTP Error 503: Service Unavailable"
   },
   {
    "ten": "Co.opmart",
    "url": "https://co-opmart.com.vn/tin-khuyen-mai",
    "so": 3,
-   "luc": "2026-12-19T08:33+07:00"
+   "luc": "2026-12-20T08:21+07:00"
   },
   {
    "ten": "Circle K",
    "url": "https://www.circlek.com.vn/vi/specials-offers/",
    "so": 1,
-   "luc": "2026-12-19T08:33+07:00"
+   "luc": "2026-12-20T08:21+07:00"
   },
   {
    "ten": "GS25",
    "url": "https://gs25.com.vn/vi/tin-tuc",
    "so": 4,
-   "luc": "2026-12-19T08:33+07:00"
+   "luc": "2026-12-20T08:21+07:00"
   },
   {
    "ten": "Ministop",
    "url": "https://ministop.vn/vi/campaign",
    "so": 0,
-   "luc": "2026-12-17T09:45+07:00",
-   "loi": "https://ministop.vn/vi: HTTP Error 503: Service Unavailable"
+   "luc": "2026-12-20T08:21+07:00"
   },
   {
    "ten": "7-Eleven",
@@ -43,7 +43,7 @@
    "ten": "Kingfoodmart",
    "url": "https://kingfoodmart.com/",
    "so": 2,
-   "luc": "2026-12-19T08:34+07:00"
+   "luc": "2026-12-20T08:22+07:00"
   },
   {
    "ten": "Bách hóa Xanh (sản phẩm)",
@@ -62,8 +62,8 @@
   {
    "ten": "Kingfoodmart (sản phẩm)",
    "url": "https://kingfoodmart.com/kingfoodmart/campaigns/khuyen-mai-gia-tot",
-   "so": 8,
-   "luc": "2026-12-19T08:35+07:00"
+   "so": 7,
+   "luc": "2026-12-20T08:23+07:00"
   }
  ],
  "nhom": {
@@ -352,7 +352,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-01",
    "den": "2026-12-24",
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "giam-gia"
    ],
@@ -377,7 +377,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-04",
    "den": "2026-12-29",
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "giam-gia"
    ],
@@ -401,7 +401,7 @@
    "nhom": "sieu-thi",
    "tu": "2026-12-01",
    "den": "2026-12-31",
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "tang"
    ],
@@ -426,7 +426,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-26",
    "den": "2026-12-31",
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "tang"
    ],
@@ -451,7 +451,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-26",
    "den": "2026-12-31",
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "tang"
    ],
@@ -476,7 +476,7 @@
    "nhom": "tien-loi",
    "tu": "2026-12-15",
    "den": "2026-12-31",
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "tang"
    ],
@@ -501,7 +501,7 @@
    "nhom": "sieu-thi",
    "tu": "2026-12-31",
    "den": "2027-02-05",
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "tang"
    ],
@@ -526,7 +526,7 @@
    "nhom": "sieu-thi",
    "tu": "2026-11-01",
    "den": "2027-02-05",
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "mien-phi",
     "duoi-10k"
@@ -543,34 +543,6 @@
    "tom": "Mua sắm muôn nơi – Trải nghiệm muôn sắc - Ưu đãi đến 62% Hòa nhịp không khí mua sắm sôi động của TP.HCM trong chương trình khuyến mại tập trung Shopping Season 2026 in Vibrant HCMC, Saigon Co.op và Co.opmart mang đến hàn",
    "_nguon": "Co.opmart",
    "id": "8b25cde5fba3"
-  },
-  {
-   "ten": "Flash Sale Shopee 29/11: Lịch Khung Giờ Và Mẹo Săn Deal",
-   "cua": [
-    "Shopee"
-   ],
-   "nhom": "online",
-   "tu": null,
-   "den": null,
-   "ngayTin": "2026-11-28",
-   "nhan": [
-    "duoi-10k"
-   ],
-   "gia": 1000,
-   "hangTuan": "",
-   "chinhThuc": false,
-   "link": [
-    {
-     "nguon": "CellphoneS",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkFnTEpBZllrbEhKeU1ySGJQSFdOdHBTVHFSMWVmWXpDSmtMSnlJdnJwYUt5d01IMHJZeDhaa3hpS0xMdHhFWTRRTFcteDBuWmwyRXkwSTRaeThfeWRGNVZaNDVFaXFUWllzc2MteGhuOWpNXzRhLUtGU193T0hBV2ZrNUY2QllpODRKRlNZdXo?oc=5"
-    },
-    {
-     "nguon": "CellphoneS",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzczeklTNVlxNnBpck1TSkRfT0hWaThpZjB0dzlSQ3dSY3dQNl9YaTJoQ0ZZVUxJSTRUREVVd2pmclR6WVNnVjJ5Vkg4b3VpcE1KbnkxRFRlUHlHUDRsTmhsTjZqeVpqQzJHWDY5ZzhmVlBjdjlCeWZEelZ4ektCanRtR2NlQTZKT3puUldLVEZIN0xo?oc=5"
-    }
-   ],
-   "_nguon": "Báo chí (Google News)",
-   "id": "c41f4370032d"
   },
   {
    "ten": "SATRA tung ưu đãi cuối năm, giới thiệu giỏ quà Tết từ 300.000 đồng",
@@ -1731,7 +1703,7 @@
    "nhom": "sieu-thi",
    "tu": null,
    "den": null,
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "giam-gia"
    ],
@@ -1755,7 +1727,7 @@
    "nhom": "sieu-thi",
    "tu": null,
    "den": null,
-   "ngayTin": "2026-12-19",
+   "ngayTin": "2026-12-20",
    "nhan": [
     "giam-gia"
    ],
@@ -1801,19 +1773,6 @@
   },
   {
    "id": "kf_lon",
-   "ten": "Thùng 24 lon nước ngọt Sleek Mirinda hương xá xị 320ml",
-   "cua": "Kingfoodmart",
-   "donVi": "",
-   "gia": 219000,
-   "giaGoc": 234000,
-   "giam": "-6%",
-   "ghi": "Mua 1 thùng, tặng 1 bộ chén",
-   "tang": true,
-   "url": "https://kingfoodmart.com/bia-nuoc-ngot/thung-nuoc-ngot-xa-xi-sleek-mirinda-320ml-24-lon",
-   "anh": "https://img.onelife.vn/mL6bZaRdiZj5fxwtYOd0ZOiZCnkdsfn9ih4l-R7WPv8/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi92LTZ6RzgzNFRIU2ZhWUpHakRRY3JXeVlGcjNjSlJMa3MzcWFZazBhem1JL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5Tmk4eEx6RTJMemN3T0RBMk5DMDRPVE0wTlRnNE1UTXlNelEyWHpJdWQyVmljQS53ZWJw.webp"
-  },
-  {
-   "id": "kf_lon",
    "ten": "Thùng 24 lon nước ngọt Pepsi 320ml",
    "cua": "Kingfoodmart",
    "donVi": "",
@@ -1824,6 +1783,19 @@
    "tang": true,
    "url": "https://kingfoodmart.com/bia-nuoc-ngot/thung-nuoc-ngot-pepsi-320ml-24-lon",
    "anh": "https://img.onelife.vn/hvMULqw4KgRwyyj0x7qDha9KcWZq47jMDVRX_ehH5RA/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9WdUUzTU9hSnB5SXlUY1dVczYycExDdDRWeXp6Xy1FNDdmcVRxMmx0aGhjL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5Tmk4eEx6SXdMemN3T0RNNU5TMDRPVE0wTlRnNE1ERXlOREkyWHpJdWQyVmljQS53ZWJw.webp"
+  },
+  {
+   "id": "kf_lon",
+   "ten": "Thùng 24 lon bia Budweiser 5% Sleek 330ml",
+   "cua": "Kingfoodmart",
+   "donVi": "",
+   "gia": 449000,
+   "giaGoc": null,
+   "giam": "",
+   "ghi": "Mua 1 thùng, tặng 2 lon corona 330ML",
+   "tang": true,
+   "url": "https://kingfoodmart.com/bia-nuoc-ngot/thung-bia-5-sleek-budweiser-330ml-24-lon",
+   "anh": "https://img.onelife.vn/miNLksxsPOFK2DyLvn0Xtzmu_DEdwxqDYOGSAGIB6WM/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi8wc2JpN184QjFadExUMW1MNmJ0T0tTUU10MHQ5blhTV3J1ZE5UbmprQlBzL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5Tmk4eE1pODNMemMyTVRNM01TMDRPVE0yTURrME1qa3hNREV5WHpJdWQyVmljQS53ZWJw.webp"
   },
   {
    "id": "kf_goi",
@@ -1839,19 +1811,6 @@
    "anh": "https://img.onelife.vn/dLyd6ajo6erAxXaTrLikCRlVRo3YnAj1AEYssuvYqEE/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9mNUhST196UFQtXzRlYkNUQlhyRDgwR0FsRXJKclNRRUlfSG03bFMtVkVBL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TXk4eE1TOHlOeTh4T0RRNU1DMHpOemcwTkRrdWFuQm4ud2VicA.webp"
   },
   {
-   "id": "kf_goi",
-   "ten": "Xốt nêm sẵn tiện lợi thịt kho Chinsu gói 70g",
-   "cua": "Kingfoodmart",
-   "donVi": "",
-   "gia": 8700,
-   "giaGoc": null,
-   "giam": "",
-   "ghi": "Mua 2 tặng 1 cùng loại, kiểm tra quà trong giỏ trước khi thanh toán!",
-   "tang": true,
-   "url": "https://kingfoodmart.com/mon-viet/xot-nem-san-tien-loi-thit-kho-chinsu-goi-70g-1-goi",
-   "anh": "https://img.onelife.vn/CVq7vk_8Wyuo9xE7VrMkrRlnitu1HyAtEODSOe1ye5o/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9TQUFjUXNFVTA0cENjQnlObEhmcXZ1VGxjNy1VYkI1a3pGUzJiczhNbHkwL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TXk4eE1pOHlOeTh4T1RNNU1DMHpOemM1T0RVdWFuQm4ud2VicA.webp"
-  },
-  {
    "id": "kf_63598",
    "ten": "Kiwi Zespri xanh chín hộp 4 quả",
    "cua": "Kingfoodmart",
@@ -1865,17 +1824,17 @@
    "anh": "https://img.onelife.vn/hoNFkz1HyuaZrGkQWSnRKHMcr-otjs_zA72rtiMQJ8M/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9kUDZsUkQyOFRQMXhfYUZFOTNMOFNqMzUyU0Nya3g4ejdfWEtGTnJRRE1FL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TlM4M0x6STVMell5T1RNMU9TMHhNVEF6TkM1M1pXSncud2VicA.webp"
   },
   {
-   "id": "kf_2",
-   "ten": "Pizza hải sản Hetori 150g",
+   "id": "kf_goi",
+   "ten": "Chả giò da xốp hải sản O'food gói 300g",
    "cua": "Kingfoodmart",
    "donVi": "",
-   "gia": 49500,
+   "gia": 47000,
    "giaGoc": null,
    "giam": "",
-   "ghi": "Mua 2 cùng loại, tặng 1 cùng loại",
+   "ghi": "Mua 1 tặng 1 cùng loại",
    "tang": true,
-   "url": "https://kingfoodmart.com/pizza-dong-lanh/pizza-hai-san-bapa-hop-150g-2",
-   "anh": "https://img.onelife.vn/bZlnj27FR5ojmG_wc5EIPXhVi0oXEEOAsXljb1KKcAM/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi93d0gycE5kNDBkYlNYWFVCSGNBYkFLcjdHVTJmQVdvS3ZhcVl2RkpRUnUwL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5TkM4Mkx6STNMelEyT0RJNU1pMHhNREV6TlRVdWFuQm4ud2VicA.webp"
+   "url": "https://kingfoodmart.com/cha-gio-hai-san/cha-gio-da-xop-hai-san-o-food-goi-300g-1-goi",
+   "anh": "https://img.onelife.vn/PXjmtcQApGRHjjqZwsjTzKS3N-IW_hdVke4UEyhHcCE/rs:fit:400:400:1/aHR0cHM6Ly9pbWcub25lbGlmZS52bi9KdGV5M3B6Z0lrd0VuUW52TUczY2pkX2U4SUx2cDI4WXVHTFFIa3M3QlJvL3JzOmZpdDo0MDA6NDAwOjEvYUhSMGNITTZMeTl6ZEc5eVlXZGxMbWR2YjJkc1pXRndhWE11WTI5dEwzTmpYM0JqYlY5d2NtOWtkV04wTDNCeWIyUXZNakF5Tmk4eE1TOHlOaTgzTlRJeE9EY3RPRGt6TlRFd01UWXdPRFEyTVM1M1pXSncud2VicA.webp"
   }
  ]
 }
