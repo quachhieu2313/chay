@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-21T09:01+07:00",
+ "capNhat": "2026-12-21T15:49+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 18,
-   "luc": "2026-12-21T08:59+07:00"
+   "luc": "2026-12-21T15:47+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
-   "so": 6,
-   "luc": "2026-12-21T08:59+07:00"
+   "so": 8,
+   "luc": "2026-12-21T15:47+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-21T08:59+07:00"
+   "luc": "2026-12-21T15:47+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 16,
-   "luc": "2026-12-21T09:00+07:00"
+   "luc": "2026-12-21T15:48+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 29,
-   "luc": "2026-12-21T09:00+07:00"
+   "luc": "2026-12-21T15:48+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-21T09:00+07:00"
+   "luc": "2026-12-21T15:48+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-21T09:00+07:00"
+   "luc": "2026-12-21T15:48+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 19,
-   "luc": "2026-12-21T09:00+07:00"
+   "luc": "2026-12-21T15:49+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-21T09:01+07:00"
+   "luc": "2026-12-21T15:49+07:00"
   }
  ],
  "giai": [
@@ -870,6 +870,10 @@
      "url": "https://tikpik.vn/events/giai-mang-den-ultra-trail-2027/"
     },
     {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/mang-den-ultra-trail-2027"
+    },
+    {
      "nguon": "iRace",
      "url": "https://irace.vn/su-kien/mang-den-ultra-trail/"
     },
@@ -957,11 +961,15 @@
     42.2
    ],
    "gia": 350000,
-   "anh": "https://irace.vn/wp-content/uploads/2026/09/3000x1250-scaled.png",
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/BYam8GFR.png",
    "link": [
     {
      "nguon": "ActiUp",
      "url": "https://actiup.net/vi/event/dat-thep-city-trail-2027"
+    },
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/dat-thep-city-trail-2027"
     },
     {
      "nguon": "iRace",
@@ -1770,8 +1778,10 @@
   "https://app.irace.vn/spin-run-together-challenge-your-limits": "",
   "https://enjoysport.vn/vi/event/brah-yang-trail-summit-2027": "2026-12-19T08:15+07:00",
   "https://enjoysport.vn/vi/event/dalat-ultra-trail-2027": "",
+  "https://enjoysport.vn/vi/event/dat-thep-city-trail-2027": "",
   "https://enjoysport.vn/vi/event/kalaw-ultra-trail-run-2027": "",
   "https://enjoysport.vn/vi/event/mang-den-lala-trail-2027": "",
+  "https://enjoysport.vn/vi/event/mang-den-ultra-trail-2027": "",
   "https://enjoysport.vn/vi/event/unique-vietnam-sea-sportival-2027": "",
   "https://enjoysport.vn/vi/event/unique111-vietnam-sea-sportival-2027": "",
   "https://irace.vn/su-kien/angkor-trail-2027/": "",
