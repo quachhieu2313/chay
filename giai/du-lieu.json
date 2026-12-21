@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-21T05:20+07:00",
+ "capNhat": "2026-12-21T09:01+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 18,
-   "luc": "2026-12-21T05:18+07:00"
+   "luc": "2026-12-21T08:59+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
-   "so": 5,
-   "luc": "2026-12-21T05:19+07:00"
+   "so": 6,
+   "luc": "2026-12-21T08:59+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-21T05:19+07:00"
+   "luc": "2026-12-21T08:59+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 16,
-   "luc": "2026-12-21T05:19+07:00"
+   "luc": "2026-12-21T09:00+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 29,
-   "luc": "2026-12-21T05:19+07:00"
+   "luc": "2026-12-21T09:00+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-21T05:19+07:00"
+   "luc": "2026-12-21T09:00+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-21T05:20+07:00"
+   "luc": "2026-12-21T09:00+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 19,
-   "luc": "2026-12-21T05:20+07:00"
+   "luc": "2026-12-21T09:00+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-21T05:20+07:00"
+   "luc": "2026-12-21T09:01+07:00"
   }
  ],
  "giai": [
@@ -1559,6 +1559,25 @@
    ],
    "id": "2027-04-17_the-explorer-trail",
    "lanDau": ""
+  },
+  {
+   "ten": "BRĂH YÀNG TRAIL SUMMIT 2027",
+   "ngay": "2027-04-23",
+   "den": "2027-04-25",
+   "noi": "Di Linh, Lâm Đồng",
+   "vung": "tay-nguyen",
+   "loai": "trail",
+   "km": [],
+   "gia": null,
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/FaSvopd2.jpg",
+   "link": [
+    {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/brah-yang-trail-summit-2027"
+    }
+   ],
+   "id": "2027-04-23_brah-yang-trail-summit",
+   "lanDau": "2026-12-19T08:15+07:00"
   },
   {
    "ten": "2027 IRONKIDS Viet Nam in Da Nang",
