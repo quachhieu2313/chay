@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-23T04:56+07:00",
+ "capNhat": "2026-12-23T16:53+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 18,
-   "luc": "2026-12-23T04:54+07:00"
+   "luc": "2026-12-23T16:51+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 8,
-   "luc": "2026-12-23T04:55+07:00"
+   "luc": "2026-12-23T16:51+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-23T04:55+07:00"
+   "luc": "2026-12-23T16:51+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
-   "so": 16,
-   "luc": "2026-12-23T04:55+07:00"
+   "so": 18,
+   "luc": "2026-12-23T16:52+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 29,
-   "luc": "2026-12-23T04:55+07:00"
+   "luc": "2026-12-23T16:52+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-23T04:55+07:00"
+   "luc": "2026-12-23T16:52+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-23T04:56+07:00"
+   "luc": "2026-12-23T16:52+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 19,
-   "luc": "2026-12-23T04:56+07:00"
+   "luc": "2026-12-23T16:53+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-23T04:56+07:00"
+   "luc": "2026-12-23T16:53+07:00"
   }
  ],
  "giai": [
@@ -1547,6 +1547,29 @@
    "lanDau": ""
   },
   {
+   "ten": "Tay Ho Half Marathon 2027",
+   "ngay": "2027-04-11",
+   "den": "2027-04-11",
+   "noi": "Không gian văn hóa sáng tạo Tây Hồ (phố đi bộ Trịnh Công Sơn trước đây), Hà Nội",
+   "vung": "bac",
+   "loai": "road",
+   "km": [
+    5.0,
+    11.0,
+    21.1
+   ],
+   "gia": null,
+   "anh": "https://irace.vn/wp-content/uploads/2021/02/tay-ho-half-marathon-2027.jpg",
+   "link": [
+    {
+     "nguon": "iRace",
+     "url": "https://irace.vn/su-kien/tay-ho-half-marathon/"
+    }
+   ],
+   "id": "2027-04-11_tay-ho-half-marathon",
+   "lanDau": "2026-12-23T16:53+07:00"
+  },
+  {
    "ten": "The Explorer Trail 2027",
    "ngay": "2027-04-17",
    "den": "2027-04-17",
@@ -1578,7 +1601,7 @@
    "loai": "trail",
    "km": [],
    "gia": null,
-   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/j9r7poGt.jpg",
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/ZTc48I7P.jpg",
    "link": [
     {
      "nguon": "EnjoySport",
@@ -1649,6 +1672,10 @@
     {
      "nguon": "ActiUp",
      "url": "https://actiup.net/vi/event/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027"
+    },
+    {
+     "nguon": "iRace",
+     "url": "https://irace.vn/su-kien/hai-phong-legacy-marathon/"
     }
    ],
    "id": "2027-05-16_giai-chay-hai-phong-legacy-marathon-dau-chan-thanh",
@@ -1792,10 +1819,12 @@
   "https://irace.vn/su-kien/dalat-ultra-trail/": "",
   "https://irace.vn/su-kien/dat-thep-city-trail/": "",
   "https://irace.vn/su-kien/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong/": "",
+  "https://irace.vn/su-kien/hai-phong-legacy-marathon/": "",
   "https://irace.vn/su-kien/hcmc-marathon/": "",
   "https://irace.vn/su-kien/mang-den-lala-trail/": "",
   "https://irace.vn/su-kien/mang-den-ultra-trail/": "",
   "https://irace.vn/su-kien/son-tra-city-trail/": "",
+  "https://irace.vn/su-kien/tay-ho-half-marathon/": "2026-12-23T16:53+07:00",
   "https://irace.vn/su-kien/tien-phong-marathon/": "",
   "https://irace.vn/su-kien/vietnam-festrival/": "",
   "https://irace.vn/su-kien/vietnam-highlands-trail/": "",
@@ -1874,6 +1903,55 @@
  },
  "boNho": {
   "irace": {
+   "https://irace.vn/su-kien/tay-ho-half-marathon/": {
+    "m": "2026-12-23T08:27:35+00:00",
+    "g": {
+     "ten": "Tay Ho Half Marathon 2027",
+     "ngay": "2027-04-11",
+     "den": "2027-04-11",
+     "noi": "Không gian văn hóa sáng tạo Tây Hồ (phố đi bộ Trịnh Công Sơn trước đây), Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      11.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/02/tay-ho-half-marathon-2027.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tay-ho-half-marathon/"
+      }
+     ]
+    }
+   },
+   "https://irace.vn/su-kien/hai-phong-legacy-marathon/": {
+    "m": "2026-12-23T06:36:51+00:00",
+    "g": {
+     "ten": "Hai Phong Legacy Marathon 2027",
+     "ngay": "2027-05-16",
+     "den": "2027-05-16",
+     "noi": "Thủy Nguyên, Hải Phòng",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      10.0,
+      21.1,
+      42.2
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2025/12/hai-phong-legacy-marathon-2027.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/hai-phong-legacy-marathon/"
+      }
+     ]
+    }
+   },
    "https://irace.vn/su-kien/son-tra-city-trail/": {
     "m": "2026-12-15T07:32:38+00:00",
     "g": {
@@ -4575,30 +4653,6 @@
       {
        "nguon": "iRace",
        "url": "https://irace.vn/su-kien/vnexpress-marathon-hue/"
-      }
-     ]
-    }
-   },
-   "https://irace.vn/su-kien/tay-ho-half-marathon/": {
-    "m": "2026-04-06T06:37:19+00:00",
-    "g": {
-     "ten": "TAY HO HALF MARATHON 2026 - POWERED BY BIM GROUP",
-     "ngay": "2026-04-12",
-     "den": "2026-04-12",
-     "noi": "Hà Nội",
-     "vung": "bac",
-     "loai": "road",
-     "km": [
-      5.0,
-      15.0,
-      21.1
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2021/02/tay-ho-marathon-1.png",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/tay-ho-half-marathon/"
       }
      ]
     }
