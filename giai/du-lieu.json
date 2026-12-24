@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-24T18:28+07:00",
+ "capNhat": "2026-12-25T01:42+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
-   "so": 18,
-   "luc": "2026-12-24T18:23+07:00"
+   "so": 17,
+   "luc": "2026-12-25T01:40+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 8,
-   "luc": "2026-12-24T18:24+07:00"
+   "luc": "2026-12-25T01:41+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-24T18:24+07:00"
+   "luc": "2026-12-25T01:41+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 45,
-   "luc": "2026-12-24T18:27+07:00"
+   "luc": "2026-12-25T01:41+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 29,
-   "luc": "2026-12-24T18:27+07:00"
+   "luc": "2026-12-25T01:42+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-24T18:27+07:00"
+   "luc": "2026-12-25T01:42+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-24T18:27+07:00"
+   "luc": "2026-12-25T01:42+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 19,
-   "luc": "2026-12-24T18:27+07:00"
+   "luc": "2026-12-25T01:42+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-24T18:28+07:00"
+   "luc": "2026-12-25T01:42+07:00"
   }
  ],
  "giai": [
@@ -422,8 +422,8 @@
   },
   {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-24",
-   "den": "2027-01-22",
+   "ngay": "2026-12-25",
+   "den": "2027-01-23",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -436,13 +436,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-24_believe-it-achieve-it",
+   "id": "2026-12-25_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-24",
-   "den": "2027-01-22",
+   "ngay": "2026-12-25",
+   "den": "2027-01-23",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -455,13 +455,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-24_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-25_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
    "ten": "Rise Again",
-   "ngay": "2026-12-24",
-   "den": "2027-01-22",
+   "ngay": "2026-12-25",
+   "den": "2027-01-23",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -474,13 +474,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-24_rise-again",
+   "id": "2026-12-25_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-24",
-   "den": "2027-01-22",
+   "ngay": "2026-12-25",
+   "den": "2027-01-23",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -493,41 +493,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-24_spin-run-together-challenge-your-limits",
-   "lanDau": ""
-  },
-  {
-   "ten": "Cuc Phuong Jungle Paths 2026",
-   "ngay": "2026-12-25",
-   "den": "2026-12-27",
-   "noi": "VƯỜN QUỐC GIA CÚC PHƯƠNG",
-   "vung": "bac",
-   "loai": "trail",
-   "km": [
-    10.0,
-    25.0,
-    30.0,
-    42.2,
-    75.0,
-    100.0
-   ],
-   "gia": null,
-   "anh": "https://pace8.vn/uploads/2025/11/1-483511411_1192139362920305_6235499910351528178_n.jpg?ver=1.7.17",
-   "link": [
-    {
-     "nguon": "Pace8",
-     "url": "https://pace8.vn/su-kien/cuc-phuong-jungle-paths-2026"
-    },
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/giai-chay-cuc-phuong-jungle-paths-2026/"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/cuc-phuong-jungle-paths/"
-    }
-   ],
-   "id": "2026-12-25_cuc-phuong-jungle-paths",
+   "id": "2026-12-25_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -560,6 +526,36 @@
     }
    ],
    "id": "2026-12-26_giai-chay-son-tra-city-trail",
+   "lanDau": ""
+  },
+  {
+   "ten": "Giải chạy Cuc Phuong Jungle Paths 2026",
+   "ngay": "2026-12-26",
+   "den": "2026-12-27",
+   "noi": "Thành phố Ninh Bình",
+   "vung": "bac",
+   "loai": "trail",
+   "km": [
+    10.0,
+    25.0,
+    30.0,
+    42.2,
+    75.0,
+    100.0
+   ],
+   "gia": null,
+   "anh": "https://tikpik.vn/media/uploads/2026/06/04/event-cuc-phuong-jungle-paths-2026-banner_4d637c97.webp",
+   "link": [
+    {
+     "nguon": "TikPik",
+     "url": "https://tikpik.vn/events/giai-chay-cuc-phuong-jungle-paths-2026/"
+    },
+    {
+     "nguon": "iRace",
+     "url": "https://irace.vn/su-kien/cuc-phuong-jungle-paths/"
+    }
+   ],
+   "id": "2026-12-26_giai-chay-cuc-phuong-jungle-paths",
    "lanDau": ""
   },
   {
@@ -2182,7 +2178,6 @@
   "https://irace.vn/su-kien/vnexpress-marathon-hai-phong/": "",
   "https://pace8.vn/su-kien/cau-dat-hybrid-run-2026": "",
   "https://pace8.vn/su-kien/chinh-phuc-dinh-cao-ba-ra-2027": "2026-12-06T20:21+07:00",
-  "https://pace8.vn/su-kien/cuc-phuong-jungle-paths-2026": "",
   "https://pace8.vn/su-kien/dalat-ultra-trail-2027": "",
   "https://pace8.vn/su-kien/danang-international-marathon-2027": "",
   "https://pace8.vn/su-kien/giai-chay-dong-hanh-huong-den-ky-luc-guinness": "2026-12-09T09:33+07:00",
@@ -2253,6 +2248,30 @@
  },
  "boNho": {
   "irace": {
+   "https://irace.vn/su-kien/tay-ho-half-marathon/": {
+    "m": "2026-12-24T17:11:24+00:00",
+    "g": {
+     "ten": "Tay Ho Half Marathon 2027",
+     "ngay": "2027-04-11",
+     "den": "2027-04-11",
+     "noi": "Không gian văn hóa sáng tạo Tây Hồ (phố đi bộ Trịnh Công Sơn trước đây), Hà Nội",
+     "vung": "bac",
+     "loai": "road",
+     "km": [
+      5.0,
+      11.0,
+      21.1
+     ],
+     "gia": null,
+     "anh": "https://irace.vn/wp-content/uploads/2021/02/tay-ho-half-marathon-2027.jpg",
+     "link": [
+      {
+       "nguon": "iRace",
+       "url": "https://irace.vn/su-kien/tay-ho-half-marathon/"
+      }
+     ]
+    }
+   },
    "https://irace.vn/su-kien/dinh-harvest-final/": {
     "m": "2026-12-24T09:42:29+00:00",
     "g": {
@@ -3236,30 +3255,6 @@
       {
        "nguon": "iRace",
        "url": "https://irace.vn/su-kien/angkor-trail-2027/"
-      }
-     ]
-    }
-   },
-   "https://irace.vn/su-kien/tay-ho-half-marathon/": {
-    "m": "2026-12-24T06:51:36+00:00",
-    "g": {
-     "ten": "Tay Ho Half Marathon 2027",
-     "ngay": "2027-04-11",
-     "den": "2027-04-11",
-     "noi": "Không gian văn hóa sáng tạo Tây Hồ (phố đi bộ Trịnh Công Sơn trước đây), Hà Nội",
-     "vung": "bac",
-     "loai": "road",
-     "km": [
-      5.0,
-      11.0,
-      21.1
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2021/02/tay-ho-half-marathon-2027.jpg",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/tay-ho-half-marathon/"
       }
      ]
     }
