@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-24T05:53+07:00",
+ "capNhat": "2026-12-24T10:14+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 18,
-   "luc": "2026-12-24T05:51+07:00"
+   "luc": "2026-12-24T10:12+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 8,
-   "luc": "2026-12-24T05:52+07:00"
+   "luc": "2026-12-24T10:12+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-24T05:52+07:00"
+   "luc": "2026-12-24T10:12+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 18,
-   "luc": "2026-12-24T05:52+07:00"
+   "luc": "2026-12-24T10:13+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 29,
-   "luc": "2026-12-24T05:53+07:00"
+   "luc": "2026-12-24T10:13+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-24T05:53+07:00"
+   "luc": "2026-12-24T10:13+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-24T05:53+07:00"
+   "luc": "2026-12-24T10:13+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 19,
-   "luc": "2026-12-24T05:53+07:00"
+   "luc": "2026-12-24T10:13+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-24T05:53+07:00"
+   "luc": "2026-12-24T10:14+07:00"
   }
  ],
  "giai": [
@@ -1599,9 +1599,15 @@
    "noi": "Di Linh, Lâm Đồng",
    "vung": "tay-nguyen",
    "loai": "trail",
-   "km": [],
-   "gia": null,
-   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/ZTc48I7P.jpg",
+   "km": [
+    2.0,
+    12.0,
+    30.0,
+    50.0,
+    70.0
+   ],
+   "gia": 850000,
+   "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/nqskOQDW.png",
    "link": [
     {
      "nguon": "EnjoySport",
