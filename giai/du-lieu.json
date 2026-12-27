@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-27T15:45+07:00",
+ "capNhat": "2026-12-28T03:38+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 14,
-   "luc": "2026-12-27T15:43+07:00"
+   "luc": "2026-12-28T03:37+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 7,
-   "luc": "2026-12-27T15:44+07:00"
+   "luc": "2026-12-28T03:37+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-27T15:44+07:00"
+   "luc": "2026-12-28T03:37+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
-   "so": 45,
-   "luc": "2026-12-27T15:44+07:00"
+   "so": 42,
+   "luc": "2026-12-28T03:38+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
-   "so": 27,
-   "luc": "2026-12-27T15:44+07:00"
+   "so": 25,
+   "luc": "2026-12-28T03:38+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-27T15:44+07:00"
+   "luc": "2026-12-28T03:38+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-27T15:44+07:00"
+   "luc": "2026-12-28T03:38+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
-   "so": 19,
-   "luc": "2026-12-27T15:45+07:00"
+   "so": 18,
+   "luc": "2026-12-28T03:38+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-27T15:45+07:00"
+   "luc": "2026-12-28T03:38+07:00"
   }
  ],
  "giai": [
@@ -75,6 +75,44 @@
    ],
    "id": "2026-01-01_championship-year-of-the-horse",
    "lanDau": "2026-12-12T14:41+07:00"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 1: HUẾ – DẤU ẤN CỐ ĐÔ",
+   "ngay": "2026-05-07",
+   "den": "2027-04-30",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/07/28/Thumbnail_5x3_1400x840px-178522328255.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=94IjgZ5JWiZqz25wcghxWw",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/dau-an-co-do"
+    }
+   ],
+   "id": "2026-05-07_hanh-trinh-viet-nam-mua-3-chang-1-hue-dau-an-co-do",
+   "lanDau": "2026-12-28T03:38+07:00"
+  },
+  {
+   "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 2: CẦN THƠ",
+   "ngay": "2026-05-24",
+   "den": "2027-04-29",
+   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
+   "vung": "online",
+   "loai": "online",
+   "km": [],
+   "gia": null,
+   "anh": "https://i.vrace.com.vn/2026/07/28/Thumbnail_5x3_1400x840px-178522342840.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=0oi1owERg6XcTro0KWqNjg",
+   "link": [
+    {
+     "nguon": "vRace",
+     "url": "https://vrace.com.vn/race/hanh-trinh-viet-nam-s3-can-tho"
+    }
+   ],
+   "id": "2026-05-24_hanh-trinh-viet-nam-mua-3-chang-2-can-tho",
+   "lanDau": "2026-12-01T09:42+07:00"
   },
   {
    "ten": "HÀNH TRÌNH VIỆT NAM – MÙA 3 | CHẶNG 3: TP HỒ CHÍ MINH",
@@ -288,25 +326,6 @@
    "lanDau": ""
   },
   {
-   "ten": "Giải chạy trực tuyến Herbalife - Road to VnExpress Marathon Hai Phong 2026",
-   "ngay": "2026-11-26",
-   "den": "2026-12-27",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/11/23/Thumbnail_5x3_1400x840px-179540147278.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=qjP5Dj06rYNrcNmqpfz6kA",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/giai-chay-truc-tuyen-herbalife-road-to-hai-phong-2026"
-    }
-   ],
-   "id": "2026-11-26_giai-chay-truc-tuyen-herbalife-road-to-vnexpress-m",
-   "lanDau": ""
-  },
-  {
    "ten": "Siberian Wellness Run - 30 năm bền bước – Cùng nhau vươn xa",
    "ngay": "2026-11-28",
    "den": "2026-12-31",
@@ -324,25 +343,6 @@
    ],
    "id": "2026-11-28_siberian-wellness-run-30-nam-ben-buoc-cung-nhau-vu",
    "lanDau": "2026-12-02T11:26+07:00"
-  },
-  {
-   "ten": "Pacer VM Hải Phòng 2026",
-   "ngay": "2026-11-30",
-   "den": "2026-12-27",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/12/04/Thumbnail_5x3_1400x840px-179635545789.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=EDo7NRRaCEJLY-p0XoqRjw",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/pacer-hai-phong-2026"
-    }
-   ],
-   "id": "2026-11-30_pacer-vm-hai-phong",
-   "lanDau": "2026-12-08T11:22+07:00"
   },
   {
    "ten": "Giải chạy bước chân sinh viên 2027",
@@ -421,62 +421,9 @@
    "lanDau": "2026-12-18T12:10+07:00"
   },
   {
-   "ten": "Giải chạy Cúc Phương Jungle Paths 2026",
-   "ngay": "2026-12-26",
-   "den": "2026-12-27",
-   "noi": "VQG Cúc Phương, Ninh Bình, Việt Nam",
-   "vung": "bac",
-   "loai": "trail",
-   "km": [
-    10.0,
-    25.0,
-    42.2,
-    75.0,
-    100.0
-   ],
-   "gia": null,
-   "anh": "https://irace.vn/wp-content/uploads/2020/11/Cuc-Phuong-Jungle-Paths-2026.jpg",
-   "link": [
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/cuc-phuong-jungle-paths/"
-    }
-   ],
-   "id": "2026-12-26_giai-chay-cuc-phuong-jungle-paths",
-   "lanDau": ""
-  },
-  {
-   "ten": "SƠN TRÀ CITY TRAIL 2026",
-   "ngay": "2026-12-26",
-   "den": "2026-12-27",
-   "noi": "Sơn Trà, Đà Nẵng",
-   "vung": "trung",
-   "loai": "trail",
-   "km": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "gia": 466000,
-   "anh": "https://irace.vn/wp-content/uploads/2026/08/son-tra-city-trail.png",
-   "link": [
-    {
-     "nguon": "ActiUp",
-     "url": "https://actiup.net/vi/event/son-tra-city-trail-2026"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/son-tra-city-trail/"
-    }
-   ],
-   "id": "2026-12-26_son-tra-city-trail",
-   "lanDau": ""
-  },
-  {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-27",
-   "den": "2027-01-25",
+   "ngay": "2026-12-28",
+   "den": "2027-01-26",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -489,13 +436,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-27_believe-it-achieve-it",
+   "id": "2026-12-28_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-27",
-   "den": "2027-01-25",
+   "ngay": "2026-12-28",
+   "den": "2027-01-26",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -508,66 +455,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-27_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-28_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
-   "ten": "DINH HARVEST FINAL 2026",
-   "ngay": "2026-12-27",
-   "den": "2026-12-27",
-   "noi": "Thành Phố Hồ Chí Minh, Thành phố Hồ Chí Minh",
-   "vung": "nam",
-   "loai": "trail",
-   "km": [
-    10.0,
-    20.0,
-    30.0,
-    45.0,
-    65.0
-   ],
-   "gia": 510000,
-   "anh": "https://tikpik.vn/media/uploads/2026/10/31/Avatar-AB_e37abb6f.webp",
-   "link": [
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/dinh-harvest-final-2026/"
-    }
-   ],
-   "id": "2026-12-27_dinh-harvest-final",
-   "lanDau": ""
-  },
-  {
-   "ten": "Giải Chạy VnExpress Marathon Hai Phong 2026",
-   "ngay": "2026-12-27",
-   "den": "2026-12-27",
-   "noi": "TP. Hải Phòng",
-   "vung": "bac",
-   "loai": "road",
-   "km": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
-   ],
-   "gia": null,
-   "anh": "https://tikpik.vn/media/uploads/2026/08/30/VnExpress_Marathon_Hai_Phong_2026_2569d49f.webp",
-   "link": [
-    {
-     "nguon": "TikPik",
-     "url": "https://tikpik.vn/events/giai-chay-vnexpress-marathon-hai-phong-2026/"
-    },
-    {
-     "nguon": "iRace",
-     "url": "https://irace.vn/su-kien/vnexpress-marathon-hai-phong/"
-    }
-   ],
-   "id": "2026-12-27_giai-chay-vnexpress-marathon-hai-phong",
-   "lanDau": ""
-  },
-  {
    "ten": "Rise Again",
-   "ngay": "2026-12-27",
-   "den": "2027-01-25",
+   "ngay": "2026-12-28",
+   "den": "2027-01-26",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -580,13 +474,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-27_rise-again",
+   "id": "2026-12-28_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-27",
-   "den": "2027-01-25",
+   "ngay": "2026-12-28",
+   "den": "2027-01-26",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -599,7 +493,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-27_spin-run-together-challenge-your-limits",
+   "id": "2026-12-28_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -2047,7 +1941,6 @@
   "https://actiup.net/vi/event/mang-den-lala-trail-2027": "",
   "https://actiup.net/vi/event/mang-den-ultra-trail-2027": "",
   "https://actiup.net/vi/event/run-to-live-2027": "",
-  "https://actiup.net/vi/event/son-tra-city-trail-2026": "",
   "https://actiup.net/vi/event/tet-run-mien-nam-2027": "",
   "https://actiup.net/vi/event/tien-phong-marathon-dien-bien-discovery-2026": "",
   "https://actiup.net/vi/event/unique-111": "",
@@ -2071,7 +1964,6 @@
   "https://irace.vn/su-kien/bac-son-marathon-na-nhem-festival/": "",
   "https://irace.vn/su-kien/brah-yang-trail-summit-di-linh/": "2026-12-19T08:15+07:00",
   "https://irace.vn/su-kien/cu-chi-city-trail/": "",
-  "https://irace.vn/su-kien/cuc-phuong-jungle-paths/": "",
   "https://irace.vn/su-kien/da-nang-international-marathon/": "",
   "https://irace.vn/su-kien/dalat-ultra-trail/": "",
   "https://irace.vn/su-kien/dat-thep-city-trail/": "",
@@ -2097,7 +1989,6 @@
   "https://irace.vn/su-kien/mang-den-ultra-trail/": "",
   "https://irace.vn/su-kien/raid-vietnam/": "2026-12-24T18:28+07:00",
   "https://irace.vn/su-kien/run-to-live-tp-hcm/": "",
-  "https://irace.vn/su-kien/son-tra-city-trail/": "",
   "https://irace.vn/su-kien/sunrise-sprint-viet-nam-tai-da-nang/": "",
   "https://irace.vn/su-kien/sunrise-sprint-viet-nam-vinh-ha-long/": "",
   "https://irace.vn/su-kien/tay-ho-half-marathon/": "2026-12-23T16:53+07:00",
@@ -2110,7 +2001,6 @@
   "https://irace.vn/su-kien/vietnam-festrival/": "",
   "https://irace.vn/su-kien/vietnam-highlands-trail/": "",
   "https://irace.vn/su-kien/vietnam-trail-marathon/": "",
-  "https://irace.vn/su-kien/vnexpress-marathon-hai-phong/": "",
   "https://pace8.vn/su-kien/chinh-phuc-dinh-cao-ba-ra-2027": "2026-12-06T20:21+07:00",
   "https://pace8.vn/su-kien/dalat-ultra-trail-2027": "",
   "https://pace8.vn/su-kien/danang-international-marathon-2027": "",
@@ -2131,7 +2021,6 @@
   "https://tikpik.vn/events/aqua-warriors-halong-bay-2027/": "",
   "https://tikpik.vn/events/chay-102-ngay-lien-tuc-moi-ngay-100km-huong-den-ky-luc-guinness/": "2026-12-07T10:25+07:00",
   "https://tikpik.vn/events/dalat-ultra-trail-2027/": "",
-  "https://tikpik.vn/events/dinh-harvest-final-2026/": "",
   "https://tikpik.vn/events/dinh-harvest-final-2027/": "",
   "https://tikpik.vn/events/dinh-harvest-flowers-2027/": "",
   "https://tikpik.vn/events/dinh-harvest-spring-2027/": "",
@@ -2144,7 +2033,6 @@
   "https://tikpik.vn/events/giai-chay-tien-phong-marathon-dien-bien-discovery-2027/": "",
   "https://tikpik.vn/events/giai-chay-vietnam-highlands-trail-2027/": "",
   "https://tikpik.vn/events/giai-chay-vietnam-trail-marathon-2027/": "",
-  "https://tikpik.vn/events/giai-chay-vnexpress-marathon-hai-phong-2026/": "",
   "https://tikpik.vn/events/giai-mang-den-ultra-trail-2027/": "",
   "https://tikpik.vn/events/giai-marathon-quoc-te-da-nang-2027/": "",
   "https://tikpik.vn/events/harvest-moon-breaking-2027/": "",
@@ -2157,8 +2045,8 @@
   "https://vietrace365.vn/races/championship-2026-year-of-the-horse": "2026-12-12T14:41+07:00",
   "https://vrace.com.vn/race/Anta-viet-nam-keep-moving-15-nam": "2026-12-17T14:13+07:00",
   "https://vrace.com.vn/race/buc-pha-moi-ngay-2026-2": "2026-12-14T12:02+07:00",
+  "https://vrace.com.vn/race/dau-an-co-do": "2026-12-28T03:38+07:00",
   "https://vrace.com.vn/race/giai-chay-buoc-chan-sinh-vien-2027": "2026-12-17T01:56+07:00",
-  "https://vrace.com.vn/race/giai-chay-truc-tuyen-herbalife-road-to-hai-phong-2026": "",
   "https://vrace.com.vn/race/hanh-trinh-non-song-chang-1-dau-chan-bach-viet": "",
   "https://vrace.com.vn/race/hanh-trinh-non-song-chang-2-nang-gio-bien-dong": "",
   "https://vrace.com.vn/race/hanh-trinh-non-song-chang-3-theo-dong-phu-sa": "",
@@ -5939,55 +5827,6 @@
       }
      ]
     }
-   },
-   "https://irace.vn/su-kien/ly-son-half-marathon/": {
-    "m": "2026-03-02T09:52:30+00:00",
-    "g": {
-     "ten": "Lý Sơn Half Marathon 2026",
-     "ngay": "2026-06-28",
-     "den": "2026-06-28",
-     "noi": "Huyện Đảo Lý Sơn, tỉnh Quảng Ngãi",
-     "vung": "trung",
-     "loai": "road",
-     "km": [
-      5.0,
-      10.0,
-      21.1
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2024/05/Ly-Son-Half-Marathon.webp",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/ly-son-half-marathon/"
-      }
-     ]
-    }
-   },
-   "https://irace.vn/su-kien/green-can-gio-marathon/": {
-    "m": "2026-03-02T08:58:37+00:00",
-    "g": {
-     "ten": "HDBank Green Marathon 2026",
-     "ngay": "2026-09-20",
-     "den": "2026-09-20",
-     "noi": "Thị trấn Cần Thạnh, huyện Cần Giờ, TP. Hồ Chí Minh",
-     "vung": "nam",
-     "loai": "road",
-     "km": [
-      5.0,
-      10.0,
-      21.1,
-      42.2
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2022/06/HDBank-Green-Marathon.webp",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/green-can-gio-marathon/"
-      }
-     ]
-    }
    }
   },
   "tikpik": {
@@ -6135,19 +5974,6 @@
    ],
    "https://tikpik.vn/events/giai-chay-tet-run-mien-nam-2027/": [
     21.1
-   ],
-   "https://tikpik.vn/events/dinh-harvest-final-2026/": [
-    10.0,
-    20.0,
-    30.0,
-    45.0,
-    65.0
-   ],
-   "https://tikpik.vn/events/giai-chay-vnexpress-marathon-hai-phong-2026/": [
-    5.0,
-    10.0,
-    21.1,
-    42.2
    ],
    "https://tikpik.vn/events/giai-chay-tien-phong-marathon-dien-bien-discovery-2027/": [
     5.0,
