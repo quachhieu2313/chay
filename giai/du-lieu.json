@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-28T03:38+07:00",
+ "capNhat": "2026-12-28T15:01+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
-   "so": 14,
-   "luc": "2026-12-28T03:37+07:00"
+   "so": 15,
+   "luc": "2026-12-28T14:59+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 7,
-   "luc": "2026-12-28T03:37+07:00"
+   "luc": "2026-12-28T14:59+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-28T03:37+07:00"
+   "luc": "2026-12-28T14:59+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 42,
-   "luc": "2026-12-28T03:38+07:00"
+   "luc": "2026-12-28T15:00+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 25,
-   "luc": "2026-12-28T03:38+07:00"
+   "luc": "2026-12-28T15:00+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-28T03:38+07:00"
+   "luc": "2026-12-28T15:00+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-28T03:38+07:00"
+   "luc": "2026-12-28T15:00+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 18,
-   "luc": "2026-12-28T03:38+07:00"
+   "luc": "2026-12-28T15:01+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-28T03:38+07:00"
+   "luc": "2026-12-28T15:01+07:00"
   }
  ],
  "giai": [
@@ -1657,7 +1657,7 @@
     50.0,
     70.0
    ],
-   "gia": 850000,
+   "gia": 950000,
    "anh": "https://hcm03.vstorage.vngcloud.vn/v1/AUTH_63bc1636b6fd456893cd154b1d53ded7/img/ticket/2026/nqskOQDW.png",
    "link": [
     {
@@ -1874,6 +1874,30 @@
    "lanDau": ""
   },
   {
+   "ten": "Halong Bay Heritage Marathon 2027",
+   "ngay": "2027-11-21",
+   "den": "2027-11-21",
+   "noi": "Hạ Long, Quảng Ninh, Việt Nam",
+   "vung": "bac",
+   "loai": "road",
+   "km": [
+    5.0,
+    10.0,
+    21.1,
+    42.2
+   ],
+   "gia": null,
+   "anh": "https://pace8.vn/uploads/2026/12/1-thi-t-k-ch-a-c-t-n-2-a6de329b.jpg?ver=1.7.17",
+   "link": [
+    {
+     "nguon": "Pace8",
+     "url": "https://pace8.vn/su-kien/halong-bay-heritage-marathon-2027"
+    }
+   ],
+   "id": "2027-11-21_halong-bay-heritage-marathon",
+   "lanDau": "2026-12-28T15:01+07:00"
+  },
+  {
    "ten": "IRONMAN 70.3 Phu Quoc 2027",
    "ngay": "2027-11-21",
    "den": "2027-11-21",
@@ -2006,6 +2030,7 @@
   "https://pace8.vn/su-kien/danang-international-marathon-2027": "",
   "https://pace8.vn/su-kien/giai-chay-dong-hanh-huong-den-ky-luc-guinness": "2026-12-09T09:33+07:00",
   "https://pace8.vn/su-kien/ha-giang-ultra-trail-2027": "2026-12-08T23:37+07:00",
+  "https://pace8.vn/su-kien/halong-bay-heritage-marathon-2027": "2026-12-28T15:01+07:00",
   "https://pace8.vn/su-kien/hcmc-marathon-2027": "",
   "https://pace8.vn/su-kien/khoi-song-binh-minh-2027": "",
   "https://pace8.vn/su-kien/mang-den-lala-trail-2027": "",
