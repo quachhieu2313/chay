@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-28T15:01+07:00",
+ "capNhat": "2026-12-29T02:00+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-28T14:59+07:00"
+   "luc": "2026-12-29T01:56+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 7,
-   "luc": "2026-12-28T14:59+07:00"
+   "luc": "2026-12-29T01:56+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-28T14:59+07:00"
+   "luc": "2026-12-29T01:57+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 42,
-   "luc": "2026-12-28T15:00+07:00"
+   "luc": "2026-12-29T01:57+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 25,
-   "luc": "2026-12-28T15:00+07:00"
+   "luc": "2026-12-29T01:57+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-28T15:00+07:00"
+   "luc": "2026-12-29T01:57+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-28T15:00+07:00"
+   "luc": "2026-12-29T01:59+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 18,
-   "luc": "2026-12-28T15:01+07:00"
+   "luc": "2026-12-29T01:59+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
-   "so": 16,
-   "luc": "2026-12-28T15:01+07:00"
+   "so": 15,
+   "luc": "2026-12-29T02:00+07:00"
   }
  ],
  "giai": [
@@ -383,25 +383,6 @@
    "lanDau": "2026-12-17T22:03+07:00"
   },
   {
-   "ten": "ANTA Vietnam: Keep Moving - 15 năm hành trình lan toả",
-   "ngay": "2026-12-18",
-   "den": "2026-12-28",
-   "noi": "Online, chạy ở đâu cũng được (ghi nhận qua app)",
-   "vung": "online",
-   "loai": "online",
-   "km": [],
-   "gia": null,
-   "anh": "https://i.vrace.com.vn/2026/12/17/Thumbnail_5x3_1400x840px-179747984063.jpg?w=860&h=0&q=100&dpr=1&rt=auto&g=no&s=VE7SOn61_Aw2q80i5Lgg8g",
-   "link": [
-    {
-     "nguon": "vRace",
-     "url": "https://vrace.com.vn/race/Anta-viet-nam-keep-moving-15-nam"
-    }
-   ],
-   "id": "2026-12-18_anta-vietnam-keep-moving-15-nam-hanh-trinh-lan-toa",
-   "lanDau": "2026-12-17T14:13+07:00"
-  },
-  {
    "ten": "Giải chạy trực tuyến \"PACE YOUR WAY 2026: NHỊP BƯỚC SỨC TRẺ\"",
    "ngay": "2026-12-20",
    "den": "2027-01-03",
@@ -422,8 +403,8 @@
   },
   {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-28",
-   "den": "2027-01-26",
+   "ngay": "2026-12-29",
+   "den": "2027-01-27",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -436,13 +417,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-28_believe-it-achieve-it",
+   "id": "2026-12-29_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-28",
-   "den": "2027-01-26",
+   "ngay": "2026-12-29",
+   "den": "2027-01-27",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -455,13 +436,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-28_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-29_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
    "ten": "Rise Again",
-   "ngay": "2026-12-28",
-   "den": "2027-01-26",
+   "ngay": "2026-12-29",
+   "den": "2027-01-27",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -474,13 +455,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-28_rise-again",
+   "id": "2026-12-29_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-28",
-   "den": "2027-01-26",
+   "ngay": "2026-12-29",
+   "den": "2027-01-27",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -493,7 +474,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-28_spin-run-together-challenge-your-limits",
+   "id": "2026-12-29_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -1184,16 +1165,16 @@
      "url": "https://pace8.vn/su-kien/dalat-ultra-trail-2027"
     },
     {
+     "nguon": "EnjoySport",
+     "url": "https://enjoysport.vn/vi/event/dalat-ultra-trail-2027"
+    },
+    {
      "nguon": "iRace",
      "url": "https://irace.vn/su-kien/dalat-ultra-trail/"
     },
     {
      "nguon": "TikPik",
      "url": "https://tikpik.vn/events/dalat-ultra-trail-2027/"
-    },
-    {
-     "nguon": "EnjoySport",
-     "url": "https://enjoysport.vn/vi/event/dalat-ultra-trail-2027"
     },
     {
      "nguon": "ActiUp",
@@ -5825,30 +5806,6 @@
       {
        "nguon": "iRace",
        "url": "https://irace.vn/su-kien/con-co-half-marathon/"
-      }
-     ]
-    }
-   },
-   "https://irace.vn/su-kien/airasia-red-run-da-nang/": {
-    "m": "2026-03-03T03:44:04+00:00",
-    "g": {
-     "ten": "AirAsia Red Run Đà Nẵng 2026",
-     "ngay": "2026-04-26",
-     "den": "2026-04-26",
-     "noi": "Công viên Biển Đông, Sơn Trà, Đà Nẵng",
-     "vung": "trung",
-     "loai": "road",
-     "km": [
-      5.0,
-      10.0,
-      21.1
-     ],
-     "gia": null,
-     "anh": "https://irace.vn/wp-content/uploads/2026/03/AA-1140x596-1.png",
-     "link": [
-      {
-       "nguon": "iRace",
-       "url": "https://irace.vn/su-kien/airasia-red-run-da-nang/"
       }
      ]
     }
