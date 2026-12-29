@@ -1,59 +1,59 @@
 {
- "capNhat": "2026-12-29T17:50+07:00",
+ "capNhat": "2026-12-30T01:47+07:00",
  "nguon": [
   {
    "ten": "Pace8",
    "url": "https://pace8.vn/su-kien",
    "so": 16,
-   "luc": "2026-12-29T17:48+07:00"
+   "luc": "2026-12-30T01:45+07:00"
   },
   {
    "ten": "EnjoySport",
    "url": "https://enjoysport.vn/vi/events",
    "so": 7,
-   "luc": "2026-12-29T17:49+07:00"
+   "luc": "2026-12-30T01:46+07:00"
   },
   {
    "ten": "5BIB",
    "url": "https://5bib.com/giai-chay",
    "so": 1,
-   "luc": "2026-12-29T17:49+07:00"
+   "luc": "2026-12-30T01:46+07:00"
   },
   {
    "ten": "iRace",
    "url": "https://irace.vn/su-kien/",
    "so": 42,
-   "luc": "2026-12-29T17:50+07:00"
+   "luc": "2026-12-30T01:47+07:00"
   },
   {
    "ten": "TikPik",
    "url": "https://tikpik.vn/events/",
    "so": 25,
-   "luc": "2026-12-29T17:50+07:00"
+   "luc": "2026-12-30T01:47+07:00"
   },
   {
    "ten": "iRace Online",
    "url": "https://app.irace.vn/",
    "so": 6,
-   "luc": "2026-12-29T17:50+07:00"
+   "luc": "2026-12-30T01:47+07:00"
   },
   {
    "ten": "VietRace365",
    "url": "https://vietrace365.vn/races/running-races",
    "so": 1,
-   "luc": "2026-12-29T17:50+07:00"
+   "luc": "2026-12-30T01:47+07:00"
   },
   {
    "ten": "ActiUp",
    "url": "https://actiup.net/vi/events/sports",
    "so": 19,
-   "luc": "2026-12-29T17:50+07:00"
+   "luc": "2026-12-30T01:47+07:00"
   },
   {
    "ten": "vRace",
    "url": "https://vrace.com.vn/su-kien",
    "so": 15,
-   "luc": "2026-12-29T17:50+07:00"
+   "luc": "2026-12-30T01:47+07:00"
   }
  ],
  "giai": [
@@ -403,8 +403,8 @@
   },
   {
    "ten": "Believe It - Achieve It",
-   "ngay": "2026-12-29",
-   "den": "2027-01-27",
+   "ngay": "2026-12-30",
+   "den": "2027-01-28",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -417,13 +417,13 @@
      "url": "https://app.irace.vn/believe-it-achieve-it"
     }
    ],
-   "id": "2026-12-29_believe-it-achieve-it",
+   "id": "2026-12-30_believe-it-achieve-it",
    "lanDau": ""
   },
   {
    "ten": "COMBO MẢNH GHÉP CUỐI NĂM",
-   "ngay": "2026-12-29",
-   "den": "2027-01-27",
+   "ngay": "2026-12-30",
+   "den": "2027-01-28",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -436,13 +436,13 @@
      "url": "https://app.irace.vn/manh-ghep-cuoi-nam"
     }
    ],
-   "id": "2026-12-29_combo-manh-ghep-cuoi-nam",
+   "id": "2026-12-30_combo-manh-ghep-cuoi-nam",
    "lanDau": "2026-12-04T21:45+07:00"
   },
   {
    "ten": "Rise Again",
-   "ngay": "2026-12-29",
-   "den": "2027-01-27",
+   "ngay": "2026-12-30",
+   "den": "2027-01-28",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -455,13 +455,13 @@
      "url": "https://app.irace.vn/rise-again"
     }
    ],
-   "id": "2026-12-29_rise-again",
+   "id": "2026-12-30_rise-again",
    "lanDau": ""
   },
   {
    "ten": "Spin & Run Together - Challenge Your Limits",
-   "ngay": "2026-12-29",
-   "den": "2027-01-27",
+   "ngay": "2026-12-30",
+   "den": "2027-01-28",
    "noi": "Online, chạy trong 30 ngày kể từ lúc đăng ký (ghi nhận qua app)",
    "vung": "online",
    "loai": "online",
@@ -474,7 +474,7 @@
      "url": "https://app.irace.vn/spin-run-together-challenge-your-limits"
     }
    ],
-   "id": "2026-12-29_spin-run-together-challenge-your-limits",
+   "id": "2026-12-30_spin-run-together-challenge-your-limits",
    "lanDau": ""
   },
   {
@@ -947,7 +947,7 @@
     35.0,
     50.0
    ],
-   "gia": 760000,
+   "gia": 720000,
    "anh": "https://irace.vn/wp-content/uploads/2026/12/dinh-harvest-spring-2027.jpg",
    "link": [
     {
@@ -1598,7 +1598,7 @@
     25.0,
     35.0
    ],
-   "gia": 760000,
+   "gia": 720000,
    "anh": "https://irace.vn/wp-content/uploads/2026/12/the-explorer-trail-2027.jpg",
    "link": [
     {
